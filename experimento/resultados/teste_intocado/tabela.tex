@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\caption{Teste intocado: LR lexical congelada em dados coletados de 17 a 30/10/2026, comparada à validação cruzada agrupada}\label{tab:teste-intocado}
+\small
+\begin{tabularx}{\textwidth}{Y P{2.6cm} P{2.6cm} P{1.6cm}}
+\toprule Métrica&Validação cruzada (conjunto ampliado)&Teste intocado (944 URLs)&Diferença\\\midrule
+F1&0,889&0,809&$-$0,080\\
+Precisão&0,905&0,880&$-$0,025\\
+Recall&0,873&0,748&$-$0,125\\
+FPR&0,091&0,102&+0,010\\
+AP&0,951&0,907&$-$0,044\\
+ROC AUC&0,945&0,883&$-$0,062\\
+Brier&0,085&0,131&+0,046\\
+Recall, URLs com caminho&0,773&0,631&$-$0,142\\
+Recall, URLs sem caminho&0,944&0,969&+0,025\\
+FPR, URLs com caminho&0,091&0,074&$-$0,017\\
+FPR, URLs sem caminho&---&0,153&---\\
+Controle ``sem caminho $\rightarrow$ phishing'' (F1)&0,708&0,409&$-$0,299\\
+Controle ``tudo é phishing'' (F1)&0,667&0,667&0,000\\
+\bottomrule
+\end{tabularx}
+\fonte{Elaborada pelo autor. Limiar 0,5. Validação cruzada: média das 15 avaliações agrupadas por domínio (Seção~\ref{sec:resultados-ampliado}); no conjunto ampliado, todos os negativos tinham caminho, por isso a FPR sem caminho não existe. Teste intocado: 13 dias de coleta, 606 domínios, IC 95\% do recall 0,706--0,786 e da FPR 0,076--0,133.}
+\end{table}

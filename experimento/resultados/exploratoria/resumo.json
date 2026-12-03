@@ -1,0 +1,58 @@
+{
+  "linhas": 722,
+  "colunas_brutas": 17,
+  "atributos": 24,
+  "ausentes_atributos": 0,
+  "ausentes_url_rotulo_dominio": 0,
+  "classes": {
+    "phishing": 361,
+    "legitimo": 361
+  },
+  "fontes_positivos": {
+    "PhishTank": 181,
+    "OpenPhish": 176,
+    "OpenPhish+PhishTank": 4
+  },
+  "faixas_negativos": {
+    "100001-1000000": 123,
+    "brasileiros": 121,
+    "1001-100000": 89,
+    "1-1000": 27,
+    "institucional_br": 1
+  },
+  "pares_correlacao_alta": [
+    [
+      "Comprimento da consulta",
+      "Interrogações",
+      1.0
+    ],
+    [
+      "Comprimento da consulta",
+      "Sinais de igual",
+      0.99
+    ],
+    [
+      "Comprimento da consulta",
+      "Parâmetros de consulta",
+      1.0
+    ],
+    [
+      "Interrogações",
+      "Sinais de igual",
+      0.98
+    ],
+    [
+      "Interrogações",
+      "Parâmetros de consulta",
+      1.0
+    ],
+    [
+      "Sinais de igual",
+      "Parâmetros de consulta",
+      0.98
+    ]
+  ],
+  "constantes": [
+    "Punycode"
+  ]
+}

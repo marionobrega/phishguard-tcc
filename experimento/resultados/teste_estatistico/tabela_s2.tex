@@ -1,0 +1,14 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Variação do F1 de cada procedimento entre o conjunto original e o S2, com o teste $t$ corrigido}\label{tab:teste-s2}
+\begin{tabular}{p{.3\textwidth}rrrrr}\toprule
+Procedimento & F1 original & F1 S2 & Variação & IC 95\% corrigido & $p$ corrigido \\\midrule
+LR lexical & 0{,}889 & 0{,}887 & $-0{,}002$ & $[-0{,}031;\ +0{,}027]$ & 0{,}885 \\
+Random Forest & 0{,}916 & 0{,}874 & $-0{,}041$ & $[-0{,}072;\ -0{,}010]$ & 0{,}012 \\
+SVM RBF & 0{,}906 & 0{,}901 & $-0{,}005$ & $[-0{,}021;\ +0{,}012]$ & 0{,}562 \\
+LR n-gramas & 0{,}901 & 0{,}885 & $-0{,}015$ & $[-0{,}039;\ +0{,}008]$ & 0{,}182 \\
+LR só host & 0{,}888 & 0{,}888 & $+0{,}000$ & --- & --- \\
+Boosting lexical & 0{,}912 & 0{,}885 & $-0{,}027$ & $[-0{,}047;\ -0{,}007]$ & 0{,}012 \\
+CNN de caracteres & 0{,}890 & 0{,}877 & $-0{,}013$ & $[-0{,}032;\ +0{,}006]$ & 0{,}157 \\
+\bottomrule\end{tabular}
+\nota{Diferenças pareadas pelas mesmas 15 partições; 14 graus de liberdade; $p$ corrigido para a dependência entre partições, sem ajuste para comparações múltiplas. A LR só host não usa o caminho e tem o mesmo F1 nos dois conjuntos.}
+\end{table}

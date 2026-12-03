@@ -1,0 +1,16 @@
+{
+  "criado_utc": "2026-09-28T18:50:57.890388+00:00",
+  "tipo": "exploratorio; desenvolvimento",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "dobras": 5,
+  "grupo": "dominio registravel PSL incluindo private",
+  "limiar": 0.5,
+  "calibracao_adicional": false,
+  "ajuste_hiperparametros": false,
+  "criterio_escolha": "LR lexical mantida por simplicidade; comparadores sem escolha por resultado",
+  "nota": "Dados futuros excluídos; rótulos negativos por proveniência, não confirmação humana"
+}

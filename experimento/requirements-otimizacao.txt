@@ -1,0 +1,3 @@
+# Dependência extra, apenas para experimento/otimizacao_hiperparametros.py
+# (instale também experimento/requirements.txt)
+scikit-optimize==0.10.2

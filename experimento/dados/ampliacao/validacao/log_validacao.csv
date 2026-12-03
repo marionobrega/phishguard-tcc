@@ -1,0 +1,709 @@
+url,dominio,faixa,rank,coleta_utc,status,http,erro,titulo
+https://zendesk.com/,zendesk.com,1-1000,372,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://intuit.com/,intuit.com,1-1000,137,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://lijit.com/,lijit.com,1-1000,762,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://exp-tas.com/,exp-tas.com,1-1000,522,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://mlb.com/,mlb.com,1-1000,741,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='mlb.com', port=443): Read timed out. (read timeout=20)",
+https://verisign.com/,verisign.com,1-1000,738,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='verisign.com', port=443): Read timed out. (read timeout=20)",
+https://redhat.com/,redhat.com,1-1000,661,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='redhat.com', port=443): Read timed out. (read timeout=20)",
+https://anydesk.com/,anydesk.com,1-1000,679,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='anydesk.com', port=443): Read timed out. (read timeout=20)",
+https://amazon.fr/,amazon.fr,1-1000,627,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='amazon.fr', port=443): Read timed out. (read timeout=20)",
+https://jetbrains.com/,jetbrains.com,1-1000,860,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='jetbrains.com', port=443): Read timed out. (read timeout=20)",
+https://kwai-pro.com/,kwai-pro.com,1-1000,412,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='kwai-pro.com', port=443): Read timed out. (read timeout=20)",
+https://people.com/,people.com,1-1000,812,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='people.com', port=443): Read timed out. (read timeout=20)",
+https://cdninstagram.com/,cdninstagram.com,1-1000,77,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='cdninstagram.com', port=443): Read timed out. (read timeout=20)",
+https://miwifi.com/,miwifi.com,1-1000,939,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='miwifi.com', port=443): Read timed out. (read timeout=20)",
+https://ibm.com/,ibm.com,1-1000,281,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='ibm.com', port=443): Read timed out. (read timeout=20)",
+https://myspace.com/,myspace.com,1-1000,884,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='myspace.com', port=443): Read timed out. (read timeout=20)",
+https://investopedia.com/,investopedia.com,1-1000,974,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='investopedia.com', port=443): Read timed out. (read timeout=20)",
+https://wac-msedge.net/,wac-msedge.net,1-1000,320,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='wac-msedge.net', port=443): Read timed out. (read timeout=20)",
+https://dyndns.org/,dyndns.org,1-1000,637,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='dyndns.org', port=443): Read timed out. (read timeout=20)",
+https://behance.net/,behance.net,1-1000,514,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='behance.net', port=443): Read timed out. (read timeout=20)",
+https://mts.ru/,mts.ru,1-1000,175,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='mts.ru', port=443): Read timed out. (read timeout=20)",
+https://agora.io/,agora.io,1-1000,900,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='agora.io', port=443): Read timed out. (read timeout=20)",
+https://azureedge.net/,azureedge.net,1-1000,236,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='azureedge.net', port=443): Read timed out. (read timeout=20)",
+https://doi.org/,doi.org,1-1000,211,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='doi.org', port=443): Read timed out. (read timeout=20)",
+https://mozilla.org/,mozilla.org,1-1000,102,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='mozilla.org', port=443): Read timed out. (read timeout=20)",
+https://ipv4only.arpa/,ipv4only.arpa,1-1000,528,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='ipv4only.arpa', port=443): Read timed out. (read timeout=20)",
+https://adobedc.net/,adobedc.net,1-1000,550,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='adobedc.net', port=443): Read timed out. (read timeout=20)",
+https://rakuten.co.jp/,rakuten.co.jp,1-1000,571,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://bytefcdn.com/,bytefcdn.com,1-1000,925,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://chinamobile.com/,chinamobile.com,1-1000,440,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://go-mpulse.net/,go-mpulse.net,1-1000,948,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://msftncsi.com/,msftncsi.com,1-1000,140,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://bing.com/,bing.com,1-1000,31,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://dnse0.com/,dnse0.com,1-1000,903,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='dnse0.com', port=443): Read timed out. (read timeout=20)",
+https://creativecommons.org/,creativecommons.org,1-1000,199,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='creativecommons.org', port=443): Read timed out. (read timeout=20)",
+https://pccc.com/,pccc.com,1-1000,902,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='pccc.com', port=443): Read timed out. (read timeout=20)",
+https://cookielaw.org/,cookielaw.org,1-1000,585,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='cookielaw.org', port=443): Read timed out. (read timeout=20)",
+https://casalemedia.com/,casalemedia.com,1-1000,371,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='casalemedia.com', port=443): Read timed out. (read timeout=20)",
+https://blogspot.com/,blogspot.com,1-1000,97,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='blogspot.com', port=443): Read timed out. (read timeout=20)",
+https://clarity.ms/,clarity.ms,1-1000,313,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='clarity.ms', port=443): Read timed out. (read timeout=20)",
+https://trendyol.com/,trendyol.com,1-1000,975,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='trendyol.com', port=443): Read timed out. (read timeout=20)",
+https://nature.com/,nature.com,1-1000,300,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='nature.com', port=443): Read timed out. (read timeout=20)",
+https://facebook.net/,facebook.net,1-1000,278,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='facebook.net', port=443): Read timed out. (read timeout=20)",
+https://ryanair.com/,ryanair.com,1-1000,838,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='ryanair.com', port=443): Read timed out. (read timeout=20)",
+https://appspot.com/,appspot.com,1-1000,880,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='appspot.com', port=443): Read timed out. (read timeout=20)",
+https://imgsmail.ru/,imgsmail.ru,1-1000,602,2026-09-28T14:05:54.652671+00:00,robots_proibe,,,
+https://share.google/,share.google,1-1000,544,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://shalltry.com/,shalltry.com,1-1000,329,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,403.0,,
+https://hihonorcloud.com/,hihonorcloud.com,1-1000,688,2026-09-28T14:05:54.652671+00:00,robots_proibe,,,
+https://my.com/,my.com,1-1000,591,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://hicloudcam.com/,hicloudcam.com,1-1000,24,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://resolver.arpa/,resolver.arpa,1-1000,663,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://myfritz.net/,myfritz.net,1-1000,71,2026-09-28T14:05:54.652671+00:00,robots_proibe,,,
+https://ksyuncdn.com/,ksyuncdn.com,1-1000,210,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://atlassian.net/,atlassian.net,1-1000,500,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://office.net/,office.net,1-1000,40,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://e2ro.com/,e2ro.com,1-1000,590,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,502.0,,
+https://telegram.me/,telegram.me,1-1000,293,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://creativecdn.com/,creativecdn.com,1-1000,742,2026-09-28T14:05:54.652671+00:00,robots_proibe,,,
+https://erome.com/,erome.com,1-1000,821,2026-09-28T14:05:54.652671+00:00,sem_links_internos_elegiveis,,,
+https://wa.me/,wa.me,1-1000,68,2026-09-28T14:05:54.652671+00:00,excluido_dominio_em_feed,,,
+https://instagram.com/,instagram.com,1-1000,11,2026-09-28T14:05:54.652671+00:00,robots_proibe,,,
+https://actify.nl/,actify.nl,1-1000,108,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://xvideos.com/,xvideos.com,1-1000,867,2026-09-28T14:05:54.652671+00:00,sem_links_internos_elegiveis,,,
+https://threads.com/,threads.com,1-1000,618,2026-09-28T14:05:54.652671+00:00,robots_proibe,,,
+https://ieee.org/,ieee.org,1-1000,605,2026-09-28T14:05:54.652671+00:00,robots_indisponivel,202.0,,
+https://mozilla.com/,mozilla.com,1-1000,308,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://springer.com/,springer.com,1-1000,290,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='www.springer.com', port=443): Read timed out. (read timeout=20)",
+https://bunnyinfra.net/,bunnyinfra.net,1-1000,680,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='bunnyinfra.net', port=443): Read timed out. (read timeout=20)",
+https://ack.de/,ack.de,1-1000,276,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='ack.de', port=443): Read timed out. (read timeout=20)",
+https://harvard.edu/,harvard.edu,1-1000,319,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='harvard.edu', port=443): Read timed out. (read timeout=20)",
+https://jquery.com/,jquery.com,1-1000,549,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='jquery.com', port=443): Read timed out. (read timeout=20)",
+https://weforum.org/,weforum.org,1-1000,999,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='weforum.org', port=443): Read timed out. (read timeout=20)",
+https://yahoo.com/,yahoo.com,1-1000,60,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='www.yahoo.com', port=443): Read timed out. (read timeout=20)",
+https://drom.ru/,drom.ru,1-1000,297,2026-09-28T14:05:54.652671+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='drom.ru', port=443): Read timed out. (read timeout=20)",
+https://twitch.tv/,twitch.tv,1-1000,222,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://amazon.co.jp/,amazon.co.jp,1-1000,494,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,200.0,,
+https://alidns.com/knowledge,alidns.com,1-1000,262,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,阿里公共DNS
+https://alidns.com/solution,alidns.com,1-1000,262,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,阿里公共DNS
+https://proof.ovh.net/files/,ovh.net,1-1000,653,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Download Binary Files — Roubaix
+https://douyincdn.com/,douyincdn.com,1-1000,328,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://id5-sync.com/,id5-sync.com,1-1000,715,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://dnspod.net/,dnspod.net,1-1000,383,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://ui-dns.com/,ui-dns.com,1-1000,523,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://10best.usatoday.com/awards/best-destination-for-fall-colors/,usatoday.com,1-1000,579,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Where to see the most beautiful fall colors in the United States
+https://10best.usatoday.com/food-drink/mtv-video-music-awards-bacardi-cocktail-recipe/,usatoday.com,1-1000,579,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"The official 2026 VMAs cocktail is here, and it's a mojito with major star power"
+https://10best.usatoday.com/travel/taylor-swift-cleveland-ohio-travel-guide/,usatoday.com,1-1000,579,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Not New York. Not Paris. Taylor Swift's latest travel obsession is Cleveland
+https://wbx2.com/,wbx2.com,1-1000,452,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.whatsapp.com/about,whatsapp.com,1-1000,55,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About Us | WhatsApp
+https://www.whatsapp.com/calling,whatsapp.com,1-1000,55,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,WhatsApp Voice and Video Calling
+https://www.whatsapp.com/channels,whatsapp.com,1-1000,55,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,WhatsApp Channels: Follow People and Topics That You Care About
+https://hardware.openstreetmap.org/thanks/,openstreetmap.org,1-1000,622,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Thanks
+https://supporting.openstreetmap.org/donate/,openstreetmap.org,1-1000,622,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Donate – OpenStreetMap Foundation
+https://www.openstreetmap.org/about,openstreetmap.org,1-1000,622,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,OpenStreetMap
+https://dsr.outbrain.com/recommendations-settings/home,outbrain.com,1-1000,693,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Outbrain
+https://my.outbrain.com/amplify/funnel/,outbrain.com,1-1000,693,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Outbrain - Create Your Account
+https://my.outbrain.com/login,outbrain.com,1-1000,693,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Teads - Sign In
+https://www.name.com/aboutus,name.com,1-1000,347,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About name.com | Name.com
+https://www.name.com/abuse,name.com,1-1000,347,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,403.0,,Just a moment...
+https://www.name.com/account/checkout,name.com,1-1000,347,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Shopping Cart | name.com
+https://lists.ntp.org/sympa/lists,ntp.org,1-1000,67,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Mailing lists service - lists
+https://support.ntp.org/Servers,ntp.org,1-1000,67,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,WebHome < Servers < Network Time Foundation's NTP Support Wiki
+https://www.ntp.org/bugs/,ntp.org,1-1000,67,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Bug Reporting
+https://ailawandorder.com/,ailawandorder.com,1-1000,219,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://kaspersky-labs.com/,kaspersky-labs.com,1-1000,437,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.firefox.com/en-US/,firefox.com,1-1000,543,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Firefox: The fast, private browser that keeps you safe — Firefox.com"
+https://www.firefox.com/ar/,firefox.com,1-1000,543,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,حمِّل Firefox لِسطح المكتب — من Mozilla
+https://www.firefox.com/en-US/,firefox.com,1-1000,543,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Firefox: The fast, private browser that keeps you safe — Firefox.com"
+https://discordapp.com/,discordapp.com,1-1000,827,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://care.healthline.com/find-care,healthline.com,1-1000,987,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Find Doctors Near Me | Schedule Online | Healthline FindCare
+https://www.healthline.com/about/about-us,healthline.com,1-1000,987,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,ABOUT US
+https://www.healthline.com/about/contact-us,healthline.com,1-1000,987,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Contact Us
+https://clarecontrols.com/,clarecontrols.com,1001-100000,29608,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://coventry.ac.uk/,coventry.ac.uk,1001-100000,31863,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://monterosa.cloud/,monterosa.cloud,1001-100000,38767,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://ytimg.com/,ytimg.com,1-1000,89,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://mavisnaives.cfd/,mavisnaives.cfd,1001-100000,96555,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://sberfactoring.ru/,sberfactoring.ru,1001-100000,46264,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://wiki2.org/,wiki2.org,1001-100000,25022,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://curseforge.com/,curseforge.com,1-1000,765,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://uwindy.com/,uwindy.com,1001-100000,51310,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://docs.python.org/3/tutorial/introduction.html,python.org,1-1000,754,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,3. An Informal Introduction to Python — Python 3.14.7 documentation
+https://blog.python.org/2026/09/python-docs-in-german/,python.org,1-1000,754,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,The Python documentation is now available in German | Python Insider
+https://blog.python.org/2026/09/the-python-documentation-is-now-available-in-persian/,python.org,1-1000,754,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,The Python documentation is now available in Persian | Python Insider
+https://re-store.ru/,re-store.ru,1001-100000,28059,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://etix.com/,etix.com,1001-100000,10923,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,202.0,,
+https://bokepometv.org/,bokepometv.org,1001-100000,87803,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://rustoria.uk/,rustoria.uk,1001-100000,56138,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://hostingplatform.net.au/,hostingplatform.net.au,1001-100000,17755,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://business-opportunities.biz/,business-opportunities.biz,1001-100000,48503,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://www.craigslist.org/about/,craigslist.org,1-1000,788,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,craigslist | about
+https://www.craigslist.org/about/craigslist_app,craigslist.org,1-1000,788,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,craigslist | about | craigslist app
+https://www.craigslist.org/about/help/,craigslist.org,1-1000,788,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,craigslist | about | help
+https://data.bls.gov/apps/compensation-comparison-matrix/home.htm,bls.gov,1001-100000,2055,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Pay Measure Comparison
+https://data.bls.gov/apps/covid-dashboard/home.htm,bls.gov,1001-100000,2055,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,COVID-19 Economic Trends
+https://data.bls.gov/apps/demographic-comparison-matrix/home.htm,bls.gov,1001-100000,2055,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Demographic Data Sources
+https://designinfo.in/,designinfo.in,1001-100000,79549,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,403.0,,
+https://ssl-lolipop.jp/,ssl-lolipop.jp,1001-100000,62535,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://skku.edu/,skku.edu,1001-100000,23715,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://lehti.karkkainen.com/nakoislehti/,karkkainen.com,1001-100000,54157,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Näköislehti – Kärkkäisen Asiakaslehti
+https://lehti.karkkainen.com/tyopaikat/,karkkainen.com,1001-100000,54157,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Työpaikat – Kärkkäisen Asiakaslehti
+https://www.karkkainen.com/verkkokauppa,karkkainen.com,1001-100000,54157,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Karkkainen.com verkkokauppa – Yli 400 000 tuotteen tavaratalo netissä! | Karkkainen.com verkkokauppa
+https://assets-landingi.com/,assets-landingi.com,1001-100000,75151,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,522.0,,
+https://open.spotify.com/album/0BwWUstDMUbgq2NYONRqlu,spotify.com,1-1000,64,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Rumours (Super Deluxe) - Album by Fleetwood Mac | Spotify
+https://open.spotify.com/album/0EiI8ylL0FmWWpgHVTsZjZ,spotify.com,1-1000,64,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,The Rise and Fall of a Midwest Princess - Album by Chappell Roan | Spotify
+https://open.spotify.com/album/0NGHR9zjS5eFFlqtClA9VV,spotify.com,1-1000,64,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Best White Noise For Sleeping Baby - EP by Dream Supplier | Spotify
+https://djgame.bet/,djgame.bet,1001-100000,92470,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://dovenem.com/,dovenem.com,1001-100000,72457,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://app.involve.me/login,involve.me,1001-100000,56243,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Login | involve.me
+https://app.involve.me/register,involve.me,1001-100000,56243,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Register for free | involve.me
+https://app.involve.me/support,involve.me,1001-100000,56243,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Login | involve.me
+https://unknews.unk.edu/2026/09/15/loper-spotlight-raegen-hillman-shares-her-passion-for-music-from-the-podium/,unk.edu,1001-100000,73078,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Loper Spotlight: Raegen Hillman shares her passion for music from the podium – UNK NEWS
+https://unknews.unk.edu/2026/09/17/running-in-the-family-loper-student-athlete-kassidy-stuckey-continues-a-tradition-at-unk/,unk.edu,1001-100000,73078,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Running in the Family: Loper student-athlete Kassidy Stuckey continues a tradition at UNK – UNK NEWS
+https://unknews.unk.edu/2026/09/21/loper-spotlight-fila-yusuf-turns-passion-for-aviation-into-promising-career-path/,unk.edu,1001-100000,73078,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Loper Spotlight: Fila Yusuf turns passion for aviation into promising career path – UNK NEWS
+https://angrybirdsbigadventure.net/,angrybirdsbigadventure.net,1001-100000,28292,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://onthewifi.com/,onthewifi.com,1001-100000,86083,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://fetchrewards.com/,fetchrewards.com,1001-100000,17936,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://wildskirts.com/,wildskirts.com,1001-100000,59371,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://iperson.xyz/,iperson.xyz,1001-100000,37879,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://srv00.com/,srv00.com,1001-100000,47254,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://yashodahospitals.com/,yashodahospitals.com,1001-100000,61292,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://www.f-i.de/fi-magazin,f-i.de,1001-100000,48611,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,FI-Magazin - Finanz Informatik
+https://www.f-i.de/fi-magazin/archiv,f-i.de,1001-100000,48611,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Archiv - Finanz Informatik
+https://www.f-i.de/fi-magazin/fi-gruppe,f-i.de,1001-100000,48611,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,FI-Gruppe - Finanz Informatik
+https://giganewsletter.gigatron.rs/newsletter-forma,gigatron.rs,1001-100000,74351,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Gigatron Newsletter Forma
+https://gigatron.rs/akcije,gigatron.rs,1001-100000,74351,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Akcije | Gigatron
+https://gigatron.rs/akcije/20-popusta-na-whirlpool-belu-tehniku,gigatron.rs,1001-100000,74351,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,20% popusta na Whirlpool belu tehniku | Gigatron
+https://wdrixjezn.com/,wdrixjezn.com,1001-100000,58102,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://ehu.es/,ehu.es,1001-100000,16903,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://lws-hosting.com/,lws-hosting.com,1001-100000,56194,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://gothesea.com/,gothesea.com,1001-100000,31500,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://smrtai.cc/,smrtai.cc,1001-100000,70034,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.synonymo.fr/conditions_generales_utilisation,synonymo.fr,1001-100000,76669,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Synonymo
+https://www.synonymo.fr/contact,synonymo.fr,1001-100000,76669,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Contact
+https://www.synonymo.fr/dictionnaire_des_synonymes,synonymo.fr,1001-100000,76669,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Synonymo
+https://earmuffpostnasalrisotto.com/,earmuffpostnasalrisotto.com,1001-100000,24445,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://gamoshi.io/,gamoshi.io,1001-100000,6474,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.columba.ro/calendarul-complet-de-la-inscriere-pana-la-afisarea-rezultatelor/,columba.ro,1001-100000,91093,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Calendarul complet — de la înscriere până la afișarea rezultatelor! - UNCR - COLUMBA
+https://www.columba.ro/campioni/,columba.ro,1001-100000,91093,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Campioni - UNCR - COLUMBA
+https://www.columba.ro/category/columba/,columba.ro,1001-100000,91093,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,COLUMBA – UNCR – COLUMBA
+https://liateam.ir/about-us,liateam.ir,1001-100000,88115,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,درباره ما
+https://liateam.ir/blogs,liateam.ir,1001-100000,88115,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,اخبار
+https://liateam.ir/blogs/100,liateam.ir,1001-100000,88115,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,افتخاراتی دیگر برای هلدینگ مهلران
+https://jny0n3.sbs/,jny0n3.sbs,1001-100000,38470,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://betso88.asia/,betso88.asia,1001-100000,75075,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://console.xinnet.com/hy/index.html,xinnet.com,1001-100000,35336,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,新网登录，新网知名的互联网基础应用服务提供商
+https://console.xinnet.com/invoice/index.html,xinnet.com,1001-100000,35336,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,发票管理
+https://console.xinnet.com/message/index.html,xinnet.com,1001-100000,35336,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,新网登录，新网知名的互联网基础应用服务提供商
+https://cuzk.cz/,cuzk.cz,1001-100000,62938,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://gerakgairah.store/,gerakgairah.store,1001-100000,23442,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://triverna.pl/blog,triverna.pl,1001-100000,69726,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Blog | Triverna
+https://triverna.pl/faq,triverna.pl,1001-100000,69726,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,FAQ – Najczęściej zadawane pytania | Triverna
+https://triverna.pl/hotel/apartamenty-gorzelanny-dzwirzyno-dzwirzyno,triverna.pl,1001-100000,69726,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Hotel i Apartamenty Gorzelanny Dźwirzyno, Dźwirzyno | Triverna.pl"
+https://humanite.fr/,humanite.fr,1001-100000,24289,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://adbosgames.com/,adbosgames.com,1001-100000,88831,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://qcloud.com/,qcloud.com,1001-100000,1789,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://forum.questionablequesting.com/forums/-/index.rss,questionablequesting.com,1001-100000,8778,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Questionable Questing
+https://forum.questionablequesting.com/forums/announcements-and-rules.4/,questionablequesting.com,1001-100000,8778,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Announcements and Rules | Questionable Questing
+https://forum.questionablequesting.com/forums/creative-writing.19/,questionablequesting.com,1001-100000,8778,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Creative Writing | Questionable Questing
+https://1porn.tv/,1porn.tv,1001-100000,8145,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.speedweek.com/a/alfa-romeo-33-stradale-perla-nera-praesentation,speedweek.com,1001-100000,53407,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Was für ein Hingucker: Alfa Romeo 33 Stradale «Perla Nera» präsentiert - Produkte - SPEEDWEEK.com
+https://www.speedweek.com/a/bmw-roadster-450-zweizylinder-ankuendigung,speedweek.com,1001-100000,53407,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,BMW kündigt Roadster an – mit 450er Zweizylindermotor - Produkte - SPEEDWEEK.com
+https://www.speedweek.com/a/formel-1/boese-geruechte-um-ferrari-zukunft-von-teamchef-fred-vasseur-entschieden,speedweek.com,1001-100000,53407,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Böse Gerüchte um Ferrari: Zukunft von Teamchef Fred Vasseur entschieden? - Formel 1 - SPEEDWEEK.com
+https://n-server.com/,n-server.com,1001-100000,61274,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://turboboost.pro/,turboboost.pro,1001-100000,43144,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://etigris.com/infogerance.html,etigris.com,1001-100000,72445,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Infogérance et surveillance de serveurs 24/24 7/7 - eTigris
+https://etigris.com/sauvegarde.html,etigris.com,1001-100000,72445,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Sauvegarde incrémentale et sécurisée - eTigris
+https://etigris.com/serveurs-virtuels.html,etigris.com,1001-100000,72445,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Serveurs virtuels infogérés (Cloud VPS, PaaS) - eTigris"
+https://placehold.it/,placehold.it,1001-100000,50853,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://traeapi.us/,traeapi.us,1001-100000,29172,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://nicehash.com/,nicehash.com,1001-100000,10238,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://featuredsavings.com/browse-coupons/,featuredsavings.com,1001-100000,86428,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Browse Coupons & Promo Codes | FeaturedSavings
+https://featuredsavings.com/categories/,featuredsavings.com,1001-100000,86428,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Shop by Category - Coupons & Deals | FeaturedSavings
+https://featuredsavings.com/contact/,featuredsavings.com,1001-100000,86428,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Contact Us, Help & Customer Support | FeaturedSavings"
+https://blog.stackblitz.com/posts/introducing-webcontainers/,stackblitz.com,1001-100000,37206,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Introducing WebContainers: Run Node.js natively in your browser
+https://developer.stackblitz.com/codeflow/integrating-web-publisher,stackblitz.com,1001-100000,37206,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Web Publisher docs integration | StackBlitz Docs
+https://stackblitz.com/acceptable-use-policy,stackblitz.com,1001-100000,37206,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,StackBlitz | Acceptable Use Policy | Instant Dev Environments | Click. Code. Done.
+https://kprf.ru/aboutsite,kprf.ru,1001-100000,95799,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Информация о сайте
+https://kprf.ru/activity/,kprf.ru,1001-100000,95799,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,За что борются коммунисты
+https://kprf.ru/activity/elections/247754.html,kprf.ru,1001-100000,95799,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Курганские коммунисты обсудили итоги голосования и выступили за реформу избирательных процедур
+https://bbobr.win/,bbobr.win,1001-100000,28538,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.dmsolutions.de/agb.html,dmsolutions.de,1001-100000,35825,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Die DM Solutions Webhosting AGB - Grundlage für Ihr Hosting
+https://www.dmsolutions.de/alphassl.html,dmsolutions.de,1001-100000,35825,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,AlphaSSL Zertifikate günstig vom SSL Spezialisten kaufen
+https://www.dmsolutions.de/angebotsvergleich.html,dmsolutions.de,1001-100000,35825,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Der Angebotsvergleich von DM Solutions
+https://help.harveynichols.com/hc/en-gb,harveynichols.com,1001-100000,49924,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,403.0,,Just a moment...
+https://help.harveynichols.com/hc/en-gb/articles/6142736782623-TERMS-AND-CONDITIONS-ALL-SECTIONS,harveynichols.com,1001-100000,49924,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,403.0,,Just a moment...
+https://help.harveynichols.com/hc/en-gb/articles/6142749661471-PRIVACY-AND-COOKIES,harveynichols.com,1001-100000,49924,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,403.0,,Just a moment...
+https://pussyboy.net/,pussyboy.net,1001-100000,1586,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://ac-rennes.fr/,ac-rennes.fr,1001-100000,58516,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,403.0,,
+https://dlld.link/,dlld.link,1001-100000,92475,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://btttag.com/,btttag.com,1001-100000,7810,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://www.kanaloco.jp/company/ad/digital_ad.html,kanaloco.jp,1001-100000,45797,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,ウェブ広告 | 広告案内 | 神奈川新聞社
+https://www.kanaloco.jp/company/ad/paper_ad.html,kanaloco.jp,1001-100000,45797,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,新聞広告 | 広告案内 | 神奈川新聞社
+https://webform.kanaloco.jp/company/contact/contact_form.html,kanaloco.jp,1001-100000,45797,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,お問い合わせフォーム | 投稿・お問い合わせ | 神奈川新聞社
+https://w4f6fl1i5b.com/,w4f6fl1i5b.com,1001-100000,82231,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://mobile.zol.com.cn/1254/12545977.html,zol.com.cn,1001-100000,6855,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,一加16性能实测：开启185FPS极速枪神体验_手机评测-中关村在线
+https://ai.zol.com.cn/1254/12546206.html,zol.com.cn,1001-100000,6855,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,阿里发布伏渊息壤大模型，以88.9%成功率登顶CyberGym全球AI安全榜单_人工智能-中关村在线
+https://ai.zol.com.cn/1254/12546357.html,zol.com.cn,1001-100000,6855,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,AMD推OptiScaler 0.3.4.1热修复版，RX 9070 XT光追性能跃升_人工智能-中关村在线
+https://ptcl.net.pk/,ptcl.net.pk,1001-100000,27091,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://primagames.com/,primagames.com,1001-100000,56171,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://www.bangla-kobita.com/01770245026/,bangla-kobita.com,1001-100000,79733,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,বিপ্লব চন্দ্র দত্ত-এর কবিতা | Biplab Chandra Dutta's Kobita (poem)
+https://www.bangla-kobita.com/01946492333/,bangla-kobita.com,1001-100000,79733,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,ছড়াওয়ালা-এর কবিতা | Chorawala's Kobita (poem)
+https://www.bangla-kobita.com/01946492333/discussion-on-toilochitro/,bangla-kobita.com,1001-100000,79733,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"শ.ম. শহীদ-এর  ""তৈলচিত্র""  নিয়ে আলোচনা | Alochona Discussion on Toilochitro   by Chorawala"
+https://santafe.edu.ar/,santafe.edu.ar,1001-100000,85120,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://lionstudios.cc/about-us/,lionstudios.cc,1001-100000,38834,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About Us | Lion Studios
+https://lionstudios.cc/about-us/cn/,lionstudios.cc,1001-100000,38834,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,关于我们 | Lion Studios
+https://lionstudios.cc/about-us/jp/,lionstudios.cc,1001-100000,38834,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Lion Studiosについて | Lion Studios
+https://bellamaison.com/,bellamaison.com,1001-100000,72704,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,403.0,,
+https://academy.stay-app.com/courses,stay-app.com,1001-100000,49183,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,All our courses and certifications | STAY Academy
+https://cmshotel.stay-app.com/login,stay-app.com,1001-100000,49183,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,CMS
+https://academy.stay-app.com/course/main-features,stay-app.com,1001-100000,49183,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Main Features Expert Certification | STAY Academy
+https://sega.co.uk/,sega.co.uk,1001-100000,25097,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://buyers-hub.com/,buyers-hub.com,1001-100000,89926,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://www.erzbistum-koeln.de/erzbistum/,erzbistum-koeln.de,1001-100000,86211,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Überblick über die Erzdiözese Köln
+https://www.erzbistum-koeln.de/erzbistum/erzbischof/wochenimpuls/,erzbistum-koeln.de,1001-100000,86211,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Kardinal Woelki: Impuls der Woche
+https://www.erzbistum-koeln.de/erzbistum/erzbistum_als_arbeitgeber/stellenangebote/,erzbistum-koeln.de,1001-100000,86211,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Stellenangebote
+https://canada411.ca/,canada411.ca,1001-100000,34080,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://drugcomparison.co.uk/booking,drugcomparison.co.uk,1001-100000,84800,2026-09-28T17:51:20.773349+00:00,falha_interna,,redirecionamento externo ou domínio em feed,
+https://drugcomparison.co.uk/customers/login,drugcomparison.co.uk,1001-100000,84800,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Drug Comparison
+https://drugcomparison.co.uk/dc-hub,drugcomparison.co.uk,1001-100000,84800,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Drug Comparison Reconciliation Hub | Stop the Money Walking Out of Your Pharmacy
+https://www.travix.com/blogs/case-study-boosting-croatias-off-peak-tourism-through-wellness-and-gastronomy/,travix.com,1001-100000,13821,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Travix | Case Study: Boosting Croatia’s Off-Peak Tourism Through Wellness and Gastronomy
+https://www.travix.com/blogs/case-study-promoting-dublin-as-the-perfect-city-break-destination-during-fall-winter-23-period/,travix.com,1001-100000,13821,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Travix | Case Study: Promoting Dublin as the Perfect City-Break Destination during Fall/Winter ’23
+https://www.travix.com/blogs/data-science-travix/,travix.com,1001-100000,13821,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Travix | Data Science @ Travix
+https://lets-boatrace.jp/6sP9OvAkKa0,lets-boatrace.jp,1001-100000,90874,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,404.0,,404 Not Found
+https://lets-boatrace.jp/begin/,lets-boatrace.jp,1001-100000,90874,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,ボートレースとは？｜Let's BOAT RACE
+https://lets-boatrace.jp/contact/,lets-boatrace.jp,1001-100000,90874,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,お問い合わせ｜Let's BOAT RACE
+https://portal.issn.org/ltwa,issn.org,1001-100000,16619,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Abbreviated Title Words
+https://www.issn.org/ar/,issn.org,1001-100000,16619,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,ISSN |
+https://www.issn.org/career/,issn.org,1001-100000,16619,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Careers | ISSN
+https://inmoment.eu/,inmoment.eu,1001-100000,36737,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://webtoonscan.com/,webtoonscan.com,1001-100000,21278,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+http://fa.nody.ir/feed,nody.ir,1001-100000,61970,2026-09-28T17:51:20.773349+00:00,falha_interna,,"HTTPConnectionPool(host='127.0.0.1', port=46309): Read timed out. (read timeout=25)",
+https://fa.nody.ir/%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85-%D9%85%D9%88%D8%B1%DA%86%D9%87-%D8%AE%D9%88%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B9%DA%A9%D8%B3/,nody.ir,1001-100000,61970,2026-09-28T17:51:20.773349+00:00,falha_interna,,"HTTPSConnectionPool(host='fa.nody.ir', port=443): Read timed out. (read timeout=25)",
+https://fa.nody.ir/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B9%DA%A9%D8%B3-%D9%BE%D8%B1%D9%88%D9%81%D8%A7%DB%8C%D9%84-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C/,nody.ir,1001-100000,61970,2026-09-28T17:51:20.773349+00:00,falha_interna,,"HTTPSConnectionPool(host='fa.nody.ir', port=443): Read timed out. (read timeout=25)",
+https://ns3.gouv.sn/,ns3.gouv.sn,100001-1000000,627985,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://mcafee-cloud.com/,mcafee-cloud.com,100001-1000000,261124,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://oldnewspublishing.com/,oldnewspublishing.com,100001-1000000,718094,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://84263.com/,84263.com,100001-1000000,584218,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://apropos.cairn.info/fr,cairn.info,1001-100000,8795,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,A propos de Cairn.info | Cairn.info
+https://www.tno.nl/en/,tno.nl,1001-100000,24782,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Innovation for life | TNO
+https://www.tno.nl/nl,tno.nl,1001-100000,24782,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Innovation for life | TNO
+https://www.tno.nl/nl/,tno.nl,1001-100000,24782,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Innovation for life | TNO
+http://www.bt.cn/new/agreement_open.html,bt.cn,1001-100000,14326,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,宝塔开源许可协议 - 宝塔面板
+https://www.bt.cn/admin/profe_ee,bt.cn,1001-100000,14326,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,跳转提示
+https://www.bt.cn/bbs/portal.php,bt.cn,1001-100000,14326,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,宝塔面板-服务器运维论坛帮你解决运维难题！
+https://lingua.com/arabic/reading/,lingua.com,1001-100000,70201,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Arabic Reading: Arabic Texts for Beginners
+https://lingua.com/businessenglish/reading/,lingua.com,1001-100000,70201,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Business English: Texts to practice Reading Comprehension
+https://lingua.com/contact/,lingua.com,1001-100000,70201,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Contact us - Lingua.com
+https://ajuda.casar.com/support/solutions/folders/73000516063,casar.com,1001-100000,56826,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Sobre o site Casar.com : Casar.com
+https://mkt.casar.com/kit-completo-para-organizar-seu-casamento,casar.com,1001-100000,56826,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Kit completo para organizar seu casamento
+https://www.casar.com/encontre-um-casamento,casar.com,1001-100000,56826,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Encontre um Casamento no Casar.com
+https://newsroom.univ-cotedazur.fr/actualites,univ-cotedazur.fr,1001-100000,54563,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Actualités - Newsroom
+https://newsroom.univ-cotedazur.fr/evenements,univ-cotedazur.fr,1001-100000,54563,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Evènements - Newsroom
+https://newsroom.univ-cotedazur.fr/actualites-evenements/perennisation-de-linitiative-dexcellence-duniversite-cote-dazur,univ-cotedazur.fr,1001-100000,54563,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,L’Initiative D’EXcellence d’Université Côte d’Azur confirmée - Newsroom
+https://www.bfarm.de/DE/Aktuelles/30-Jahre-BfArM/_node.html,bfarm.de,1001-100000,33018,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,BfArM  -  30 Jahre BfArM
+https://www.bfarm.de/DE/Aktuelles/Aus-den-Fachbereichen/Aktualisierungen-Ueberblick/_node.html,bfarm.de,1001-100000,33018,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,BfArM  -  Alle Aktualisierungen im Überblick
+https://www.bfarm.de/DE/Aktuelles/Aus-den-Fachbereichen/Arzneimittel-Aktuelles/_node.html,bfarm.de,1001-100000,33018,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,BfArM  -  Aktuelles aus dem Bereich Arzneimittel
+https://mentatech.net/,mentatech.net,100001-1000000,855793,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://hiyaparty.com/,hiyaparty.com,100001-1000000,719022,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://sliide.com/carriers-oems,sliide.com,1001-100000,39588,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Sliide | Carriers & OEMs
+https://sliide.com/company,sliide.com,1001-100000,39588,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Sliide | Company
+https://sliide.com/contact,sliide.com,1001-100000,39588,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Sliide | Contact
+https://narl.org.tw/,narl.org.tw,100001-1000000,113124,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://solselkab.go.id/,solselkab.go.id,100001-1000000,835814,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://gocon.biz/,gocon.biz,100001-1000000,454016,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://salesrep.com/about-us,salesrep.com,100001-1000000,334836,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About Us - Empowering Businesses Since 2002 | SalesRep - Omnichannel Customer Communication Platform
+https://salesrep.com/ai-agents,salesrep.com,100001-1000000,334836,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,AI Agents - Automate Sales & Support with AI Chatbots | SalesRep - Omnichannel Customer Communication Platform
+https://salesrep.com/blog,salesrep.com,100001-1000000,334836,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Blog | SalesRep - Omnichannel Customer Communication Platform
+https://poppayvip.com/,poppayvip.com,100001-1000000,823639,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://toms.newlandnpt.com/ ,newlandnpt.com,1001-100000,35467,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,TOMS
+https://www.newlandnpt.com/about.html,newlandnpt.com,1001-100000,35467,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About - Newland NPT
+https://www.newlandnpt.com/blog-detail/10.html,newlandnpt.com,1001-100000,35467,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Orchestrating Complexity: Delivered at the Point of Sale-Newland NPT-Newland NPT
+https://rusdate.us/agreement,rusdate.us,100001-1000000,655954,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Пользовательское соглашение - Сайт знакомств RusDate.us
+https://rusdate.us/contact,rusdate.us,100001-1000000,655954,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Обращение в службу поддержки - RusDate.us
+https://rusdate.us/filter/albuquerque,rusdate.us,100001-1000000,655954,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Знакомства в Альбукерке, США - Сайт знакомств RusDate.us"
+https://edinburghcollege.ac.uk/about-us,edinburghcollege.ac.uk,100001-1000000,584014,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About Us | Edinburgh College – Scotland’s Capital College
+https://edinburghcollege.ac.uk/about-us/college-history,edinburghcollege.ac.uk,100001-1000000,584014,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,College History | Edinburgh College – A Legacy of Learning
+https://edinburghcollege.ac.uk/about-us/community-outreach,edinburghcollege.ac.uk,100001-1000000,584014,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Community Outreach | Edinburgh College – Accessible Learning for Everyone
+https://edu.eu/,edu.eu,100001-1000000,531482,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://masterlotto01.org/,masterlotto01.org,100001-1000000,808348,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,429.0,,
+https://tavex.rs/aksesoari/,tavex.rs,100001-1000000,839835,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Kutije i albumi za kovanice i poluge- Tavex
+https://tavex.rs/beograd-sava-centar/,tavex.rs,100001-1000000,839835,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Beograd, Sava Centar - Tavex"
+https://tavex.rs/bilten/,tavex.rs,100001-1000000,839835,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Pretplata na bilten - Tavex
+https://mstelefibra.com.br/,mstelefibra.com.br,100001-1000000,940871,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.opinagora.com/auth/facebook/redirect,opinagora.com,100001-1000000,818643,2026-09-28T17:51:20.773349+00:00,falha_interna,,redirecionamento externo ou domínio em feed,
+https://www.opinagora.com/auth/google/redirect,opinagora.com,100001-1000000,818643,2026-09-28T17:51:20.773349+00:00,falha_interna,,redirecionamento externo ou domínio em feed,
+https://www.opinagora.com/de,opinagora.com,100001-1000000,818643,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Opinagora: bezahlte Umfragen, Missionen, Produkttests und Freunde werben"
+https://centrumshop.ba/akcije-u-centrumu,centrumshop.ba,100001-1000000,502847,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,| centrumshop.ba
+https://centrumshop.ba/alati.html,centrumshop.ba,100001-1000000,502847,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Alati  | centrumshop.ba
+https://centrumshop.ba/auto-asortiman.html,centrumshop.ba,100001-1000000,502847,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Auto asortiman  | centrumshop.ba
+https://byteiota.com/ai-agents-rsa-factoring-records-16-days/,byteiota.com,100001-1000000,382984,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,AI Agents Broke Two RSA Records in 16 Days — Act Now | byteiota
+https://byteiota.com/ai-development/,byteiota.com,100001-1000000,382984,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,AI & Development | byteiota
+https://byteiota.com/ai-development/computer-vision/,byteiota.com,100001-1000000,382984,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Computer Vision | byteiota
+https://adlnet.gov/,adlnet.gov,100001-1000000,449704,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.glamour.pl/glamour-academy/,glamour.pl,100001-1000000,150395,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Glamour Academy - Glamour
+https://www.glamour.pl/glamour-glammies/,glamour.pl,100001-1000000,150395,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Glamour Glammies - Glamour
+https://www.glamour.pl/kobieta-roku-glamour/,glamour.pl,100001-1000000,150395,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Kobieta Roku Glamour - Glamour
+https://finnwer.com/casino,finnwer.com,100001-1000000,670519,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,คาสิโนออนไลน์ชั้นนำ มั่นใจทุกการเดิมพัน | FINN
+https://finnwer.com/forgotpassword,finnwer.com,100001-1000000,670519,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,FinnFinPlay : เล่นแล้วฟิน เล่นแล้วรวย หวยออนไลน์
+https://finnwer.com/gameslot,finnwer.com,100001-1000000,670519,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,สล็อตออนไลน์ ค่ายดังรวมมาแล้วให้คุณ | FINN
+https://meshulam.co.il/,meshulam.co.il,100001-1000000,293789,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://acquia-horizon.co/,acquia-horizon.co,100001-1000000,201494,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://moon61newss.shop/,moon61newss.shop,100001-1000000,611092,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://wsm-online-casino.com/,wsm-online-casino.com,100001-1000000,477580,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://indoneviler.rest/,indoneviler.rest,100001-1000000,135802,2026-09-28T17:51:20.773349+00:00,robots_proibe,,,
+https://magicline.ch/,magicline.ch,100001-1000000,669211,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://www.phillypolice.com/about/,phillypolice.com,100001-1000000,266978,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About | Philadelphia Police Department (PPD)
+https://www.phillypolice.com/about/careers/,phillypolice.com,100001-1000000,266978,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Careers | Philadelphia Police Department (PPD)
+https://www.phillypolice.com/about/core-values/,phillypolice.com,100001-1000000,266978,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Mission, Vision and Values | Philadelphia Police Department (PPD)"
+https://php.watch/about,php.watch,100001-1000000,335259,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About PHP.Watch • PHP.Watch
+https://php.watch/api,php.watch,100001-1000000,335259,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"PHP.Watch API for PHP Versions, Usage, RFC, and Changes • PHP.Watch"
+https://php.watch/articles,php.watch,100001-1000000,335259,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,PHP.Watch Articles • PHP.Watch
+https://www.alcatrazislandtickets.com/Alcatraz-Behind-The-Scenes-Tour/,alcatrazislandtickets.com,100001-1000000,540375,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Alcatraz Tickets | Alcatraz Behind-the-Scenes Tour
+https://www.alcatrazislandtickets.com/Alcatraz-Day-Tour/,alcatrazislandtickets.com,100001-1000000,540375,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Alcatraz Tickets | Alcatraz Day Tour
+https://www.alcatrazislandtickets.com/Alcatraz-Island/,alcatrazislandtickets.com,100001-1000000,540375,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Alcatraz Island Tickets | About Alcatraz Island
+https://observerbd.com/,observerbd.com,100001-1000000,141261,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://leafhomewaterfilters.com/,leafhomewaterfilters.com,100001-1000000,718290,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://expofacic.pt/bilheteira,expofacic.pt,100001-1000000,782867,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Expofacic 2026
+https://expofacic.pt/como-chegar,expofacic.pt,100001-1000000,782867,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Como Chegar - Expofacic 2026
+https://expofacic.pt/contactos,expofacic.pt,100001-1000000,782867,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Contactos - Expofacic 2026
+https://guitarcenter.pl/catalog/,guitarcenter.pl,100001-1000000,173141,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Sklep Muzyczny Guitar Center - Gwarancja Najniższej Ceny
+https://guitarcenter.pl/catalog/blog,guitarcenter.pl,100001-1000000,173141,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Blog Guitar Center
+https://guitarcenter.pl/catalog/charvel-pro-mod-plus-dinky-dk24-hh-ht-eb-black-ash-test-tomka-andrzejewskiego,guitarcenter.pl,100001-1000000,173141,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Charvel Pro-Mod Plus Dinky DK24 HH HT EB Black Ash - test Tomka Andrzejewskiego
+https://my.skgmi-gtu.ru/welcome,skgmi-gtu.ru,100001-1000000,938023,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Электронная информационно-образовательная среда СКГМИ (ГТУ)
+https://skgmi-gtu.ru/en/,skgmi-gtu.ru,100001-1000000,938023,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Home
+https://skgmi-gtu.ru/privacy,skgmi-gtu.ru,100001-1000000,938023,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,
+https://hibitdns.de/,hibitdns.de,100001-1000000,574426,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://youtube.md/,youtube.md,100001-1000000,424048,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://cui.com/,cui.com,100001-1000000,404526,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://exte.by/,exte.by,100001-1000000,629482,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,423.0,,
+https://ccgh.com.tw/,ccgh.com.tw,100001-1000000,480363,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://archi.maibec.com/fr/,maibec.com,100001-1000000,502309,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Maibec Alu | Manufacturier de revêtements en aluminium
+https://archi.maibec.com/fr/lattes/assemblees/,maibec.com,100001-1000000,502309,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Assemblées - Maibec Alu
+https://archi.maibec.com/fr/panneaux/,maibec.com,100001-1000000,502309,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Revêtements Panneaux d'aluminium - Maibec Alu
+https://app.sparkshipping.com/users/sign_in,sparkshipping.com,100001-1000000,423110,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Login - Spark Shipping
+https://lp.sparkshipping.com/get-demo,sparkshipping.com,100001-1000000,423110,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Spark Shipping Demo
+https://www.sparkshipping.com/about_us,sparkshipping.com,100001-1000000,423110,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About Spark Shipping | eCommerce Dropshipping Automation Experts Since 2013
+https://m.wondercv.com/mcv/pages/jobs/index,wondercv.com,100001-1000000,219160,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,超级简历
+https://m.wondercv.com/mcv/pages/mentors/index,wondercv.com,100001-1000000,219160,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,超级简历
+https://www.wondercv.com/agreement,wondercv.com,100001-1000000,219160,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,服务协议 - 超级简历WonderCV - 用户协议与隐私保护，安全求职指南
+https://tnindia.com/,tnindia.com,100001-1000000,453364,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://leaptel.com.au/,leaptel.com.au,100001-1000000,390483,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,403.0,,
+https://fieldor.com/pages/ATMIndustries.aspx,fieldor.com,100001-1000000,784315,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"ATM Maintenance Software: Preventive Management, ATM Management | Fieldor"
+https://fieldor.com/pages/BankIndustries.aspx,fieldor.com,100001-1000000,784315,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Bank Branch Maintenance: Quality Audits, Asset Management & Cost Control | Fieldor"
+https://fieldor.com/pages/aboutus.aspx,fieldor.com,100001-1000000,784315,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Fieldor - Transforming Facility and Asset Management
+https://magbak.com/blogs/magbak-blog,magbak.com,100001-1000000,108185,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Blog and News
+ – MagBak"
+https://magbak.com/cart,magbak.com,100001-1000000,108185,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Your Shopping Cart
+ – MagBak"
+https://magbak.com/collections,magbak.com,100001-1000000,108185,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Collections
+ – MagBak"
+https://www.hokupaamaui.com/contact,hokupaamaui.com,100001-1000000,792594,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Lahaina Resorts | Westin Maui Resort and Spa, Ka'anapali"
+https://www.hokupaamaui.com/experiences,hokupaamaui.com,100001-1000000,792594,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Dining in Lahaina | The Westin Maui Resort and Spa, Ka'anapali"
+https://www.hokupaamaui.com/faqs,hokupaamaui.com,100001-1000000,792594,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Maui Travel | The Westin Maui Resort and Spa, Ka'anapali"
+https://karriere.weicon.de/departments,weicon.de,100001-1000000,526957,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Abteilungen - WEICON GmbH & Co. KG
+https://karriere.weicon.de/departments/ausbildung-duales-studium,weicon.de,100001-1000000,526957,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Ausbildung / Duales Studium - WEICON GmbH & Co. KG
+https://karriere.weicon.de/jobs,weicon.de,100001-1000000,526957,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Freie Stellen - WEICON GmbH & Co. KG
+https://wom.co/,wom.co,100001-1000000,871815,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://balmerlawrietravelapp.com/Account/ForgotPassword,balmerlawrietravelapp.com,100001-1000000,213620,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,
+https://hostcomb.com/,hostcomb.com,100001-1000000,864622,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://www.warnerbros.nl/films,warnerbros.nl,100001-1000000,693146,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,WarnerBros.nl | Films
+https://www.warnerbros.nl/films/accountant-2,warnerbros.nl,100001-1000000,693146,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,WarnerBros.nl | The Accountant 2 | Films
+https://www.warnerbros.nl/films/alto-knights,warnerbros.nl,100001-1000000,693146,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,WarnerBros.nl | The Alto Knights | Films
+https://mebli.sale/dropshyping,mebli.sale,100001-1000000,809048,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Дропшипінг
+https://mebli.sale/ru/dogovor-publichnoj-oferty/,mebli.sale,100001-1000000,809048,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Договор публичной оферты
+https://mebli.sale/uk/,mebli.sale,100001-1000000,809048,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,"Mebli.Sale Меблі за вигідними цінами зі знижкою, Доставка по Україні зі складу у м. Київ."
+https://agiliza.se.gov.br/,agiliza.se.gov.br,100001-1000000,695724,2026-09-28T17:51:20.773349+00:00,raiz_sem_html_200,502.0,,
+https://domain-hosting.name/,domain-hosting.name,100001-1000000,114827,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://geumgang.ac.kr/,geumgang.ac.kr,100001-1000000,896265,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://www.sorasdream.com/_//,sorasdream.com,100001-1000000,892834,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,404.0,,Errore - Sora's Dream — La community italiana dedicata a Kingdom Hearts
+https://www.sorasdream.com/_/aggiornato-il-portale-dedicato-a-re-mind-ecco-le-nuove-funzioni-e-lartwork-dedicato-r344,sorasdream.com,100001-1000000,892834,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Aggiornato il portale dedicato a Re Mind: ecco le nuove funzioni e l'artwork dedicato
+https://www.sorasdream.com/_/il-trailer-del-tgs-di-kingdom-hearts-iii-remind-rivela-nuovi-dettagli-r342,sorasdream.com,100001-1000000,892834,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Il trailer del TGS di KINGDOM HEARTS III Re:Mind rivela nuovi dettagli
+https://zj3979.net/,zj3979.net,100001-1000000,854590,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://openstates.org/,openstates.org,100001-1000000,181598,2026-09-28T17:51:20.773349+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://zee7pers.de/,zee7pers.de,100001-1000000,639769,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://removeanystains.com/10-eco-friendly-cleaning-products-that-actually-work/,removeanystains.com,100001-1000000,749275,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,10 Eco-Friendly Cleaning Products That Actually Work: Non-Toxic Solutions That Cut Through Grime (2026) » Remove Any Stains
+https://removeanystains.com/about-us/,removeanystains.com,100001-1000000,749275,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About Us » Remove Any Stains
+https://removeanystains.com/black-flakes-in-washing-machine/,removeanystains.com,100001-1000000,749275,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Black Flakes in Washing Machine: How to Get Rid of Them » Remove Any Stains
+https://www.startpeople.nl/contact,startpeople.nl,100001-1000000,614315,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Contact opnemen met Start People
+https://www.startpeople.nl/ik-zoek-werk,startpeople.nl,100001-1000000,614315,2026-09-28T17:51:20.773349+00:00,excluido_conteudo_ou_status,200.0,,Start People Uitzendbureau - voor vaste en tijdelijke banen
+https://www.startpeople.nl/inschrijven,startpeople.nl,100001-1000000,614315,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Inschrijven bij Start People | Vind jouw droombaan
+https://euroimportpneumatici.com/,euroimportpneumatici.com,100001-1000000,223191,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://www.troysupply.com/-0-1-_d30,troysupply.com,100001-1000000,554856,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,中资越南0+1运营服务
+https://www.troysupply.com/-_d27,troysupply.com,100001-1000000,554856,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,越南展会参展
+https://www.troysupply.com/-_d28,troysupply.com,100001-1000000,554856,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,越南工作签证
+https://sbsuperdeluxe.com/CancelPolicy.aspx,sbsuperdeluxe.com,100001-1000000,831539,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,SB Super Deluxe
+https://sbsuperdeluxe.com/Default.aspx,sbsuperdeluxe.com,100001-1000000,831539,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Home
+https://sbsuperdeluxe.com/RefundPolicy.aspx,sbsuperdeluxe.com,100001-1000000,831539,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,SB Super Deluxe
+http://www.returnofreckoning.com/about,returnofreckoning.com,100001-1000000,143173,2026-09-28T17:51:20.773349+00:00,falha_interna,,redirecionamentos excedidos,
+http://www.returnofreckoning.com/armory,returnofreckoning.com,100001-1000000,143173,2026-09-28T17:51:20.773349+00:00,falha_interna,,redirecionamentos excedidos,
+http://www.returnofreckoning.com/forum/,returnofreckoning.com,100001-1000000,143173,2026-09-28T17:51:20.773349+00:00,falha_interna,,redirecionamentos excedidos,
+https://nudetik.com/,nudetik.com,100001-1000000,683743,2026-09-28T17:51:20.773349+00:00,sem_links_internos_elegiveis,,,
+https://www.100tip.com/about,100tip.com,100001-1000000,985171,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,About 100Tip – Football Prediction Platform | 100Tip
+https://www.100tip.com/accumulator,100tip.com,100001-1000000,985171,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Accumulator Tips Today – Football Acca Predictions | 100Tip
+https://www.100tip.com/advertise,100tip.com,100001-1000000,985171,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Advertise on 100Tip – Reach Football Betting Audiences | 100Tip
+https://886v22.com/,886v22.com,100001-1000000,755353,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://magicred.com/,magicred.com,100001-1000000,457498,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,403.0,,
+https://1yx.casino/,1yx.casino,100001-1000000,725844,2026-09-28T17:51:20.773349+00:00,robots_indisponivel,502.0,,
+https://adrevv.com/agency-pitch/,adrevv.com,100001-1000000,721141,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Agency Pitch – Ad Revv
+https://adrevv.com/business-podcasts/,adrevv.com,100001-1000000,721141,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Business Podcasts – Ad Revv
+https://adrevv.com/channel-sales-executive/,adrevv.com,100001-1000000,721141,2026-09-28T17:51:20.773349+00:00,aceito_provisorio,200.0,,Channel Sales Executive – Ad Revv
+https://definitivens.com/,definitivens.com,100001-1000000,629142,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://githomelab.ru/,githomelab.ru,100001-1000000,704885,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://wallabyhosting.net/,wallabyhosting.net,100001-1000000,388014,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://xhweb.live/,xhweb.live,100001-1000000,742263,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://sosh2ndm.ru/,sosh2ndm.ru,100001-1000000,225065,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://finvu.in/,finvu.in,100001-1000000,670520,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://altcloud.net.br/,altcloud.net.br,brasileiros,130956,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://waterpoloplanet.com/,waterpoloplanet.com,100001-1000000,865641,2026-09-28T18:44:15.780675+00:00,raiz_sem_html_200,500,,
+https://negocieipanema.com.br/,negocieipanema.com.br,brasileiros,815090,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://trampolim.sp.gov.br/,trampolim.sp.gov.br,brasileiros,843342,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://mundoobrero.es/2025/05/10/voces-contra-la-guerra/,mundoobrero.es,100001-1000000,949601,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Mundo Obrero - Voces contra la guerra
+https://mundoobrero.es/2026/04/14/salud-y-republica/,mundoobrero.es,100001-1000000,949601,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Mundo Obrero - ¡Salud y República!
+https://mundoobrero.es/2026/06/14/zinaida-yermolyeva-ganar-batallas-desde-el-laboratorio/,mundoobrero.es,100001-1000000,949601,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Mundo Obrero - Zinaida Yermolyeva, ganar batallas desde el laboratorio"
+https://www.megalab.it/cdn-cgi/l/email-protection,megalab.it,100001-1000000,290788,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,404,,Email Protection | Cloudflare
+https://ceginformacio.hu/,ceginformacio.hu,100001-1000000,115622,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,redirecionamentos excedidos,
+https://elitaofek.co.il/%D7%AA%D7%A7%D7%A0%D7%95%D7%9F/,elitaofek.co.il,100001-1000000,780964,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,תקנון - Elita Ofek food
+https://elitaofek.co.il/%d7%90%d7%9c%d7%99%d7%98%d7%94-%d7%9c%d7%a2%d7%a1%d7%a7%d7%99%d7%9d/,elitaofek.co.il,100001-1000000,780964,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,אליטה לעסקים - Elita Ofek food
+https://elitaofek.co.il/%d7%94%d7%a1%d7%99%d7%a4%d7%95%d7%a8-%d7%a9%d7%9c%d7%99/,elitaofek.co.il,100001-1000000,780964,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,הסיפור שלי - Elita Ofek food
+https://db.cbservices.org/collaborators.nsf/SignOn,cbservices.org,100001-1000000,330839,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Christian Brothers Services Collaborators Section
+https://www.cbservices.org/about/,cbservices.org,100001-1000000,330839,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,About Us | Christian Brothers Services
+https://www.cbservices.org/about/employment-opportunities/,cbservices.org,100001-1000000,330839,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Employment Opportunities | Christian Brothers Services
+https://www.ginza-nagano.jp/blogs/lifestyle,ginza-nagano.jp,100001-1000000,924540,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,『つなぐ』WEB版 Lifestyle of Shinshu | 銀座NAGANO しあわせ信州シェアスペース
+https://www.ginza-nagano.jp/blogs/news,ginza-nagano.jp,100001-1000000,924540,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,お知らせ | 銀座NAGANO しあわせ信州シェアスペース
+https://www.ginza-nagano.jp/blogs/news/2026-12th-anniversary,ginza-nagano.jp,100001-1000000,924540,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,おかげさまで12周年「銀座NAGANO感謝祭」を10月24日(土)・25日(日)に開催します！ | 銀座NAGANO しあわせ信州シェアスペース
+https://www.sohohoteles.com/aguadulce-almeria/,sohohoteles.com,100001-1000000,892505,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Aguadulce - Almeria - Soho Boutique Hotels
+https://www.sohohoteles.com/apartamentos-moon-dreams-puerto-2/,sohohoteles.com,100001-1000000,892505,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Apartamentos Moon Dreams Puerto - Soho Boutique Hotels
+https://www.sohohoteles.com/apartamentos-sb-hoy-nmpl-gran-via-2-llaves/,sohohoteles.com,100001-1000000,892505,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Apartamentos SB Hoy No Me Puedo Levantar - Gran Vía
+https://news.qingflow.com/76day2026/,qingflow.com,100001-1000000,554336,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,轻流2026 · 76Day AI无代码探索者大会 — AI上岗，业务增长
+https://news.qingflow.com/category/customer-case/,qingflow.com,100001-1000000,554336,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,客户案例 | 轻流_AI无代码解决方案_低代码_零代码案例白皮书
+https://news.qingflow.com/category/honor/,qingflow.com,100001-1000000,554336,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,荣誉 | 轻流_AI无代码解决方案_低代码_零代码案例白皮书
+https://marechalnews.com.br/,marechalnews.com.br,brasileiros,564748,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,403,,
+https://xc40forums.co.uk/carvertical/,xc40forums.co.uk,100001-1000000,886499,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Car Vertical Discount Code - 20% off at Car Vertical
+https://xc40forums.co.uk/gap/,xc40forums.co.uk,100001-1000000,886499,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,ALA Gap Insurance Discount Code - Save 10%
+https://silveroak.com/cart,silveroak.com,100001-1000000,637555,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Your Shopping Cart
+ – Silver Oak Cellars"
+https://silveroak.com/collections/2022-alexander-valley-cabernet-sauvignon,silveroak.com,100001-1000000,637555,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"2022 Alexander Valley Cabernet Sauvignon
+ – Silver Oak Cellars"
+https://silveroak.com/collections/alexander-valley-wine,silveroak.com,100001-1000000,637555,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Alexander Valley Cabernet Sauvignon Wine | Silver Oak Cellars
+https://revistatopicos.com.br/artigos/,revistatopicos.com.br,brasileiros,877619,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Artigos | Revista Tópicos | Qualis A2
+https://revistatopicos.com.br/categoria/ciencias-agrarias,revistatopicos.com.br,brasileiros,877619,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Artigos | Revista Tópicos | Qualis A2
+https://revistatopicos.com.br/categoria/ciencias-biologicas,revistatopicos.com.br,brasileiros,877619,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Artigos | Revista Tópicos | Qualis A2
+https://sistemafamato.org.br/,sistemafamato.org.br,brasileiros,937844,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://hotdreams.com.br/,hotdreams.com.br,brasileiros,793017,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://dns.br/,dns.br,brasileiros,2558,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://www.shop.vishes.de/2-Wahl,vishes.de,100001-1000000,993795,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,2. Wahl - Handmade Mode mit kleinen Makeln günstig | Vishes
+https://www.shop.vishes.de/AB-120-EUR,vishes.de,100001-1000000,993795,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Gratisartikel - Gratis Geschenke ab Bestellwert | Vishes - V
+https://www.shop.vishes.de/Vishes-Extra-langes-Zipfelkleid-aus-Samt-mit-Rueschen-an-den-Aermeln-im-Lagenlook-braun-44,vishes.de,100001-1000000,993795,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Vishes Extra langes Zipfelkleid aus Samt mit Rüschen an den
+https://www.mutoonline.com/2023/12/22/resources/,mutoonline.com,100001-1000000,813125,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,RESOURCES - MUTO ONLINE
+https://www.mutoonline.com/about/,mutoonline.com,100001-1000000,813125,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,About - MUTO ONLINE
+https://www.mutoonline.com/category/blog/,mutoonline.com,100001-1000000,813125,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Blog - MUTO ONLINE
+https://www.pollfish.com/about-us/,pollfish.com,100001-1000000,129522,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Resources - Pollfish Survey Platform
+https://www.pollfish.com/accessibility-statement,pollfish.com,100001-1000000,129522,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Accessibility Statement - Pollfish Survey Platform
+https://www.pollfish.com/contact,pollfish.com,100001-1000000,129522,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Contact - Pollfish Survey Platform
+https://help.revisionvillage.com/en,revisionvillage.com,100001-1000000,301557,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Revision Village Knowledge Base
+https://help.revisionvillage.com/en/kb-tickets/new,revisionvillage.com,100001-1000000,301557,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Contact us | Revision Village Knowledge Base
+https://www.revisionvillage.com/answers-to-student-questions/,revisionvillage.com,100001-1000000,301557,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,IB Student Q&A | Revision Village
+https://mapping.proag.com/rmtwebcropmap,proag.com,100001-1000000,873656,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,ProAg Login
+https://www.proag.com/about-us/,proag.com,100001-1000000,873656,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,About Us - ProAg
+https://www.proag.com/about-us/our-people/,proag.com,100001-1000000,873656,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Our People - ProAg
+https://vteximg.com.br/,vteximg.com.br,brasileiros,12786,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://lojalhd.com.br/,lojalhd.com.br,brasileiros,633518,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://www.tinn.ir/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%86%D8%AC%D9%85%D9%86-%D8%B5%D9%86%D9%81%DB%8C-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%87%D8%A7%DB%8C-%D8%B1%DB%8C%D9%84%DB%8C-31,tinn.ir,100001-1000000,166702,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,انجمن صنفی شرکت های ریلی
+https://www.tinn.ir/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%B1%D8%A7%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AD%D9%85%D9%84-%D9%86%D9%82%D9%84-%D8%AC%D8%A7%D8%AF%D9%87-%D8%A7%DB%8C-22,tinn.ir,100001-1000000,166702,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,سازمان راهداری و حمل و نقل جاده ای
+https://www.tinn.ir/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%87%D9%88%D8%A7%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1%DB%8C-43,tinn.ir,100001-1000000,166702,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,502,,502 Bad Gateway
+https://italianismo.com.br/1000-sobrenomes-italianos-mais-comuns/,italianismo.com.br,brasileiros,364677,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Sobrenomes italianos: veja os 1.000 mais comuns e descubra suas origens
+https://italianismo.com.br/agenda-italia/,italianismo.com.br,brasileiros,364677,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Festas italianas: agenda de eventos por mês, cidade e região - Italianismo – Notícias sobre a Itália"
+https://italianismo.com.br/antonelli-come-espaguete-trofeu-vitoria-gp-italia/,italianismo.com.br,brasileiros,364677,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Você viu? Antonelli come espaguete no troféu após vitória histórica no GP da Itália
+https://portalpostal.com.br/,portalpostal.com.br,brasileiros,432565,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://univercidade.br/,univercidade.br,brasileiros,951152,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://www.novobebe.com.br/basico-bebe/,novobebe.com.br,brasileiros,816641,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Body Bebê Branco Liso | Comprar Online
+https://www.novobebe.com.br/cdn-cgi/l/email-protection,novobebe.com.br,brasileiros,816641,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,404,,Email Protection | Cloudflare
+https://www.novobebe.com.br/enxoval/,novobebe.com.br,brasileiros,816641,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Loja Enxoval Bebê | Enxovais Para Bebês Meninas e Meninos
+https://1distribuidorcuritiba.com.br/areas1d.php,1distribuidorcuritiba.com.br,brasileiros,751489,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Cartorio Distribuidor
+https://1distribuidorcuritiba.com.br/default/index.php,1distribuidorcuritiba.com.br,brasileiros,751489,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Pedido de Certidao
+https://1distribuidorcuritiba.com.br/informacoes1d.php,1distribuidorcuritiba.com.br,brasileiros,751489,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Cartorio Distribuidor
+https://inforgeneses.com.br/,inforgeneses.com.br,brasileiros,705666,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='inforgeneses.com.br', port=443): Read timed out. (read timeout=20)",
+https://cdhu.sp.gov.br/,cdhu.sp.gov.br,brasileiros,117481,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='www.cdhu.sp.gov.br', port=443): Read timed out. (read timeout=20)",
+https://mvoutlet.com.br/,mvoutlet.com.br,brasileiros,735791,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='mvoutlet.com.br', port=443): Read timed out. (read timeout=20)",
+https://useepulari.com.br/,useepulari.com.br,brasileiros,401321,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='useepulari.com.br', port=443): Read timed out. (read timeout=20)",
+https://www.cassilandianoticias.com.br/cassilandia,cassilandianoticias.com.br,brasileiros,629192,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Cassilândia - Cassilândia Notícias
+https://www.cassilandianoticias.com.br/cassilandia/br158-mortos-em-colisao-frontal-de-carretas-tinham-31-e-58-anos,cassilandianoticias.com.br,brasileiros,629192,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='www.cassilandianoticias.com.br', port=443): Read timed out. (read timeout=20)",
+https://www.cassilandianoticias.com.br/cassilandia/calor-extremo-faz-estado-suspender-atividades-fisicas-nas-escolas-de-ms,cassilandianoticias.com.br,brasileiros,629192,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='www.cassilandianoticias.com.br', port=443): Read timed out. (read timeout=20)",
+https://ufvjm.edu.br/,ufvjm.edu.br,brasileiros,104825,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='ufvjm.edu.br', port=443): Read timed out. (read timeout=20)",
+https://touchware.cz/cs,touchware.cz,100001-1000000,743579,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,TOUCHWARE
+https://touchware.cz/automatizace-a-dohled-prumyslovych-technologii/,touchware.cz,100001-1000000,743579,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,TOUCHWARE
+https://touchware.cz/cs//bezpecnost-pocitacovych-siti,touchware.cz,100001-1000000,743579,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='touchware.cz', port=443): Read timed out. (read timeout=20)",
+https://comunidadebdil.com.br/,comunidadebdil.com.br,brasileiros,773465,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='comunidadebdil.com.br', port=443): Read timed out. (read timeout=20)",
+https://mmcb.com.br/,mmcb.com.br,brasileiros,414361,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://phytoterapica.com.br/,phytoterapica.com.br,brasileiros,629334,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='phytoterapica.com.br', port=443): Read timed out. (read timeout=20)",
+https://kingoflenses.com.br/,kingoflenses.com.br,brasileiros,705710,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='www.kingoflenses.com.br', port=443): Read timed out. (read timeout=20)",
+https://loja7fujiicosmeticos.com.br/,loja7fujiicosmeticos.com.br,brasileiros,718298,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://www.snixykitchen.com/about/,snixykitchen.com,100001-1000000,596363,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Snixy Kitchen | Bay Area food blog
+https://www.snixykitchen.com/meal-type/desserts/,snixykitchen.com,100001-1000000,596363,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Gluten-Free Dessert Recipes - Snixy Kitchen
+https://www.snixykitchen.com/meal-type/desserts/cakes-cupcakes/,snixykitchen.com,100001-1000000,596363,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Gluten-Free Cake Recipes - Snixy Kitchen
+https://ajuda.tudonet.com.br/ajuda/como-emitir-cupom-fiscal-nfc-e/,tudonet.com.br,brasileiros,844180,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Como emitir cupom fiscal NFC-e? - TudoNet - Ajuda e Suporte
+https://ajuda.tudonet.com.br/ajuda/como-emitir-nota-fiscal-nf-e/,tudonet.com.br,brasileiros,844180,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Como emitir nota fiscal (NF-e) - TudoNet - Ajuda e Suporte
+https://ajuda.tudonet.com.br/ajuda/como-usar-o-tef-com-maquininha-do-mercado-pago/,tudonet.com.br,brasileiros,844180,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Como usar o TEF com maquininha do Mercado Pago? - TudoNet - Ajuda e Suporte
+https://futurasistemas.com.br/,futurasistemas.com.br,brasileiros,157619,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://apac.pe.gov.br/,apac.pe.gov.br,brasileiros,760236,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='apac.pe.gov.br', port=443): Read timed out. (read timeout=20)",
+https://significados.com.br/,significados.com.br,brasileiros,156980,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='significados.com.br', port=443): Read timed out. (read timeout=20)",
+https://alupapromocoes.com.br/blog,alupapromocoes.com.br,brasileiros,759183,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Blog | alupa
+https://alupapromocoes.com.br/categorias,alupapromocoes.com.br,brasileiros,759183,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='alupapromocoes.com.br', port=443): Read timed out. (read timeout=20)",
+https://alupapromocoes.com.br/cupons,alupapromocoes.com.br,brasileiros,759183,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='alupapromocoes.com.br', port=443): Read timed out. (read timeout=20)",
+https://sethi3d.com.br/,sethi3d.com.br,brasileiros,999633,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='sethi3d.com.br', port=443): Read timed out. (read timeout=20)",
+https://transparencia.mg.gov.br/,transparencia.mg.gov.br,brasileiros,843421,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='www.transparencia.mg.gov.br', port=443): Read timed out. (read timeout=20)",
+https://elointernet.com.br/,elointernet.com.br,brasileiros,421038,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,"HTTPSConnectionPool(host='elointernet.com.br', port=443): Read timed out. (read timeout=20)",
+https://ima.sp.gov.br/,ima.sp.gov.br,brasileiros,190290,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://sellercorp.com.br/,sellercorp.com.br,brasileiros,291952,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://rrfontes.com.br/,rrfontes.com.br,brasileiros,623979,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://www.ferragensnegrao.com.br/catalogo/abrasivos,ferragensnegrao.com.br,brasileiros,784092,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='www.ferragensnegrao.com.br', port=443): Read timed out. (read timeout=20)",
+https://www.ferragensnegrao.com.br/catalogo/acabamentos,ferragensnegrao.com.br,brasileiros,784092,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Ferragens Negrão - A melhor opção de negócios
+https://www.ferragensnegrao.com.br/catalogo/acerosid,ferragensnegrao.com.br,brasileiros,784092,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Ferragens Negrão - A melhor opção de negócios
+https://aviatorx.com.br/aposta/,aviatorx.com.br,brasileiros,590345,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Aviator aposta: como jogar online e escolher plataforma
+https://aviatorx.com.br/app/,aviatorx.com.br,brasileiros,590345,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Aviator app: download, APK, Android e como iniciar o jogo em 2026"
+https://aviatorx.com.br/badminton/,aviatorx.com.br,brasileiros,590345,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Badminton: regras e guia básico para começar
+https://cockpitextremeracing.com.br/,cockpitextremeracing.com.br,brasileiros,772987,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://falandodeviagem.com.br/,falandodeviagem.com.br,brasileiros,881546,2026-09-28T18:44:15.780675+00:00,raiz_sem_html_200,403,,
+https://faurgs.com.br/concursos/,faurgs.com.br,brasileiros,962094,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='faurgs.com.br', port=443): Read timed out. (read timeout=20)",
+https://faurgs.com.br/processo-seletivo/processo-seletivo-simplificado-pessoa-fisica/,faurgs.com.br,brasileiros,962094,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='faurgs.com.br', port=443): Read timed out. (read timeout=20)",
+https://www.faurgs.com.br/compras/para-fornecedores/,faurgs.com.br,brasileiros,962094,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Para Fornecedores – FAURGS
+https://eixos.com.br/colunas/a-transicao-explicada/,eixos.com.br,brasileiros,520462,2026-09-28T18:44:15.780675+00:00,falha_interna,,"HTTPSConnectionPool(host='eixos.com.br', port=443): Read timed out. (read timeout=20)",
+https://eixos.com.br/colunas/bernardo-bezerra/,eixos.com.br,brasileiros,520462,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Coluna de Bernardo Bezerra | eixos
+https://eixos.com.br/colunas/coluna-do-gauto/,eixos.com.br,brasileiros,520462,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Coluna do Gauto | eixos
+https://idltelecom.com.br/contratos.html,idltelecom.com.br,brasileiros,711313,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Contratos - IDL Internet
+https://idltelecom.com.br/index.html,idltelecom.com.br,brasileiros,711313,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"IDL Internet - Melhor Internet fibra óptica e rural - Salinas, Rubelita e Novorizonte"
+https://www.riolabor.com.br/informacoes_institucionais.html,riolabor.com.br,brasileiros,828591,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,RioLabor
+https://xblox.com.br/catalog/all-categories,xblox.com.br,brasileiros,851564,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Categorias de Contas de Blox Fruits | XBlox
+https://xblox.com.br/catalog/all-products,xblox.com.br,brasileiros,851564,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Catálogo de Contas de Blox Fruits | XBlox
+https://xblox.com.br/catalog/category/contas-com-racas-v4,xblox.com.br,brasileiros,851564,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Contas Com Raças V4 | Compre com PIX na XBlox
+https://crea-rj.org.br/,crea-rj.org.br,brasileiros,424964,2026-09-28T18:44:15.780675+00:00,raiz_sem_html_200,403,,
+https://guiadacozinha.com.br/assados/,guiadacozinha.com.br,brasileiros,175789,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,
+https://guiadacozinha.com.br/assados/cookies/,guiadacozinha.com.br,brasileiros,175789,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,
+https://guiadacozinha.com.br/assados/pao/,guiadacozinha.com.br,brasileiros,175789,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,
+https://ajuda.burh.com.br/pt-BR,burh.com.br,brasileiros,504743,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Início | Burh Help Center
+https://burh.com.br/autenticacao,burh.com.br,brasileiros,504743,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Burh - Busca grátis de vagas de emprego
+https://burh.com.br/autenticacao/entrar,burh.com.br,brasileiros,504743,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Burh - Busca grátis de vagas de emprego
+https://99contratos.com.br/faq.html,99contratos.com.br,brasileiros,756117,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Ajuda e Perguntas Frequentes - Modelos de Contratos em Word e PDF - 99Contratos
+https://99contratos.com.br/quem-somos.html,99contratos.com.br,brasileiros,756117,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Sobre a 99Contratos | LegalTech de Contratos Personalizado
+https://99contratos.com.br/tipo-contrato.html,99contratos.com.br,brasileiros,756117,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Escolha o seu contrato personalizado | Modelos Word e PDF
+https://gerencianet.com.br/,gerencianet.com.br,brasileiros,126658,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+http://www.oxynet.com.br/site/,oxynet.com.br,brasileiros,740525,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,| Oxynet - Soluções Web
+http://www.oxynet.com.br/site/fale-conosco/,oxynet.com.br,brasileiros,740525,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Fale Conosco | Oxynet - Soluções Web
+http://www.oxynet.com.br/site/suporte/perguntas-frequentes-f-a-q/,oxynet.com.br,brasileiros,740525,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Perguntas Frequentes F.A.Q. | Oxynet - Soluções Web
+https://sumup.com.br/,sumup.com.br,brasileiros,708925,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://www.noticiasautomotivas.com.br/author/eber/,noticiasautomotivas.com.br,brasileiros,66319,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Eber do Carmo - Notícias Automotivas
+https://www.noticiasautomotivas.com.br/author/moriah/,noticiasautomotivas.com.br,brasileiros,66319,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Ricardo de Oliveira - Notícias Automotivas
+https://www.noticiasautomotivas.com.br/avaliacao-hyundai-i20-ultimate-2027-custando-r-139-mil-cobra-caro-por-um-interior-que-decepciona-com-muito-plastico/,noticiasautomotivas.com.br,brasileiros,66319,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Avaliação Hyundai i20 Ultimate 2027: Custando R$ 139 mil, cobra caro por um interior que decepciona com muito plástico - Notícias Automotivas"
+https://newbe.com.br/beneficio-flexivel/,newbe.com.br,brasileiros,593524,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Benefício Flexível
+https://newbe.com.br/blog/,newbe.com.br,brasileiros,593524,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Blog - Newbe
+https://newbe.com.br/newbe-vagas/,newbe.com.br,brasileiros,593524,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Vagas - Newbe
+https://residentevil.com.br/animacoes/,residentevil.com.br,brasileiros,861087,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Animações - REVIL |
+https://residentevil.com.br/apoiadores/,residentevil.com.br,brasileiros,861087,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Apoiadores (Membros do YouTube) - REVIL |
+https://residentevil.com.br/artigos/ainda-vale-a-pena-jogar-o-fatal-frame-2-original/,residentevil.com.br,brasileiros,861087,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Ainda vale a pena jogar o Fatal Frame 2 original? - REVIL |
+https://correiodoestado.com.br/acessibilidade/,correiodoestado.com.br,brasileiros,126521,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Acessibilidade - Correio do Estado
+https://correiodoestado.com.br/afiliado/,correiodoestado.com.br,brasileiros,126521,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,afiliação - Correio do Estado
+https://correiodoestado.com.br/atendimento/,correiodoestado.com.br,brasileiros,126521,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Fale Conosco - Correio do Estado
+https://minhaarea.sp.gov.br/,minhaarea.sp.gov.br,brasileiros,415776,2026-09-28T18:44:15.780675+00:00,robots_proibe,,,
+https://app.easyren.com.br/Autenticacao/IdentificaEmpresa,easyren.com.br,brasileiros,961302,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Empresa - Rensoftware
+https://easyren.com.br/cdn-cgi/l/email-protection,easyren.com.br,brasileiros,961302,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,404,,Email Protection | Cloudflare
+https://easyren.com.br/pages/planos.php,easyren.com.br,brasileiros,961302,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,EasyRen - Planos
+https://promocao.vinilrecords.com.br/voucher50,vinilrecords.com.br,brasileiros,599491,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,404,,
+https://vinilrecords.com.br/artistas/,vinilrecords.com.br,brasileiros,599491,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Artistas - Vinil Records
+https://vinilrecords.com.br/blog/,vinilrecords.com.br,brasileiros,599491,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Blog - Vinil Records
+https://e-unicred.com.br/,e-unicred.com.br,brasileiros,448305,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+http://wetshop.wetnwild.com.br/pagina-institucional/precos,wetnwild.com.br,brasileiros,575687,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Wet’nWild - Wetshop
+https://wet.wetshop.wetnwild.com.br/enaldinho-no-wet-2026,wetnwild.com.br,brasileiros,575687,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Enaldinho no Wet
+https://wet.wetshop.wetnwild.com.br/joao-gomes-2026,wetnwild.com.br,brasileiros,575687,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,João Gomes no Wet
+https://agenciasus.org.br/agsusacolhedora/,agenciasus.org.br,brasileiros,319673,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,AgSUS Acolhedora - AgSUS
+https://agenciasus.org.br/area-do-medico/,agenciasus.org.br,brasileiros,319673,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Área do Médico - AgSUS
+https://agenciasus.org.br/area-gestor/,agenciasus.org.br,brasileiros,319673,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Área Gestor - AgSUS
+https://www.britishcouncil.org.br/aprenda-ingles,britishcouncil.org.br,brasileiros,565666,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Conheça nossos cursos online e alguns recursos gratuitos
+https://www.britishcouncil.org.br/aprenda-ingles/cursos-online,britishcouncil.org.br,brasileiros,565666,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Cursos on-line do British Council
+https://www.britishcouncil.org.br/atividades,britishcouncil.org.br,brasileiros,565666,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Nosso trabalho no Brasil | British Council
+https://www.kipling.com.br/Acessorios/Carteira,kipling.com.br,brasileiros,510010,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Personalize seu Natal com as Carteiras Kipling Mais Adoráveis! - Kipling
+https://www.kipling.com.br/Mochilas/Laptop,kipling.com.br,brasileiros,510010,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Mochila Para Laptop: Práticas e Super Estilosas - Kipling
+https://www.kipling.com.br/Acessorios/Chaveiros,kipling.com.br,brasileiros,510010,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Chaveiros Kipling: O Presente Perfeito para os Fãs da Marca! - Kipling
+https://managementminds.com.br/,managementminds.com.br,brasileiros,807654,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://orbenk.com.br/agradecimento/,orbenk.com.br,brasileiros,818811,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Agradecimento - Orbenk
+https://orbenk.com.br/blog/,orbenk.com.br,brasileiros,818811,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Blog Inicio - Orbenk
+https://orbenk.com.br/compliance/,orbenk.com.br,brasileiros,818811,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Compliance - Orbenk
+https://cobexpress.com.br/,cobexpress.com.br,brasileiros,597156,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://mundodascriancasjundiai.com.br/2026/07/01/mundo-das-criancas-tera-programacao-especial-com-oficinas-e-brinquedos-inflaveis-nas-ferias-de-julho/,mundodascriancasjundiai.com.br,brasileiros,968046,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Mundo das Crianças terá programação especial com oficinas e brinquedos infláveis nas férias de julho – Mundo das Crianças
+https://mundodascriancasjundiai.com.br/2026/07/08/apos-revitalizacao-foguete-do-mundo-das-criancas-e-reaberto-ao-publico-neste-feriado-9/,mundodascriancasjundiai.com.br,brasileiros,968046,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Após revitalização foguete do Mundo das Crianças é reaberto ao público neste feriado (9) – Mundo das Crianças
+https://mundodascriancasjundiai.com.br/2026/07/14/mundo-das-criancas-inicia-programacao-especial-de-ferias-com-oficinas-e-brincadeiras/,mundodascriancasjundiai.com.br,brasileiros,968046,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Mundo das Crianças inicia programação especial de férias com oficinas e brincadeiras – Mundo das Crianças
+https://sintesetecnologia.com.br/,sintesetecnologia.com.br,brasileiros,333966,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,403,,
+https://whmcs.hahost.com.br/cloud-hosting/,hahost.com.br,brasileiros,516140,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,502,,502 Bad Gateway
+https://whmcs.hahost.com.br/domain-pricing,hahost.com.br,brasileiros,516140,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,502,,502 Bad Gateway
+https://whmcs.hahost.com.br/domain-registration,hahost.com.br,brasileiros,516140,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,502,,502 Bad Gateway
+https://querouai.com.br/,querouai.com.br,brasileiros,826146,2026-09-28T18:44:15.780675+00:00,robots_proibe,,,
+https://diariodonordeste.com.br/,diariodonordeste.com.br,brasileiros,950891,2026-09-28T18:44:15.780675+00:00,falha_recuperacao,,redirecionamento externo ou domínio em feed,
+https://tjpe.jus.br/,tjpe.jus.br,brasileiros,77497,2026-09-28T18:44:15.780675+00:00,robots_proibe,,,
+https://shootinghouse.com.br/,shootinghouse.com.br,brasileiros,61250,2026-09-28T18:44:15.780675+00:00,robots_proibe,,,
+https://www.erp.objetivosistemas.com.br/login,objetivosistemas.com.br,brasileiros,216561,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,OBJETIVO ERP - Gestão | Login
+https://www.objetivosistemas.com.br/2024/07/04/,objetivosistemas.com.br,brasileiros,216561,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"julho 4, 2024 - Objetivo Sistemas"
+https://www.objetivosistemas.com.br/author/objetivo/,objetivosistemas.com.br,brasileiros,216561,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"objetivo, Autor em Objetivo Sistemas"
+https://isotop.com.br/,isotop.com.br,brasileiros,724232,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://baraodemaua.br/acessibilidade,baraodemaua.br,brasileiros,716101,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Acessibilidade - Barão de Mauá
+https://baraodemaua.br/area/aluno,baraodemaua.br,brasileiros,716101,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Login - Barão de Mauá
+https://baraodemaua.br/area/professor,baraodemaua.br,brasileiros,716101,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Login - Barão de Mauá
+https://primebeneficios.com.br/Contato/,primebeneficios.com.br,brasileiros,317557,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Prime - Beneficios em Cartões
+https://primebeneficios.com.br/Denuncia/,primebeneficios.com.br,brasileiros,317557,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Prime - Beneficios em Cartões
+https://primebeneficios.com.br/Integridade/,primebeneficios.com.br,brasileiros,317557,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Prime - Beneficios em Cartões
+https://ibge.gov.br/,ibge.gov.br,institucional_br,0,2026-09-28T18:44:15.780675+00:00,robots_indisponivel,502,,
+https://diariodolitoral.com.br/,diariodolitoral.com.br,brasileiros,15828,2026-09-28T18:44:15.780675+00:00,raiz_sem_html_200,403,,
+https://escolaweb.com.br/blog/,escolaweb.com.br,brasileiros,635497,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Blog - Escolaweb
+https://escolaweb.com.br/conteudos/,escolaweb.com.br,brasileiros,635497,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Conteúdos - Escolaweb
+https://escolaweb.com.br/demonstracao-2/,escolaweb.com.br,brasileiros,635497,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Escolaweb · Gestão escolar que a equipe entende no primeiro dia - Escolaweb
+https://revisaprev.com.br/aposentadoria/,revisaprev.com.br,brasileiros,722394,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Aposentadoria pelo INSS sem burocracia · RevisaPrev
+https://revisaprev.com.br/aviso-de-privacidade/,revisaprev.com.br,brasileiros,722394,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Aviso de Privacidade · RevisaPrev
+https://revisaprev.com.br/blog/,revisaprev.com.br,brasileiros,722394,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Blog e central de conteúdo · RevisaPrev
+https://salvaimerainha.org.br/login-devoto/,salvaimerainha.org.br,brasileiros,695394,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Login Devoto - Associação Nossa Senhora de Fátima
+https://salvaimerainha.org.br/adesivo-para-a-lataria-do-carro/,salvaimerainha.org.br,brasileiros,695394,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Adesivo para a lataria do carro - Solicite já aqui
+https://salvaimerainha.org.br/ajudando-as-irmas-clarissas-em-obra-de-mosteiro/,salvaimerainha.org.br,brasileiros,695394,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Ajudando as Irmãs Clarissas nas obras do Mosteiro
+https://oesquadraodeelite.com.br/concurso-tce-ap-r-50-mil-para-novo-edital-aprovado/,oesquadraodeelite.com.br,brasileiros,687313,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Concurso TCE AP: R$ 50 mil para novo edital aprovado - Esquadrão de Elite
+https://oesquadraodeelite.com.br/concurso-tj-mg-prorrogacao-e-cobrada-pelo-sindicato/,oesquadraodeelite.com.br,brasileiros,687313,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Concurso TJ MG: prorrogação é cobrada pelo sindicato - Esquadrão de Elite
+https://oesquadraodeelite.com.br/cursos/,oesquadraodeelite.com.br,brasileiros,687313,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Arquivo Cursos - Esquadrão de Elite
+https://pathoweb.com.br/login/auth,pathoweb.com.br,brasileiros,639217,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Patho Web
+https://pathoweb.com.br/login/auth?format=,pathoweb.com.br,brasileiros,639217,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Patho Web
+https://impulsopark.com.br/arena-imp-parque-trampolins/,impulsopark.com.br,brasileiros,794912,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Arena IMP Parque de Trampolins | Impulso Park
+https://impulsopark.com.br/atividades-radicais-seguranca-sp/,impulsopark.com.br,brasileiros,794912,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Atividades radicais com Segurança em SP | Impulso Park
+https://impulsopark.com.br/basket-sobre-trampolim-sp/,impulsopark.com.br,brasileiros,794912,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Basket sobre Trampolim em SP | Impulso Park
+https://bcb.gov.br/,bcb.gov.br,institucional_br,0,2026-09-28T18:44:15.780675+00:00,sem_links_internos_elegiveis,,,
+https://lps.altoqi.com.br/portal-bim,altoqi.com.br,brasileiros,340790,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Portal BIM
+https://lps.altoqi.com.br/servicos-de-consultoria-bim,altoqi.com.br,brasileiros,340790,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,BIM One
+https://www.altoqi.com.br/carreiras,altoqi.com.br,brasileiros,340790,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Carreiras - AltoQi
+https://www.morasha.com.br/antissemitismo/espanha-epicentro-da-onda-anti-israel-na-europa.html,morasha.com.br,brasileiros,943150,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Espanha, epicentro da onda anti-Israel na Europa - Morashá"
+https://www.morasha.com.br/antissemitismo/o-novo-antissemitismo-nos-estados-unidos.html,morasha.com.br,brasileiros,943150,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,O novo antissemitismo nos Estados Unidos - Morashá
+https://www.morasha.com.br/arte-e-cultura/a-broadway-dos-judeus.html,morasha.com.br,brasileiros,943150,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,A Broadway dos judeus - Morashá
+https://sandrelimiranda.com.br/agents-2/,sandrelimiranda.com.br,brasileiros,689043,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Corretores - Sandreli Miranda
+https://sandrelimiranda.com.br/alphaville-fortaleza/,sandrelimiranda.com.br,brasileiros,689043,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Alphaville Fortaleza - Sandreli Miranda
+https://sandrelimiranda.com.br/alto-padrao/,sandrelimiranda.com.br,brasileiros,689043,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Alto Padrão - Sandreli Miranda
+https://alabarce.net.br/cdn-cgi/l/email-protection,alabarce.net.br,brasileiros,566728,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,404,,Email Protection | Cloudflare
+https://alabarce.net.br/favorites,alabarce.net.br,brasileiros,566728,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,401,,
+https://alabarce.net.br/login,alabarce.net.br,brasileiros,566728,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Entrar - DELIVERY ALABARCE
+https://mawwal.com.br/apps/downloads,mawwal.com.br,brasileiros,808592,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Mawwal Arábia Brasil
+https://mawwal.com.br/cart,mawwal.com.br,brasileiros,808592,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Seu Carrinho de Compras – Mawwal Arábia Brasil
+https://mawwal.com.br/cdn-cgi/l/email-protection,mawwal.com.br,brasileiros,808592,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,404,,Email Protection | Cloudflare
+https://megalink.net.br/ajuda,megalink.net.br,brasileiros,563881,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Se liga na dica - Vídeos com ajuda ao cliente
+https://megalink.net.br/ajuda/,megalink.net.br,brasileiros,563881,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Se liga na dica - Vídeos com ajuda ao cliente
+https://megalink.net.br/contatos-uteis/,megalink.net.br,brasileiros,563881,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Entre em contato com a megalink
+https://www.ortopedicaribeiraopreto.com.br/almofada-de-latex-para-protecao-do-coccix/p,ortopedicaribeiraopreto.com.br,brasileiros,441821,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,
+https://www.ortopedicaribeiraopreto.com.br/almofada-ortopedica-anatomica-pro-coluna/p,ortopedicaribeiraopreto.com.br,brasileiros,441821,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Almofada Ortopédica Anatômica Pró Coluna - Ortopédica Ribeirão Preto
+https://www.ortopedicaribeiraopreto.com.br/almofada-termica-eletrica/p,ortopedicaribeiraopreto.com.br,brasileiros,441821,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Almofada Térmica Elétrica - Ortopédica Ribeirão Preto
+https://aepatrimonio.com.br/aluguel/apartamento/sorocaba/alem-ponte/,aepatrimonio.com.br,brasileiros,757547,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Apartamentos para alugar em Além Ponte, Sorocaba - SP"
+https://aepatrimonio.com.br/aluguel/apartamento/sorocaba/alto-da-boa-vista/,aepatrimonio.com.br,brasileiros,757547,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Apartamentos para alugar em Alto da Boa Vista, Sorocaba - SP"
+https://aepatrimonio.com.br/aluguel/apartamento/sorocaba/campolim/,aepatrimonio.com.br,brasileiros,757547,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,"Apartamentos para alugar em Campolim, Sorocaba - SP"
+https://iclips.com.br/about-us/,iclips.com.br,brasileiros,597804,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Sobre iClips - iClips
+https://iclips.com.br/biblioteca-de-cases-iclips/,iclips.com.br,brasileiros,597804,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,200,,Biblioteca de cases | iClips - iClips
+https://iclips.com.br/blog/,iclips.com.br,brasileiros,597804,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Home - iClips blog
+https://cidadaonarede.nic.br/pt/,nic.br,institucional_br,0,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Cidadão na Rede
+https://cursoseventos.nic.br/agenda,nic.br,institucional_br,0,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Agenda
+https://nic.br/about-nic-br/,nic.br,institucional_br,0,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,NIC.br - About NIC.br
+https://ajuda.sympla.com.br/hc/pt-br,sympla.com.br,brasileiros,7073,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,403,,Just a moment...
+https://ajuda.sympla.com.br/hc/pt-br/,sympla.com.br,brasileiros,7073,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,403,,Just a moment...
+https://ajuda.sympla.com.br/hc/pt-br/requests/new,sympla.com.br,brasileiros,7073,2026-09-28T18:44:15.780675+00:00,excluido_conteudo_ou_status,403,,Just a moment...
+https://www.gelox.com.br/como-comprar,gelox.com.br,brasileiros,916025,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Como comprar - Grupo Gelox | Refrigeração Comercial e Equipamentos Gastronômicos
+https://www.gelox.com.br/cumbucas-de-barro/c/100000297,gelox.com.br,brasileiros,916025,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Cumbucas de Barro - Grupo Gelox | Refrigeração Comercial e Equipamentos Gastronômicos
+https://www.gelox.com.br/destaques,gelox.com.br,brasileiros,916025,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Produtos em Destaque - Grupo Gelox | Refrigeração Comercial e Equipamentos Gastronômicos
+https://eventos.telesintese.com.br/agenda-de-eventos-2026/,telesintese.com.br,brasileiros,229943,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Agenda de Eventos 2026 – Guia Tele.Síntese de Eventos do Setor
+https://eventos.telesintese.com.br/edtechs-e-as-escolas-publicas-2026/,telesintese.com.br,brasileiros,229943,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Edtechs 2026 – Guia Tele.Síntese de Eventos do Setor
+https://eventos.telesintese.com.br/seguranca-digital-e-servicos-gerenciados-2026/,telesintese.com.br,brasileiros,229943,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Segurança Digital e Serviços Gerenciados – 2026 – Guia Tele.Síntese de Eventos do Setor
+https://webapp.audaparts.com.br/Index.aspx,audaparts.com.br,brasileiros,762070,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,AudaParts
+https://webapp.audaparts.com.br/frmContact.aspx,audaparts.com.br,brasileiros,762070,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,AudaParts
+https://webapp.audaparts.com.br/frmEnterprise.aspx,audaparts.com.br,brasileiros,762070,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,AudaParts
+https://www.barbacena.mg.gov.br/atendimento/,barbacena.mg.gov.br,brasileiros,855177,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,PMB - Autoatendimento
+https://www.barbacena.mg.gov.br/ouvidoria/,barbacena.mg.gov.br,brasileiros,855177,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,PMB - Ouvidoria
+https://www.barbacena.mg.gov.br/pca/,barbacena.mg.gov.br,brasileiros,855177,2026-09-28T18:44:15.780675+00:00,aceito_provisorio,200,,Planos de Contratações Anuais

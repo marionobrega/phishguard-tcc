@@ -1,0 +1,25 @@
+% Gerado por experimento/apresentacao_dados.py
+\begin{table}[H]\centering\footnotesize
+\caption{Estrutura do arquivo do conjunto ampliado (722 linhas e 17 colunas)}\label{tab:estrutura-dataset}
+\begin{tabular}{p{.2\textwidth}lr>{\raggedright\arraybackslash}p{.5\textwidth}}\toprule
+Coluna & Tipo & Não nulos & Descrição \\\midrule
+url & texto & 722 & URL normalizada (única entrada do modelo) \\
+label & inteiro & 722 & Variável-alvo: 1 = phishing, 0 = legítima \\
+dominio & texto & 722 & Domínio registrável (PSL), usado para agrupar as partições \\
+fonte & texto & 722 & Origem do rótulo (OpenPhish, PhishTank ou proveniência) \\
+faixa & texto & 722 & Faixa de popularidade no Tranco (negativos) ou ``positivo'' \\
+rank & inteiro & 722 & Posição no Tranco (0 nos positivos) \\
+brasileiro & booleano & 722 & Domínio sob sufixo \texttt{.br} \\
+coleta\_utc & texto & 722 & Data e hora da coleta \\
+titulo & texto & 361 & Título da página legítima verificada \\
+evidencia & texto & 361 & Trecho de texto da página legítima \\
+http & real & 361 & Código HTTP da verificação da página legítima \\
+sha256\_html & texto & 361 & Hash do HTML da página legítima \\
+validacao & texto & 361 & Tipo de validação técnica do negativo \\
+revisao\_humana & texto & 361 & Registro de revisão humana na coleta \\
+primeira\_data\_fonte & texto & 185 & Primeira data informada pela fonte (PhishTank) \\
+status & texto & 361 & Situação do positivo na fonte; nunca acessado \\
+tem\_caminho & booleano & 722 & URL possui caminho além da raiz \\
+\bottomrule\end{tabular}
+
+\end{table}

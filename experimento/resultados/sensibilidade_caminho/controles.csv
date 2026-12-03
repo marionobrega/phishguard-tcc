@@ -1,0 +1,7 @@
+conjunto,regra,acuracia,f1
+Original,Classe majoritária,0.5,0.0
+Original,Sem caminho → phishing,0.7742382271468145,0.7084078711985689
+Original,Sufixo não .br → phishing,0.6662049861495845,0.748696558915537
+Caminho equilibrado,Classe majoritária,0.5,0.0
+Caminho equilibrado,Sem caminho → phishing,0.5581717451523546,0.5538461538461539
+Caminho equilibrado,Sufixo não .br → phishing,0.6662049861495845,0.748696558915537

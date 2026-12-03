@@ -1,0 +1,18 @@
+{
+  "data_fechamento": "2026-09-22",
+  "ocorrencias_identificadas": 114,
+  "duplicatas_automaticas": 18,
+  "duplicatas_de_versao": 7,
+  "registros_unicos_triagem": 89,
+  "registros_excluidos_titulo_resumo": 0,
+  "relatorios_buscados": 89,
+  "relatorios_nao_recuperados": 38,
+  "relatorios_avaliados": 51,
+  "relatorios_excluidos_texto_integral": 1,
+  "estudos_incluidos": 50,
+  "nota_auditoria": "51 fichas conferidas contextualmente com apoio de assistente; 50 estudos na síntese, após associação de R063 a R050. Não constitui revisão humana independente.",
+  "motivos_exclusao_texto_integral": {
+    "outra_publicacao_do_mesmo_estudo_R063_R050": 1
+  },
+  "qualidade_preliminar_nao_validada": "rascunho automático retirado da análise; ver historico/rascunho_indicadores_relato_nao_usado.csv"
+}

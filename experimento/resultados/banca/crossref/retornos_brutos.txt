@@ -1,0 +1,151 @@
+# Retornos da API Crossref em 03/12/2026 (query.title, journal-article, 2020-01-01 a 2026-09-15, ordem de relevância)
+# B1 = primeiros 200; B2-B5 = primeiros 100. Para B1 (2ª página) e B2-B5 foram transcritos apenas os itens com a palavra indicada no título.
+## B1p1 phishing detection review (lista completa, 100 itens)
+10.32734/jocai.v9.i1-19904 | Phishing Detection Techniques: A review | 2025
+10.47577/technium.v3i9.4973 | Phishing Detection Methods: A Review | 2021
+10.32734/jocai.v10.i1-23394 | Phishing Detection Techniques: A review | 2025
+10.33130/ajct.2020v06i02.008 | Review on Phishing Attack Detection Techniques | 2020
+10.22214/ijraset.2026.79156 | Phishing Detection Techniques: A Systematic Review | 2026
+10.17577/ijertv9is040759 | Review on Phishing Sites Detection Techniques | 2020
+10.3389/frai.2025.1496580 | AI in phishing detection: a bibliometric review | 2025
+10.24203/7pmk5z83 | A SYSTEMATIC LITERATURE REVIEW ON PHISHING DETECTION MODEL | 2025
+10.31305/trjtm2025.v05.n04.003 | Phishing Detection Using Deep Learning: A Systematic Review | 2025
+10.31185/wjps.145 | Phishing Website Detection Using Machine Learning: A Review | 2023
+10.2139/ssrn.4108334 | A Briefed Review on Phishing Attacks and Detection Approaches | 2022
+10.1016/j.jksuci.2023.01.004 | A systematic literature review on phishing website detection techniques | 2023
+10.22214/ijraset.2021.38756 | Review on Phishing Attack Detection using Recurrent Neural Network | 2021
+10.22214/ijraset.2023.57518 | A Review on Online Phishing Detection Using Machine Learning | 2023
+10.48175/ijarsct-3341 | Review on Phishing Attack Detection using Recurrent Neural Network | 2022
+10.1109/access.2025.3579584 | Multimodal Phishing Detection on Social Networking Sites: A Systematic Review | 2025
+10.3390/electronics12214545 | A Systematic Review on Deep-Learning-Based Phishing Email Detection | 2023
+10.32628/cseit2390227 | A Review on Phishing Website Detection Using Machine Learning Approach | 2023
+10.54364/aaiml.2025.53231 | A Systematic Review of Artificial Intelligence Techniques for Phishing Detection | 2025
+10.64388/irev10i3-1723012 | Machine Learning-Based Phishing Detection Techniques: A Systematic Literature Review | 2026
+10.1109/msec.2022.3175225 | Phishing Detection Leveraging Machine Learning and Deep Learning: A Review | 2022
+10.22214/ijraset.2026.83288 | Early Stage Voice Phishing Detection with Runtime Permission Request: A Review | 2026
+10.5120/ijca94108b96b3cc | Machine Learning Algorithms for Phishing Website Detection: A Structured Comparative Review | 2026
+10.30534/ijeter/2021/069102021 | A Review of Ensemble Learning-Based Solutions for Phishing Website Detection | 2021
+10.58213/expary35 | Multilingual Phishing Detection in Cybersecurity: A Review of Machine Learning Approaches | 2025
+10.34010/injiiscom.v3i2.8805 | Phishing Website Detection Using Several Machine Learning Algorithms: A Review Paper | 2022
+10.48175/ijarsct-19963 | A Comprehensive Review of Phishing Attack Detection Using Machine Learning Techniques | 2024
+10.1109/access.2024.3514972 | A State-of-the-Art Review on Phishing Website Detection Techniques | 2024
+10.1007/s10115-022-01672-x | Applications of deep learning for phishing detection: a systematic literature review | 2022
+10.3390/electronics13193823 | A Systematic Review of Deep Learning Techniques for Phishing Email Detection | 2024
+10.1142/s0219467827500136 | A Systematic Review on Website Phishing Attack Detection for Online Users | 2025
+10.11591/ijai.v14.i4.pp3022-3032 | A comprehensive review of interpretable machine learning techniques for phishing attack detection | 2025
+## B1p2 phishing detection review (itens 101-200 com detect e review)
+10.1049/icp.2025.1560 | Phishing for clues: a comprehensive review of machine learning-based URL detection | 2025
+10.1109/access.2025.3630334 | Feature Engineering for Phishing Website Detection Using Machine Learning: A Systematic Review | 2025
+10.54216/jchci.090204 | Review of Machine Learning Technique Based Prediction Model for Phishing Websites Detection | 2025
+10.56990/bajest/2025.040205 | A Systematic Review of a Deep Learning Algorithm for Phishing Attack Detection | 2025
+10.1109/ojcoms.2024.3462503 | Across the Spectrum In-Depth Review AI-Based Models for Phishing Detection | 2025
+10.1080/23742917.2024.2378552 | A comprehensive literature review on phishing URL detection using deep learning techniques | 2024
+10.21512/ijcshai.v1i1.12155 | A Systematic Literature Review: Cyber Attack: Phishing Environments, Techniques, and Detection Mechanism | 2024
+10.70382/hijcisr.v07i9.027 | ENHANCING PHISHING DETECTION IN FINANCIAL INFORMATION SYSTEMS USING DEEP NEURAL NETWORKS: A REVIEW | 2025
+10.3390/electronics14183744 | Machine Learning and Neural Networks for Phishing Detection: A Systematic Review (2017–2024) | 2025
+10.3390/electronics12010042 | Business Email Compromise Phishing Detection Based on Machine Learning: A Systematic Literature Review | 2022
+10.55041/ijsrem43385 | Advancements in Phishing Detection: A Comprehensive Review of Deep Learning and Hybrid Approaches | 2025
+10.38124/ijisrt/26may787 | Integration of Cyber Threat Intelligence and machine Learning for Phishing Detection: A Review | 2026
+10.69968/ijisem.2026v5i229-37 | Phishing Website Detection: A Systematic Review of URL-Based and Deep Learning Approaches | 2026
+10.56726/irjmets82714 | A Review of Artificial Intelligence Techniques for Phishing Detection in Emails and URLs | 2025
+## B2 phishing detection survey (itens com survey)
+10.1109/access.2023.3247135 | Phishing or Not Phishing? A Survey on the Detection of Phishing Websites | 2023
+10.56975/ijnti.v3i5.231300 | A Survey on Phishing URL Detection | 2025
+10.15680/ijircce.2024.1202054 | A Survey on Email Phishing Detection Techniques | 2024
+10.54692/ijeci.2021.050279 | A Survey on Web Phishing Detection Techniques | 2021
+10.32493/informatika.v5i3.6672 | A Survey on Phishing Website Detection Using Hadoop | 2020
+10.22214/ijraset.2022.42843 | Survey on Phishing Websites Detection using Machine Learning | 2022
+10.1016/j.cose.2025.104317 | Detection and prevention of spear phishing attacks: A comprehensive survey | 2025
+10.1080/09720529.2021.2016224 | Machine learning approach for phishing website detection : A literature survey | 2022
+10.1007/s11235-020-00733-2 | A comprehensive survey of AI-enabled phishing attacks detection techniques | 2020
+10.33545/26633582.2021.v3.i1a.47 | A survey on detection of Phishing Websites using Machine Learning | 2021
+10.1080/19393555.2021.1959678 | A Comprehensive Survey of Phishing Email Detection and Protection Techniques | 2021
+10.48175/ijarsct-15395 | A Literature Survey on Transaction and Phishing URL Fraud Detection System | 2024
+10.1109/access.2023.3237798 | A Survey of Intelligent Detection Designs of HTML URL Phishing Attacks | 2023
+10.56975/jetir.v13i3.577249 | A survey on secure voice communication through real time phishing detection | 2026
+10.1016/j.procs.2021.05.077 | Phishing Email Detection Using Natural Language Processing Techniques: A Literature Survey | 2021
+10.37394/232018.2025.13.51 | A Survey on URL Phishing Attacks Detection using Deep Learning Models | 2025
+10.3390/make3030034 | A Survey of Machine Learning-Based Solutions for Phishing Website Detection | 2021
+10.1080/19361610.2025.2508726 | A Survey on Phishing Attack Taxonomy, Detection Techniques, Datasets, and Security Measures | 2025
+10.22214/ijraset.2025.73836 | A Survey on Phishing Email Detection Techniques: Using LSTM and Deep Learning | 2025
+10.2139/ssrn.3831721 | Phishing Mitigation Techniques: A Literature Survey | 2021
+10.5121/ijnsa.2021.13205 | Phishing Mitigation Techniques: A Literature Survey | 2021
+10.11591/ijai.v14.i2.pp853-866 | Survey and comparative analysis of phishing detection techniques: current trends, challenges, and future directions | 2025
+10.26483/ijarcs.v17i1.7407 | DEVELOPING A PREDICTIVE MODEL FOR PHISHING WEBSITE DETECTION USING APACHE SPARK: A SURVEY | 2026
+10.59256/ijire.20220301001 | An Investigation of AI-Enabled Comprehensive Survey of Phishing Attacks detection techniques | 2024
+10.59256/ijire.20240501001 | An Investigation of AI-Enabled Comprehensive Survey of Phishing Attacks detection techniques | 2024
+## B3 phishing detection systematic review (itens com systematic)
+10.22214/ijraset.2026.79156 | Phishing Detection Techniques: A Systematic Review | 2026
+10.31305/trjtm2025.v05.n04.003 | Phishing Detection Using Deep Learning: A Systematic Review | 2025
+10.24203/7pmk5z83 | A SYSTEMATIC LITERATURE REVIEW ON PHISHING DETECTION MODEL | 2025
+10.1016/j.jksuci.2023.01.004 | A systematic literature review on phishing website detection techniques | 2023
+10.1109/access.2025.3579584 | Multimodal Phishing Detection on Social Networking Sites: A Systematic Review | 2025
+10.3390/electronics12214545 | A Systematic Review on Deep-Learning-Based Phishing Email Detection | 2023
+10.54364/aaiml.2025.53231 | A Systematic Review of Artificial Intelligence Techniques for Phishing Detection | 2025
+10.64388/irev10i3-1723012 | Machine Learning-Based Phishing Detection Techniques: A Systematic Literature Review | 2026
+10.3390/electronics13193823 | A Systematic Review of Deep Learning Techniques for Phishing Email Detection | 2024
+10.1142/s0219467827500136 | A Systematic Review on Website Phishing Attack Detection for Online Users | 2025
+10.1007/s10115-022-01672-x | Applications of deep learning for phishing detection: a systematic literature review | 2022
+10.56990/bajest/2025.040205 | A Systematic Review of a Deep Learning Algorithm for Phishing Attack Detection | 2025
+10.1109/access.2025.3630334 | Feature Engineering for Phishing Website Detection Using Machine Learning: A Systematic Review | 2025
+10.21512/ijcshai.v1i1.12155 | A Systematic Literature Review: Cyber Attack: Phishing Environments, Techniques, and Detection Mechanism | 2024
+10.1109/access.2022.3166474 | Phishing Classification Techniques: A Systematic Literature Review | 2022
+10.3390/electronics14183744 | Machine Learning and Neural Networks for Phishing Detection: A Systematic Review (2017–2024) | 2025
+10.3390/electronics12010042 | Business Email Compromise Phishing Detection Based on Machine Learning: A Systematic Literature Review | 2022
+10.69968/ijisem.2026v5i229-37 | Phishing Website Detection: A Systematic Review of URL-Based and Deep Learning Approaches | 2026
+10.1109/access.2022.3183083 | A Systematic Literature Review on Phishing Email Detection Using Natural Language Processing Techniques | 2022
+10.11591/ijece.v15i6.pp5863-5878 | Exploring feature engineering and explainable AI for phishing website detection: a systematic literature review | 2025
+10.1016/j.array.2026.100775 | A systematic literature review of large language models in phishing attack generation and detection | 2026
+10.32604/cmes.2026.078774 | Privacy-Preserving Phishing Detection: A Systematic Review of LLMs, Federated Learning, and Blockchain Integration | 2026
+10.1155/acis/6730072 | An In-Depth Analysis of Modern Phishing Detection Methods: A Comprehensive Systematic Literature Review | 2026
+10.1016/j.bcra.2025.100424 | A Systematic Review on Ethereum Phishing Scam Detection: Challenges, Empirical Insights, and Future Directions | 2025
+10.20547/aibd.242105 | A Systematic Literature Review on Phishing Attacks and Countermeasures | 2024
+10.63956/jitar.v1i2.39 | NLP and Deep Learning for Phishing and Social Engineering Detection: A Systematic Review (2018–2026) | 2025
+10.47772/ijriss.2025.907000456 | Phishing Susceptibility through Theoretical Lenses: A Systematic Literature Review | 2025
+10.1145/3469886 | Human Factors in Phishing Attacks: A Systematic Literature Review | 2021
+10.3390/make8040086 | Quantum Machine Learning for Phishing Detection: A Systematic Review of Current Techniques, Challenges, and Future Directions | 2026
+10.46610/jcspic.2026.v05i01.001 | Anti-phishing Frameworks for Safer Digital Ecosystems: A Systematic Review | 2026
+10.1016/j.cose.2023.103387 | Mitigation strategies against the phishing attacks: A systematic literature review | 2023
+10.1051/itmconf/20235701008 | Detecting Phishing Websites using recent Techniques: A Systematic Literature Review | 2023
+10.1016/j.chbr.2025.100784 | Phishing vulnerability and personality traits: Insights from a systematic review | 2025
+10.23919/icn.2023.0027 | A Systematic Review: Detecting Phishing Websites Using Data Mining Models | 2023
+10.70294/ino1254 | Analisis Serangan Phishing terhadap Keamanan Transaksi Digital di Indonesia: Systematic Literature Review | 2026
+10.36341/rabit.v11i2.8356 | SYSTEMATIC LITERATURE REVIEW KERENTANAN LANSIA TERHADAP SERANGAN PHISHING PADA SISTEM DANA PENSIUN DIGITAL | 2026
+10.1108/ics-10-2025-0439 | Behavioral influences on cybersecurity decisions in phishing scenarios: a systematic review | 2026
+10.57185/a47tqt77 | Explainable Artificial Intelligence for Phishing Detection and Its Implications for Health Information System Security: A Systematic Literature Review | 2026
+10.9734/jamcs/2025/v40i11960 | Classification of Phishing Attacks Using Machine Learning Algorithms: A Systematic Literature Review | 2025
+10.64680/jisads.v3i2.55 | A SYSTEMATIC LITERATURE REVIEW ON EXISTING PHISHING EMAILS ATTACKS DETECTION USING CONVOLUTIONAL NEURAL NETWORKS (CNN) AND BI-LSTM TECHNIQUES | 2026
+## B4 phishing detection taxonomy (itens com taxonom)
+10.47001/irjiet/2026.102003 | Phishing Detection Methods: A Taxonomy, Comparative Study, and Research Outlook | 2026
+10.1109/access.2022.3151903 | Deep Learning for Phishing Detection: Taxonomy, Current Challenges and Future Directions | 2022
+10.3390/app10072363 | E-mail-Based Phishing Attack Taxonomy | 2020
+10.1080/19361610.2025.2508726 | A Survey on Phishing Attack Taxonomy, Detection Techniques, Datasets, and Security Measures | 2025
+10.1049/iet-net.2020.0078 | Web phishing detection techniques: a survey on the state-of-the-art, taxonomy and future directions | 2020
+10.14569/ijacsa.2021.0121004 | Taxonomy of Cybersecurity Awareness Delivery Methods: A Countermeasure for Phishing Threats | 2021
+## B5 phishing techniques review (itens com techni e review)
+10.32734/jocai.v9.i1-19904 | Phishing Detection Techniques: A review | 2025
+10.32734/jocai.v10.i1-23394 | Phishing Detection Techniques: A review | 2025
+10.33130/ajct.2020v06i02.008 | Review on Phishing Attack Detection Techniques | 2020
+10.22214/ijraset.2026.79156 | Phishing Detection Techniques: A Systematic Review | 2026
+10.17577/ijertv9is040759 | Review on Phishing Sites Detection Techniques | 2020
+10.1109/access.2022.3166474 | Phishing Classification Techniques: A Systematic Literature Review | 2022
+10.1016/j.jksuci.2023.01.004 | A systematic literature review on phishing website detection techniques | 2023
+10.17148/ijarcce.2022.11728 | Anti-Phishing Techniques – A Review of Cyber Defense Mechanisms | 2022
+10.46610/johtdcpcv.2024.v01i01.002 | A Comprehensive Review of Phishing Attacks Techniques, Types and Solutions | 2024
+10.54364/aaiml.2025.53231 | A Systematic Review of Artificial Intelligence Techniques for Phishing Detection | 2025
+10.1051/itmconf/20235701008 | Detecting Phishing Websites using recent Techniques: A Systematic Literature Review | 2023
+10.64388/irev10i3-1723012 | Machine Learning-Based Phishing Detection Techniques: A Systematic Literature Review | 2026
+10.3390/electronics13193823 | A Systematic Review of Deep Learning Techniques for Phishing Email Detection | 2024
+10.48175/ijarsct-19963 | A Comprehensive Review of Phishing Attack Detection Using Machine Learning Techniques | 2024
+10.1109/access.2024.3514972 | A State-of-the-Art Review on Phishing Website Detection Techniques | 2024
+10.11591/ijai.v14.i4.pp3022-3032 | A comprehensive review of interpretable machine learning techniques for phishing attack detection | 2025
+10.21512/ijcshai.v1i1.12155 | A Systematic Literature Review: Cyber Attack: Phishing Environments, Techniques, and Detection Mechanism | 2024
+10.1080/23742917.2024.2378552 | A comprehensive literature review on phishing URL detection using deep learning techniques | 2024
+10.1109/access.2023.3293063 | Uncovering the Cloak: A Systematic Review of Techniques Used to Conceal Phishing Websites | 2023
+10.56726/irjmets82714 | A Review of Artificial Intelligence Techniques for Phishing Detection in Emails and URLs | 2025
+10.1109/access.2022.3183083 | A Systematic Literature Review on Phishing Email Detection Using Natural Language Processing Techniques | 2022
+10.31185/wjps.143 | A Critical Review: Revisiting Phishing Attacks Classification and Analysis of Techniques Employed in Taxonomies | 2023
+10.1177/18724981251366763 | Machine learning techniques for phishing detection: A review of methods, challenges, and future directions | 2025
+10.33003/fjs-2026-1014-5671 | Review on Phishing Threat Advancement in Todays Digital Environments: Detection Techniques, Agents and Future Directions | 2026
+10.55041/ijsrem29671 | A Systematic Review of Evaluating the Efficiency of Hybrid Machine Learning Techniques in Unmasking Phishing URLs | 2024
+10.3390/make8040086 | Quantum Machine Learning for Phishing Detection: A Systematic Review of Current Techniques, Challenges, and Future Directions | 2026

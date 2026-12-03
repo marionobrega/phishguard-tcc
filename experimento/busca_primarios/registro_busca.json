@@ -1,0 +1,19 @@
+{
+  "gerado_utc": "2026-10-19T01:54:22.284311+00:00",
+  "registros_por_arquivo": {
+    "scopus_2026-10-18.csv": 2429,
+    "ieee_2026-10-18_2020-2024.csv": 745,
+    "ieee_2026-10-18_2025-2026.csv": 686,
+    "acm_2026-10-18_p1.html": 50,
+    "openalex_bruto.json": 1911
+  },
+  "registros_por_base": {
+    "Scopus": 2429,
+    "OpenAlex": 1911,
+    "IEEE Xplore": 1431,
+    "ACM Digital Library": 50
+  },
+  "total_identificado": 5821,
+  "duplicatas_removidas": 1896,
+  "registros_unicos": 3925
+}

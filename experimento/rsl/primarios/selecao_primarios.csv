@@ -1,0 +1,9 @@
+id,titulo,decisao,motivo,origem
+P01,An Effective Phishing Detection Model Based on Character Level Convolutional Neural Network from URL,incluido_complemento,Comparador de representação aprendida exclusivamente da URL,busca web dirigida; P05 também no acervo anterior
+P02,URLTran: Improving Phishing URL Detection Using Transformers,incluido_complemento,Contrasta avaliação em baixa taxa de falso positivo e representação Transformer,busca web dirigida; P05 também no acervo anterior
+P03,An effective detection approach for phishing websites using URL and HTML features,incluido_complemento,Comparador de ML e ablação URL versus HTML,busca web dirigida; P05 também no acervo anterior
+P04,PhiSN: Phishing URL Detection Using Segmentation and NLP Features,incluido_complemento,Contrasta segmentação/NLP com os24atributos manuais,busca web dirigida; P05 também no acervo anterior
+P05,"A Deep Learning-Based Phishing Detection System Using CNN, LSTM, and LSTM-CNN",incluido_complemento,"Estudo primário já citado, agora extraído e comparado explicitamente",busca web dirigida; P05 também no acervo anterior
+P06,Deep Character-Level Anomaly Detection Based on a Convolutional Autoencoder for Zero-Day Phishing URL Detection,incluido_complemento,Alternativa à classificação diretamente supervisionada,busca web dirigida; P05 também no acervo anterior
+C07,URLNet (2018),nao_incluido_recorte,"Anterior a2020; referência contextual, sem ficha comparativa",Q1
+C08,Applications of deep learning for phishing detection: a systematic literature review,excluido_complemento_primario,Revisão; não implementação primária elegível,busca complementar

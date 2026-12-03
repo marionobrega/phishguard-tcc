@@ -1,0 +1,18 @@
+{
+  "data_busca": "2026-09-15",
+  "consultas": {
+    "phishing detection review": 55,
+    "phishing detection survey": 35,
+    "phishing detection systematic review": 3,
+    "phishing detection taxonomy": 5,
+    "phishing techniques review": 16
+  },
+  "registros_recuperados": 114,
+  "duplicatas_removidas": 18,
+  "registros_unicos": 96,
+  "decisoes": {
+    "avaliar_texto_completo": 13,
+    "excluir": 1,
+    "incluir_triagem": 82
+  }
+}

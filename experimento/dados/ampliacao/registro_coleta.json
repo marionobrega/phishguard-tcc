@@ -1,0 +1,30 @@
+{
+  "coleta_utc": "2026-09-28T13:46:51.978972+00:00",
+  "positivos_registros": 77864,
+  "positivos_urls_unicas": 77854,
+  "urls_em_ambas_fontes": 7,
+  "tranco_candidatos": 400,
+  "negativos_internos_candidatos": 36,
+  "log_negativos": [
+    {
+      "url": "https://www.gov.br/",
+      "status": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.bcb.gov.br/",
+      "status": "links extraídos",
+      "n": 0
+    },
+    {
+      "url": "https://www.ibge.gov.br/",
+      "status": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://www.nic.br/",
+      "status": "links extraídos",
+      "n": 36
+    }
+  ],
+  "avaliacao_final_executada": false,
+  "nota": "Nova coleta reservada à preparação; não alonga retrospectivamente a janela para oito semanas."
+}

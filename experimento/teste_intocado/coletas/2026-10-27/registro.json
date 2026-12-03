@@ -1,0 +1,22 @@
+{
+  "coleta_utc": "2026-10-27T13:01:44.205319+00:00",
+  "feeds": [
+    {
+      "fonte": "OpenPhish",
+      "status": "recuperado",
+      "linhas": 300,
+      "novas": 299,
+      "sha256": "5e76c070f6a26f7d689a35a824f24fb1068bb71de883ab2558637f7e7605e517"
+    },
+    {
+      "fonte": "PhishTank",
+      "status": "recuperado",
+      "linhas": 55027,
+      "novas": 188,
+      "sha256": "abda02f296eddf737d27b56306dd79d33c7e574fc2a5512cdce8301c15cd69d6"
+    }
+  ],
+  "positivos_novos": 487,
+  "negativos": 34,
+  "nota": "Nenhum modelo foi carregado e nenhuma métrica foi calculada."
+}

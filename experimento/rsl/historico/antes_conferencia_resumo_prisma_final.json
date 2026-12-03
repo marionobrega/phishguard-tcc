@@ -1,0 +1,43 @@
+{
+  "data_fechamento": "2026-09-18",
+  "ocorrencias_identificadas": 114,
+  "duplicatas_automaticas": 18,
+  "duplicatas_de_versao": 7,
+  "registros_unicos_triagem": 89,
+  "registros_excluidos_titulo_resumo": 0,
+  "relatorios_buscados": 89,
+  "relatorios_nao_recuperados": 38,
+  "relatorios_avaliados": 51,
+  "relatorios_excluidos_texto_integral": 0,
+  "estudos_incluidos": 51,
+  "qualidade": {
+    "fontes_e_periodo": {
+      "não informado": 19,
+      "informado": 31,
+      "parcial": 1
+    },
+    "string_busca": {
+      "informado": 7,
+      "parcial": 41,
+      "não informado": 3
+    },
+    "criterios_selecao": {
+      "não informado": 44,
+      "informado": 5,
+      "parcial": 2
+    },
+    "tratamento_duplicatas": {
+      "não informado": 49,
+      "informado": 2
+    },
+    "avaliacao_qualidade": {
+      "não informado": 49,
+      "informado": 2
+    },
+    "limitacoes_declaradas": {
+      "informado": 39,
+      "não informado": 12
+    }
+  },
+  "nota_auditoria": "Contagens recalculadas a partir da planilha preservada em 22/09/2026; não equivalem a nova validação integral dos textos."
+}

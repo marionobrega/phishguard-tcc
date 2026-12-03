@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-03",
+  "fonte": "Crossref REST API",
+  "ocorrencias_por_consulta": {
+    "B1": 46,
+    "B2": 23,
+    "B3": 29,
+    "B4": 4,
+    "B5": 26
+  },
+  "ocorrencias": 128,
+  "duplicatas_doi": 36,
+  "duplicatas_versao": 3,
+  "unicos": 89,
+  "ja_no_openalex": 55,
+  "novos": 34,
+  "novos_excluidos": 1,
+  "novos_potencialmente_elegiveis": 33
+}

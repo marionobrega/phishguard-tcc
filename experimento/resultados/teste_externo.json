@@ -1,0 +1,132 @@
+{
+  "execucao_utc": "2026-09-22T23:45:08.973358+00:00",
+  "python": "3.13.15",
+  "sklearn": "1.9.1",
+  "seed": 42,
+  "tranco_sha256": "553242b62ae505a997506c2b31386acbef484f5b4f777b41b6b1dacb8c338774",
+  "f1_teste_aleatorio_referencia": {
+    "Regressao Logistica": 0.9726027397260274,
+    "Random Forest": 0.9932885906040269
+  },
+  "negativos_externos": {
+    "tranco_1001_1300": {
+      "n": 300,
+      "hosts_em_comum_com_treino": 0,
+      "modelos": {
+        "Regressao Logistica": {
+          "falsos_positivos": 5,
+          "fpr": 0.016666666666666666,
+          "ic95_fpr": [
+            0.005433205315105253,
+            0.038463744964996424
+          ],
+          "fp_com_sufixo_composto": 4,
+          "hosts_falsos_positivos": [
+            "app-analytics-services-att.com",
+            "lanacion.com.ar",
+            "mercadolibre.com.mx",
+            "rightmove.co.uk",
+            "jusbrasil.com.br"
+          ]
+        },
+        "Random Forest": {
+          "falsos_positivos": 4,
+          "fpr": 0.013333333333333334,
+          "ic95_fpr": [
+            0.00364451405206652,
+            0.03378489626191785
+          ],
+          "fp_com_sufixo_composto": 4,
+          "hosts_falsos_positivos": [
+            "lanacion.com.ar",
+            "mercadolibre.com.mx",
+            "rightmove.co.uk",
+            "jusbrasil.com.br"
+          ]
+        }
+      },
+      "dominios_com_sufixo_composto": 17
+    },
+    "tranco_100001_100300": {
+      "n": 300,
+      "hosts_em_comum_com_treino": 0,
+      "modelos": {
+        "Regressao Logistica": {
+          "falsos_positivos": 13,
+          "fpr": 0.043333333333333335,
+          "ic95_fpr": [
+            0.02327184100468237,
+            0.0729614642202821
+          ],
+          "fp_com_sufixo_composto": 12,
+          "hosts_falsos_positivos": [
+            "arabbank.com.jo",
+            "computerworld.com.au",
+            "shbaoxue.com.cn",
+            "watfordobserver.co.uk",
+            "johnlewis.co.uk",
+            "have-fun-in-the-southwest.com",
+            "chickenroad.org.pk",
+            "skyscanner.com.my",
+            "visa2egypt.gov.eg",
+            "gamemania.co.kr",
+            "web-studio.co.uk",
+            "unionbankofindia.co.in",
+            "printerland.co.uk"
+          ]
+        },
+        "Random Forest": {
+          "falsos_positivos": 13,
+          "fpr": 0.043333333333333335,
+          "ic95_fpr": [
+            0.02327184100468237,
+            0.0729614642202821
+          ],
+          "fp_com_sufixo_composto": 13,
+          "hosts_falsos_positivos": [
+            "arabbank.com.jo",
+            "vimaru.edu.vn",
+            "computerworld.com.au",
+            "shbaoxue.com.cn",
+            "watfordobserver.co.uk",
+            "johnlewis.co.uk",
+            "chickenroad.org.pk",
+            "skyscanner.com.my",
+            "visa2egypt.gov.eg",
+            "gamemania.co.kr",
+            "web-studio.co.uk",
+            "unionbankofindia.co.in",
+            "printerland.co.uk"
+          ]
+        }
+      },
+      "dominios_com_sufixo_composto": 31
+    }
+  },
+  "positivos_temporais": {
+    "arquivo_sha256": "3932a33c9df0f68561eb27b874e15518a9a71aadf172e0eea0ffc910c1fdcf38",
+    "n_urls_novas": 292,
+    "modelos": {
+      "Regressao Logistica": {
+        "verdadeiros_positivos": 283,
+        "recall": 0.9691780821917808,
+        "ic95_recall": [
+          0.9422986874667661,
+          0.9858113210973816
+        ]
+      },
+      "Random Forest": {
+        "verdadeiros_positivos": 277,
+        "recall": 0.9486301369863014,
+        "ic95_recall": [
+          0.9166877377662936,
+          0.9709671349160128
+        ]
+      }
+    },
+    "data_obtencao": "2026-09-22",
+    "modo_obtencao": "download automático",
+    "linhas_no_feed": 300
+  },
+  "nota": "Transcrito da saída da execução no computador do autor (Python 3.13.15, scikit-learn 1.9.1). Os snapshots openphish_novo.txt e openphish_2026-09-22.txt ficam na pasta experimento/dados da máquina do autor."
+}

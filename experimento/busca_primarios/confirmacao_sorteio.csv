@@ -1,0 +1,96 @@
+id,decisao,motivo
+S3625,incluir,
+S0654,incluir,
+S0143,incluir,
+S0825,incluir,
+S3336,excluir,idioma (texto em indonésio)
+S3458,incluir,avaliação a confirmar no texto integral
+S2509,incluir,detector por inteligência de ameaças (sem modelo próprio)
+S1211,incluir,
+S2963,incluir,
+S2254,incluir,
+S0321,incluir,
+S2828,incluir,
+S1509,incluir,
+S2144,incluir,
+S2826,incluir,
+S3540,incluir,
+S1891,incluir,
+S0826,incluir,
+S2377,incluir,
+S1535,incluir,
+S2553,incluir,
+S3710,incluir,
+S0667,incluir,
+S1143,incluir,
+S0597,incluir,
+S3659,incluir,detector de e-mail com URL como componente
+S3530,incluir,
+S0346,excluir,usa só conteúdo da página (declara não usar a URL)
+S3606,incluir,
+S2326,incluir,
+S2885,incluir,
+S3225,incluir,
+S2721,incluir,
+S1399,incluir,
+S2021,incluir,
+S0921,incluir,
+S2204,incluir,
+S0432,incluir,
+S1469,incluir,
+S3688,incluir,
+S2687,incluir,
+S2913,incluir,
+S3707,incluir,reserva (texto do sorteado anterior indisponível)
+S3087,incluir,reserva (texto do sorteado anterior indisponível)
+S2390,incluir,reserva (texto do sorteado anterior indisponível)
+S1223,incluir,reserva (texto do sorteado anterior indisponível)
+S0540,incluir,reserva (texto do sorteado anterior indisponível)
+S0466,incluir,reserva (texto do sorteado anterior indisponível)
+S1720,incluir,reserva (texto do sorteado anterior indisponível)
+S2454,incluir,reserva (texto do sorteado anterior indisponível)
+S1703,incluir,reserva (texto do sorteado anterior indisponível)
+S2529,incluir,reserva (texto do sorteado anterior indisponível)
+S2388,incluir,reserva (texto do sorteado anterior indisponível)
+S3023,incluir,reserva (texto do sorteado anterior indisponível)
+S3334,incluir,reserva (texto do sorteado anterior indisponível)
+S3052,incluir,reserva (texto do sorteado anterior indisponível)
+S3677,incluir,reserva (texto do sorteado anterior indisponível)
+S0255,incluir,reserva (texto do sorteado anterior indisponível)
+S3074,incluir,reserva (texto do sorteado anterior indisponível)
+S3130,incluir,reserva (texto do sorteado anterior indisponível)
+S3864,incluir,reserva (texto do sorteado anterior indisponível)
+S2557,incluir,reserva (texto do sorteado anterior indisponível)
+S3144,incluir,reserva (texto do sorteado anterior indisponível)
+S1119,incluir,reserva (texto do sorteado anterior indisponível)
+S3159,incluir,reserva (texto do sorteado anterior indisponível)
+S2129,incluir,reserva (texto do sorteado anterior indisponível)
+S2673,incluir,reserva (texto do sorteado anterior indisponível)
+S2658,incluir,reserva (texto do sorteado anterior indisponível)
+S0019,incluir,reserva (texto do sorteado anterior indisponível)
+S2267,incluir,reserva (texto do sorteado anterior indisponível)
+S0939,incluir,reserva (texto do sorteado anterior indisponível)
+S0040,incluir,reserva (texto do sorteado anterior indisponível)
+S1686,incluir,reserva (texto do sorteado anterior indisponível)
+S2894,incluir,reserva (texto do sorteado anterior indisponível)
+S3423,incluir,reserva (texto do sorteado anterior indisponível)
+S3541,incluir,reserva (texto do sorteado anterior indisponível)
+S0900,incluir,reserva (texto do sorteado anterior indisponível)
+S3848,incluir,reserva (texto do sorteado anterior indisponível)
+S2789,incluir,reserva (texto do sorteado anterior indisponível)
+S3862,incluir,reserva (texto do sorteado anterior indisponível)
+S3565,incluir,reserva (texto do sorteado anterior indisponível)
+S0333,incluir,reserva (texto do sorteado anterior indisponível)
+S0495,incluir,reserva (texto do sorteado anterior indisponível)
+S2123,incluir,reserva (texto do sorteado anterior indisponível)
+S0412,incluir,reserva (texto do sorteado anterior indisponível)
+S1884,incluir,reserva (texto do sorteado anterior indisponível)
+S2952,incluir,reserva (texto do sorteado anterior indisponível)
+S1283,incluir,reserva (texto do sorteado anterior indisponível)
+S2995,incluir,reserva (texto do sorteado anterior indisponível)
+S3028,excluir,"revisão de ameaças, sem detector avaliado"
+S0213,excluir,"detecção de XSS, não de phishing"
+S3280,incluir,reserva (texto do sorteado anterior indisponível)
+S3032,incluir,reserva (texto do sorteado anterior indisponível)
+S3166,excluir,"revisão sistemática, em espanhol"
+S3569,incluir,reserva (texto do sorteado anterior indisponível)

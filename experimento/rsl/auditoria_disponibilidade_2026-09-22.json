@@ -1,0 +1,568 @@
+[
+  {
+    "id": "R001",
+    "hash_esperado": "624ce6992ec40aced1698641ab238da2391ff1da3b82ad5c0b993e1f642a0788",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "origem": "anexo com hash correspondente",
+    "hash_obtido": "624ce6992ec40aced1698641ab238da2391ff1da3b82ad5c0b993e1f642a0788",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R001-a-comprehensive-survey-of-ai-enabled-phishing-attacks-detection-techni.pdf"
+  },
+  {
+    "id": "R005",
+    "hash_esperado": "0efd0adab39752af36285945073eb8601b12f2bca9b56bfd9c7f0bc965200b2d",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://assets.cureusjournals.com/artifacts/upload/review_article/pdf/18735/CureusJournals_1873520260828-85561-rbhhkx.pdf",
+    "status": "nao_recuperado_nesta_rodada",
+    "erro": "<urlopen error timed out>"
+  },
+  {
+    "id": "R006",
+    "hash_esperado": "d6cb2a769fe4d9fbbdc83442637a5986e151938b5e469f7ab4e3f83be2b85f66",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/19701701/files/1%20(1).pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "d6cb2a769fe4d9fbbdc83442637a5986e151938b5e469f7ab4e3f83be2b85f66",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R006-a-literature-review-on-machine-learning-based-phishing-detection-syste.pdf"
+  },
+  {
+    "id": "R007",
+    "hash_esperado": "d6cb2a769fe4d9fbbdc83442637a5986e151938b5e469f7ab4e3f83be2b85f66",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/19701701/files/1%20(1).pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "d6cb2a769fe4d9fbbdc83442637a5986e151938b5e469f7ab4e3f83be2b85f66",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R007-a-literature-review-on-machine-learning-based-phishing-detection-syste.pdf"
+  },
+  {
+    "id": "R014",
+    "hash_esperado": "6b1e57c4f5fb926ca3017066d8c01b8c38ab23efec63deaa84c353d2473e5d88",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://link.springer.com/content/pdf/10.1007/s13748-026-00448-6.pdf?error=cookies_not_supported&code=25c09b2b-6e2c-4282-b28f-9cf36c1b3ede",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "6b1e57c4f5fb926ca3017066d8c01b8c38ab23efec63deaa84c353d2473e5d88",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R014-phishing-in-the-age-of-distributed-intelligence-taxonomies-detection-s.pdf"
+  },
+  {
+    "id": "R015",
+    "hash_esperado": "36c589fd29f2ec5c1e23596cecf665d421528f266797a6ec301e535371309513",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "origem": "anexo com hash correspondente",
+    "hash_obtido": "36c589fd29f2ec5c1e23596cecf665d421528f266797a6ec301e535371309513",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R015-deep-learning-for-phishing-detection-taxonomy-current-challenges-and-f.pdf"
+  },
+  {
+    "id": "R017",
+    "hash_esperado": "92936fb8e1be49f427c1ee7640ee742a0a8dfac49b232c5dca692e0a2d004e32",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "origem": "anexo com hash correspondente",
+    "hash_obtido": "92936fb8e1be49f427c1ee7640ee742a0a8dfac49b232c5dca692e0a2d004e32",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R017-phishing-or-not-phishing-a-survey-on-the-detection-of-phishing-website.pdf"
+  },
+  {
+    "id": "R018",
+    "hash_esperado": "a00aa2fe1fe6f69d71f39b6a08926d53cb1df2021a7862c76fde81880f490a0c",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10019269.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a00aa2fe1fe6f69d71f39b6a08926d53cb1df2021a7862c76fde81880f490a0c",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R018-a-survey-of-intelligent-detection-designs-of-html-url-phishing-attacks.pdf"
+  },
+  {
+    "id": "R019",
+    "hash_esperado": "d8ef09ac762d477c392bcb9c6f462abe75ef15c7ae3120bc974c568ad972be57",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijarcce.com/wp-content/uploads/2022/07/IJARCCE.2022.11728.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "d8ef09ac762d477c392bcb9c6f462abe75ef15c7ae3120bc974c568ad972be57",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R019-anti-phishing-techniques-a-review-of-cyber-defense-mechanisms.pdf"
+  },
+  {
+    "id": "R021",
+    "hash_esperado": "4ed93ed7e157df08634b40e140c678d353d87f4c9ce30e1760aeabaf6d332823",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "origem": "anexo com hash correspondente",
+    "hash_obtido": "4ed93ed7e157df08634b40e140c678d353d87f4c9ce30e1760aeabaf6d332823",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R021-staying-ahead-of-phishers-a-review-of-recent-advances-and-emerging-met.pdf"
+  },
+  {
+    "id": "R025",
+    "hash_esperado": "840d2b1076d71f5c41900b63f99c4672124436a264981f8c782cf6ce317b538d",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijarsct.co.in/Paper19963.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "840d2b1076d71f5c41900b63f99c4672124436a264981f8c782cf6ce317b538d",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R025-a-comprehensive-review-of-phishing-attack-detection-using-machine-lear.pdf"
+  },
+  {
+    "id": "R028",
+    "hash_esperado": "02eba72b4cb38414af95fc7418693220662f76bd693c453ef7ff55943ba9b20f",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijai.iaescore.com/index.php/IJAI/article/download/25990/14414",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "02eba72b4cb38414af95fc7418693220662f76bd693c453ef7ff55943ba9b20f",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R028-survey-and-comparative-analysis-of-phishing-detection-techniques-curre.pdf"
+  },
+  {
+    "id": "R030",
+    "hash_esperado": "adf3d714921398b58ec804be07d5ef62aa776f7d7261fe87d8b16e348bb72957",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://wjps.uowasit.edu.iq/index.php/wjps/article/download/145/110",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "adf3d714921398b58ec804be07d5ef62aa776f7d7261fe87d8b16e348bb72957",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R030-phishing-website-detection-using-machine-learning-a-review.pdf"
+  },
+  {
+    "id": "R034",
+    "hash_esperado": "8e4c53575a09c941c66c93038f55127262a87440f4ff70cb7b6efc9163a38cda",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1496580/pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "8e4c53575a09c941c66c93038f55127262a87440f4ff70cb7b6efc9163a38cda",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R034-ai-in-phishing-detection-a-bibliometric-review.pdf"
+  },
+  {
+    "id": "R037",
+    "hash_esperado": "a990a1c3fc858892daefc29ef72f9829b03f8f66681fef38a7fcf5cb129a0338",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://idjpcr.usu.ac.id/JoCAI/article/download/19904/8351",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a990a1c3fc858892daefc29ef72f9829b03f8f66681fef38a7fcf5cb129a0338",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R037-phishing-detection-techniques-a-review.pdf"
+  },
+  {
+    "id": "R038",
+    "hash_esperado": "15246da76fd28b0cf1d0cb8d049ea5680eb7a573707906efbd649130684388df",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ojs.unikom.ac.id/index.php/injiiscom/article/download/8805/3535",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "15246da76fd28b0cf1d0cb8d049ea5680eb7a573707906efbd649130684388df",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R038-phishing-website-detection-using-several-machine-learning-algorithms-a.pdf"
+  },
+  {
+    "id": "R039",
+    "hash_esperado": "5c55352b2a5424a236ec0d7b1f08ba94ebe9ba281dd7bbbc2bfd4cb543a48aa7",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijert.org/research/review-on-phishing-sites-detection-techniques-IJERTV9IS040759.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "5c55352b2a5424a236ec0d7b1f08ba94ebe9ba281dd7bbbc2bfd4cb543a48aa7",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R039-review-on-phishing-sites-detection-techniques.pdf"
+  },
+  {
+    "id": "R041",
+    "hash_esperado": "c4f04614c88f2af250391bd15ac3df1a9e2ae772d295cae6122e6ccbc1435504",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "http://www.asianssr.org/index.php/ajct/article/download/963/755",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "c4f04614c88f2af250391bd15ac3df1a9e2ae772d295cae6122e6ccbc1435504",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R041-review-on-phishing-attack-detection-techniques.pdf"
+  },
+  {
+    "id": "R042",
+    "hash_esperado": "0437faf5b0e06e7fcdc2ae1eb0e7af5bc2f8c7827fe6325da24dcfac742e8af3",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://wjps.uowasit.edu.iq/index.php/wjps/article/download/143/109",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "0437faf5b0e06e7fcdc2ae1eb0e7af5bc2f8c7827fe6325da24dcfac742e8af3",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R042-a-critical-review-revisiting-phishing-attacks-classification-and-analy.pdf"
+  },
+  {
+    "id": "R043",
+    "hash_esperado": "39f368d8fc78c16e817a97791609203ff0baa5d77de8623379090816cf105539",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijsrcseit.com/paper/CSEIT2390227.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "39f368d8fc78c16e817a97791609203ff0baa5d77de8623379090816cf105539",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R043-a-review-on-phishing-website-detection-using-machine-learning-approach.pdf"
+  },
+  {
+    "id": "R044",
+    "hash_esperado": "84388257c726937994fb9527b38999a130ce2bdea5556e4a056902e6db168b1b",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijircce.com/admin/main/storage/app/pdf/Gs2mLLbjiJdXezFIiXopTzrYIyoRVEDv93uCtiwk.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "84388257c726937994fb9527b38999a130ce2bdea5556e4a056902e6db168b1b",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R044-a-survey-on-email-phishing-detection-techniques.pdf"
+  },
+  {
+    "id": "R047",
+    "hash_esperado": "58f60ff65064f349b35a762eec6afaf61ea367008a07e7833992ba07f11d3cc9",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijraset.com/best-journal/a-comprehensive-review-on-deep-learning-model-for-multi-class-satellite-image-classification-and-prediction-968",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "146da5cb2ca200e5886757f536caefe3d8e99b0cbc2e2aac3940c06c4a5bdfdc",
+    "status": "hash_divergente_nao_incorporado"
+  },
+  {
+    "id": "R048",
+    "hash_esperado": "659bf0e254c5ae393599d724e6b80936aad7f4e3ddd953a9aaf8e42a8ef542c0",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "http://www.warse.org/IJETER/static/pdf/file/ijeter069102021.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "659bf0e254c5ae393599d724e6b80936aad7f4e3ddd953a9aaf8e42a8ef542c0",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R048-a-review-of-ensemble-learning-based-solutions-for-phishing-website-det.pdf"
+  },
+  {
+    "id": "R049",
+    "hash_esperado": "97b609a6018ac9f011ae3c0f634df409df59a6fc68402c3572feb3f22fca64d6",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijraset.com/best-journal/a-survey-on-phishing-email-detection-techniques-using-lstm-and-deep-learning",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "3c7ba3e4144804b7a874418ca43c935b7335127c7374dff5f66a62e088e1e8a9",
+    "status": "hash_divergente_nao_incorporado"
+  },
+  {
+    "id": "R050",
+    "hash_esperado": "1a4531ec055f7cc94a26580545e5ef4c70b1241fa13dd72b3160618175431210",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.computersciencejournals.com/ijecs/article/view/47/3-1-4",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "1a4531ec055f7cc94a26580545e5ef4c70b1241fa13dd72b3160618175431210",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R050-a-survey-on-detection-of-phishing-websites-using-machine-learning.pdf"
+  },
+  {
+    "id": "R051",
+    "hash_esperado": "ce089bad31b40cf22855042f3676fcf20a6dc3e9ef2b6ce6e06c8c842190c5c0",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijraset.com/best-journal/phishing-attack-detection-using-recurrent-neural-network",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "fe19c4f69eda58d290ea64771f976fd63e1cdc1b31ec5afdba6d9db5915efc72",
+    "status": "hash_divergente_nao_incorporado"
+  },
+  {
+    "id": "R052",
+    "hash_esperado": "c72edc20be655c660b8aa0148faf921682bfb7c18e2e22bfe30ff5aeaff4aab0",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijraset.com/best-journal/survey-on-phishing-websites-detection-using-machine-learning",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "95bac51ad5f716ed52807d2b4d9e6028c66bbfa41135085a7f13f4383d958665",
+    "status": "hash_divergente_nao_incorporado"
+  },
+  {
+    "id": "R054",
+    "hash_esperado": "b5dca11798aa14cf1a8e530884db251e4930ba2dbe5322c6dd7ebed52c953556",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijeast.com/papers/27-30,%20Tesma1002,IJEAST.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "b5dca11798aa14cf1a8e530884db251e4930ba2dbe5322c6dd7ebed52c953556",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R054-a-comprehensive-review-of-phishing-url-detection-machine-learning-deep.pdf"
+  },
+  {
+    "id": "R055",
+    "hash_esperado": "0bf806756b79caef0bd25c7b456d5166dd47da78abb6966dc6c19ebcb03fff1b",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijarsct.co.in/Paper15395.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "0bf806756b79caef0bd25c7b456d5166dd47da78abb6966dc6c19ebcb03fff1b",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R055-a-literature-survey-on-transaction-and-phishing-url-fraud-detection-sy.pdf"
+  },
+  {
+    "id": "R057",
+    "hash_esperado": "af2ae47335599b0d32699f3021fec3762df3238e0ec282db2ebdace5ddc49c7d",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.irjmets.com/upload_newfiles/irjmets70900027543/paper_file/irjmets70900027543.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "af2ae47335599b0d32699f3021fec3762df3238e0ec282db2ebdace5ddc49c7d",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R057-a-review-of-artificial-intelligence-techniques-for-phishing-detection-.pdf"
+  },
+  {
+    "id": "R058",
+    "hash_esperado": "d607312158030c64e1b117074068b3e7fa7aae53e7616a4e7d2dce81f3a55559",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/17668288/files/72-Review%20paper-Teja%20Ravi%20Hulse.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "d607312158030c64e1b117074068b3e7fa7aae53e7616a4e7d2dce81f3a55559",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R058-a-review-of-machine-learning-techniques-for-phishing-detection.pdf"
+  },
+  {
+    "id": "R059",
+    "hash_esperado": "d607312158030c64e1b117074068b3e7fa7aae53e7616a4e7d2dce81f3a55559",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/17668288/files/72-Review%20paper-Teja%20Ravi%20Hulse.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "d607312158030c64e1b117074068b3e7fa7aae53e7616a4e7d2dce81f3a55559",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R059-a-review-of-machine-learning-techniques-for-phishing-detection.pdf"
+  },
+  {
+    "id": "R060",
+    "hash_esperado": "a36928e5553701c2216af40434510812b6cd6083cdfba829564dc088424c4868",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/18334409/files/a-review-of-the-current-status-categorization-and-future-prospects-of-web-phishing-detection-methods-IJERTV12IS060038.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a36928e5553701c2216af40434510812b6cd6083cdfba829564dc088424c4868",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R060-a-review-of-the-current-status-categorization-and-future-prospects-of-.pdf"
+  },
+  {
+    "id": "R061",
+    "hash_esperado": "a36928e5553701c2216af40434510812b6cd6083cdfba829564dc088424c4868",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/18334409/files/a-review-of-the-current-status-categorization-and-future-prospects-of-web-phishing-detection-methods-IJERTV12IS060038.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a36928e5553701c2216af40434510812b6cd6083cdfba829564dc088424c4868",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R061-a-review-of-the-current-status-categorization-and-future-prospects-of-.pdf"
+  },
+  {
+    "id": "R062",
+    "hash_esperado": "6a2ad2365280631aa8071189e1ad48fda85e6ebeb52997a3547b92196b97f072",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijraset.com/best-journal/a-review-on-online-phishing-detection-using-machine-learning",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "9658a9cc920131f191d4516b1118e50e3f8223bbb9427eda685e682f5ee5cfbd",
+    "status": "hash_divergente_nao_incorporado"
+  },
+  {
+    "id": "R063",
+    "hash_esperado": "c8dbaa0d9a1dde930013f4e2f3627245ce2c30a9872be2042fd7abe997948514",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/21584379/files/7401.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "c8dbaa0d9a1dde930013f4e2f3627245ce2c30a9872be2042fd7abe997948514",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R063-a-survey-on-detection-of-phishing-websites-using-machine-learning.pdf"
+  },
+  {
+    "id": "R064",
+    "hash_esperado": "c8dbaa0d9a1dde930013f4e2f3627245ce2c30a9872be2042fd7abe997948514",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/21584379/files/7401.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "c8dbaa0d9a1dde930013f4e2f3627245ce2c30a9872be2042fd7abe997948514",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R064-a-survey-on-detection-of-phishing-websites-using-machine-learning.pdf"
+  },
+  {
+    "id": "R065",
+    "hash_esperado": "8159c0f1772c3fe34eb39a7691a4c56cf2cb0f9abe4a408c84356561211322ab",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.jst.org.in/index.php/pub/article/download/512/456",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "8159c0f1772c3fe34eb39a7691a4c56cf2cb0f9abe4a408c84356561211322ab",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R065-a-survey-on-phishing-detection-and-the-importance-of-feature-selection.pdf"
+  },
+  {
+    "id": "R066",
+    "hash_esperado": "a20d1aea013f8a26653789b1b8fcc9a0bc0f051e0b38e5fa1613e44816ec7edc",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://rjpn.org/ijnti/papers/IJNTI2505028.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a20d1aea013f8a26653789b1b8fcc9a0bc0f051e0b38e5fa1613e44816ec7edc",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R066-a-survey-on-phishing-url-detection.pdf"
+  },
+  {
+    "id": "R067",
+    "hash_esperado": "1bab76ae86be8620d1f421abdd283df2f37ff3bec7ea2ef4f58f03a08634258e",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://wseas.com/journals/cr/2025/b045118-351.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "1bab76ae86be8620d1f421abdd283df2f37ff3bec7ea2ef4f58f03a08634258e",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R067-a-survey-on-url-phishing-attacks-detection-using-deep-learning-models.pdf"
+  },
+  {
+    "id": "R068",
+    "hash_esperado": "2125bbc4550c1d8a3c9dccd946ea5ed2dc109aba7d37908a78ebd92ebe803eac",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://bajest.bauc14.edu.iq/index.php/bajest/article/download/87/86",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "2125bbc4550c1d8a3c9dccd946ea5ed2dc109aba7d37908a78ebd92ebe803eac",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R068-a-systematic-review-of-a-deep-learning-algorithm-for-phishing-attack-d.pdf"
+  },
+  {
+    "id": "R070",
+    "hash_esperado": "9885906661b1b458ea8cc581795de589df34adfb96299b73d49c005f8699c3e3",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/22203388/files/AI_Based_Phishing_Detection_Review_Practical_Study.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "9885906661b1b458ea8cc581795de589df34adfb96299b73d49c005f8699c3e3",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R070-ai-based-phishing-detection-a-review-and-practical-study.pdf"
+  },
+  {
+    "id": "R071",
+    "hash_esperado": "9885906661b1b458ea8cc581795de589df34adfb96299b73d49c005f8699c3e3",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/22203388/files/AI_Based_Phishing_Detection_Review_Practical_Study.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "9885906661b1b458ea8cc581795de589df34adfb96299b73d49c005f8699c3e3",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R071-ai-based-phishing-detection-a-review-and-practical-study.pdf"
+  },
+  {
+    "id": "R076",
+    "hash_esperado": "a4a903ee190197d696459eb5d2fe00f012f3069c5f969eb6aea0f1dd7d18b50f",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijarcs.info/index.php/Ijarcs/article/download/7407/5967",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a4a903ee190197d696459eb5d2fe00f012f3069c5f969eb6aea0f1dd7d18b50f",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R076-developing-a-predictive-model-for-phishing-website-detection-using-apa.pdf"
+  },
+  {
+    "id": "R077",
+    "hash_esperado": "1506e63964b17d90abc4e46055175c444235765c21c8aa225cd28d444175b492",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijsdr.org//papers/IJSDR2512104.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "1506e63964b17d90abc4e46055175c444235765c21c8aa225cd28d444175b492",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R077-detection-of-e-mail-phishing-attacks-using-machine-learning-and-deep-l.pdf"
+  },
+  {
+    "id": "R078",
+    "hash_esperado": "99f8901a596e6bde693bb321508a70acaf6f01cd70738ca84cbc4473921e6a97",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://harvardpublications.com/hijcisr/article/download/334/326",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "99f8901a596e6bde693bb321508a70acaf6f01cd70738ca84cbc4473921e6a97",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R078-enhancing-phishing-detection-in-financial-information-systems-using-de.pdf"
+  },
+  {
+    "id": "R079",
+    "hash_esperado": "d4848f894b6af66ab6470b82f94bb85274a3ab1d7a93bbcc5081f5fc503a02bf",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijraset.com/best-journal/early-stage-voice-phishing-detection-with-runtime-permission-request-a-review",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "73de0643d70a9be95ca3a908dc255d5b69697c583f4f4390a42385a85bddd542",
+    "status": "hash_divergente_nao_incorporado"
+  },
+  {
+    "id": "R080",
+    "hash_esperado": "e1708861f8d44f1939fb657f1ba60799a0c826a9470e1bd5609781dd5f4eb203",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijisrt.com/assets/upload/files/IJISRT26MAY787.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "e1708861f8d44f1939fb657f1ba60799a0c826a9470e1bd5609781dd5f4eb203",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R080-integration-of-cyber-threat-intelligence-and-machine-learning-for-phis.pdf"
+  },
+  {
+    "id": "R081",
+    "hash_esperado": "f83577186b1682d7cc417cb3cfa054379f952a3809cbb0386c67b3b82d7c0c83",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijarcce.com/wp-content/uploads/2026/09/IJARCCE15910-Lightweight.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "f83577186b1682d7cc417cb3cfa054379f952a3809cbb0386c67b3b82d7c0c83",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R081-lightweight-and-explainable-real-time-detection-of-social-media-borne-.pdf"
+  },
+  {
+    "id": "R082",
+    "hash_esperado": "0b412afa5e74ee398b61e39f9f7f225dc9de270a251ff5789c4b9a1999dd7701",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/18667554/files/2349-882X-02.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "0b412afa5e74ee398b61e39f9f7f225dc9de270a251ff5789c4b9a1999dd7701",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R082-literature-review-detection-and-evasion-analysis-of-man-in-the-middle-.pdf"
+  },
+  {
+    "id": "R083",
+    "hash_esperado": "0b412afa5e74ee398b61e39f9f7f225dc9de270a251ff5789c4b9a1999dd7701",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/18667554/files/2349-882X-02.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "0b412afa5e74ee398b61e39f9f7f225dc9de270a251ff5789c4b9a1999dd7701",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R083-literature-review-detection-and-evasion-analysis-of-man-in-the-middle-.pdf"
+  },
+  {
+    "id": "R084",
+    "hash_esperado": "0b838731739018aca389f6b256872aa53e5030ee1df808c40fdeaa491846d87d",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.ijcaonline.org/archives/volume187/number137/franklin-ijca-2026-94108b96b3cc.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "0b838731739018aca389f6b256872aa53e5030ee1df808c40fdeaa491846d87d",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R084-machine-learning-algorithms-for-phishing-website-detection-a-structure.pdf"
+  },
+  {
+    "id": "R087",
+    "hash_esperado": "61accaccf5d242800d14ccba56c2ef86bfef5c9998faf1e94844931de3a1b497",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://technoreview.co.in/index.php/TRJTM/article/view/110/80",
+    "status": "nao_recuperado_nesta_rodada",
+    "erro": "Resposta não é PDF"
+  },
+  {
+    "id": "R089",
+    "hash_esperado": "26ddf185580a9bfc953512849520f959ce07cb92a929fb599beff9cde121de81",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://www.techscience.com/files/CMES/2026/TSP_CMES-147-2/TSP_CMES_78774/TSP_CMES_78774.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "26ddf185580a9bfc953512849520f959ce07cb92a929fb599beff9cde121de81",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R089-privacy-preserving-phishing-detection-a-systematic-review-of-llms-fede.pdf"
+  },
+  {
+    "id": "R090",
+    "hash_esperado": "a23f9558cbc0b8a1abb6a9daa093c1f381725993743962569e3ff29b9ca3f6f8",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/20362599/files/review-on-intelligent-detection-frameworks-for-phishing-websites-using-machine-learning-IJERTV15IS051822.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a23f9558cbc0b8a1abb6a9daa093c1f381725993743962569e3ff29b9ca3f6f8",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R090-review-on-intelligent-detection-frameworks-for-phishing-websites-using.pdf"
+  },
+  {
+    "id": "R091",
+    "hash_esperado": "a23f9558cbc0b8a1abb6a9daa093c1f381725993743962569e3ff29b9ca3f6f8",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://zenodo.org/records/20362599/files/review-on-intelligent-detection-frameworks-for-phishing-websites-using-machine-learning-IJERTV15IS051822.pdf",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "a23f9558cbc0b8a1abb6a9daa093c1f381725993743962569e3ff29b9ca3f6f8",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R091-review-on-intelligent-detection-frameworks-for-phishing-websites-using.pdf"
+  },
+  {
+    "id": "R093",
+    "hash_esperado": "2687295ebdc846b695045b2804ac44062c4f02eb01d4eb1e657319270d40f47e",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://fjs.fudutsinma.edu.ng/index.php/fjs/article/download/5671/3819",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "2687295ebdc846b695045b2804ac44062c4f02eb01d4eb1e657319270d40f47e",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R093-review-on-phishing-threat-advancement-in-todays-digital-environments-d.pdf"
+  },
+  {
+    "id": "R095",
+    "hash_esperado": "1e27374fa7a64adfecb6cf1f2242217257e270d898410ba82e72b2c89d3ddd05",
+    "conferencia_conteudo": "nao_realizada_nesta_rodada",
+    "url": "https://ijisem.com/journal/index.php/ijisem/article/download/631/628",
+    "origem": "endereço do manifesto",
+    "hash_obtido": "1e27374fa7a64adfecb6cf1f2242217257e270d898410ba82e72b2c89d3ddd05",
+    "status": "restaurado_hash_identico",
+    "arquivo_pdf": "rsl/textos/R095-small-language-models-for-phishing-website-detection-a-review-of-cost-.pdf"
+  }
+]

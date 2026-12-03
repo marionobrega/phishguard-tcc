@@ -1,0 +1,3049 @@
+[
+  {
+    "arquivo": "referencias.bib",
+    "chave": "alkhalil2021",
+    "doi": "10.3389/fcomp.2021.563060",
+    "metadados": {
+      "DOI": "10.3389/fcomp.2021.563060",
+      "title": [
+        "Phishing Attacks: A Recent Comprehensive Study and a New Anatomy"
+      ],
+      "author": [
+        {
+          "given": "Zainab",
+          "family": "Alkhalil",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Chaminda",
+          "family": "Hewage",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Liqaa",
+          "family": "Nawaf",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Imtiaz",
+          "family": "Khan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Frontiers in Computer Science"
+      ],
+      "volume": "3",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            3,
+            9
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3389/fcomp.2021.563060"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "basit2021",
+    "doi": "10.1007/s11235-020-00733-2",
+    "metadados": {
+      "DOI": "10.1007/s11235-020-00733-2",
+      "title": [
+        "A comprehensive survey of AI-enabled phishing attacks detection techniques"
+      ],
+      "author": [
+        {
+          "given": "Abdul",
+          "family": "Basit",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Maham",
+          "family": "Zafar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-7966-4488",
+          "authenticated-orcid": false,
+          "given": "Xuan",
+          "family": "Liu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Abdul Rehman",
+          "family": "Javed",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Zunera",
+          "family": "Jalil",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Kashif",
+          "family": "Kifayat",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Telecommunication Systems"
+      ],
+      "volume": "76",
+      "issue": "1",
+      "page": "139-154",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            10,
+            23
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1007/s11235-020-00733-2"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "do2022",
+    "doi": "10.1109/ACCESS.2022.3151903",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "safi2023",
+    "doi": "10.1016/j.jksuci.2023.01.004",
+    "metadados": {
+      "DOI": "10.1016/j.jksuci.2023.01.004",
+      "title": [
+        "A systematic literature review on phishing website detection techniques"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-2916-2471",
+          "authenticated-orcid": false,
+          "given": "Asadullah",
+          "family": "Safi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Satwinder",
+          "family": "Singh",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Journal of King Saud University - Computer and Information Sciences"
+      ],
+      "volume": "35",
+      "issue": "2",
+      "page": "590-611",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            2
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1016/j.jksuci.2023.01.004"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "zieni2023",
+    "doi": "10.1109/ACCESS.2023.3247135",
+    "metadados": {
+      "DOI": "10.1109/access.2023.3247135",
+      "title": [
+        "Phishing or Not Phishing? A Survey on the Detection of Phishing Websites"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-5383-2738",
+          "authenticated-orcid": false,
+          "given": "Rasha",
+          "family": "Zieni",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Electrical, Computer and Biomedical Engineering, Universit&#x00E0; di Pavia, Pavia, Italy"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-3924-8316",
+          "authenticated-orcid": false,
+          "given": "Luisa",
+          "family": "Massari",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Electrical, Computer and Biomedical Engineering, Universit&#x00E0; di Pavia, Pavia, Italy"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-1015-3142",
+          "authenticated-orcid": false,
+          "given": "Maria Carla",
+          "family": "Calzarossa",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Electrical, Computer and Biomedical Engineering, Universit&#x00E0; di Pavia, Pavia, Italy"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "IEEE Access"
+      ],
+      "volume": "11",
+      "page": "18499-18519",
+      "published": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1109/access.2023.3247135"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "alshingiti2023",
+    "doi": "10.3390/electronics12010232",
+    "metadados": {
+      "DOI": "10.3390/electronics12010232",
+      "title": [
+        "A Deep Learning-Based Phishing Detection System Using CNN, LSTM, and LSTM-CNN"
+      ],
+      "author": [
+        {
+          "given": "Zainab",
+          "family": "Alshingiti",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Computer Science, College of Computer and Information Sciences, King Saud University, Riyadh 11653, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Rabeah",
+          "family": "Alaqel",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Computer Science, College of Computer and Information Sciences, King Saud University, Riyadh 11653, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jalal",
+          "family": "Al-Muhtadi",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Computer Science, College of Computer and Information Sciences, King Saud University, Riyadh 11653, Saudi Arabia"
+            },
+            {
+              "name": "Center of Excellence in Information Assurance (CoEIA), King Saud University, Riyadh 11653, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Qazi Emad Ul",
+          "family": "Haq",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Excellence in Cybercrimes and Digital Forensics (CoECDF), Naif Arab University for Security Sciences (NAUSS), Riyadh 11452, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8062-3301",
+          "authenticated-orcid": false,
+          "given": "Kashif",
+          "family": "Saleem",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Excellence in Information Assurance (CoEIA), King Saud University, Riyadh 11653, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-1643-6728",
+          "authenticated-orcid": false,
+          "given": "Muhammad Hamza",
+          "family": "Faheem",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Center of Excellence in Cybercrimes and Digital Forensics (CoECDF), Naif Arab University for Security Sciences (NAUSS), Riyadh 11452, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Electronics"
+      ],
+      "volume": "12",
+      "issue": "1",
+      "page": "232",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            1,
+            3
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3390/electronics12010232"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "kavya2025",
+    "doi": "10.1007/s10462-024-11055-z",
+    "metadados": {
+      "DOI": "10.1007/s10462-024-11055-z",
+      "title": [
+        "Staying ahead of phishers: a review of recent advances and emerging methodologies in phishing detection"
+      ],
+      "author": [
+        {
+          "given": "S.",
+          "family": "Kavya",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "D.",
+          "family": "Sumathi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Artificial Intelligence Review"
+      ],
+      "volume": "58",
+      "issue": "2",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            12,
+            20
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1007/s10462-024-11055-z"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "tang2021",
+    "doi": "10.3390/make3030034",
+    "metadados": {
+      "DOI": "10.3390/make3030034",
+      "title": [
+        "A Survey of Machine Learning-Based Solutions for Phishing Website Detection"
+      ],
+      "author": [
+        {
+          "given": "Lizhen",
+          "family": "Tang",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Electrical, Computer, and Software Engineering, Ontario Tech University, Oshawa, ON L1G 0C5, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0472-5757",
+          "authenticated-orcid": false,
+          "given": "Qusay H.",
+          "family": "Mahmoud",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Electrical, Computer, and Software Engineering, Ontario Tech University, Oshawa, ON L1G 0C5, Canada"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Machine Learning and Knowledge Extraction"
+      ],
+      "volume": "3",
+      "issue": "3",
+      "page": "672-694",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            8,
+            20
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3390/make3030034"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "jadhav2025",
+    "doi": "10.11591/ijai.v14.i2.pp853-866",
+    "metadados": {
+      "DOI": "10.11591/ijai.v14.i2.pp853-866",
+      "title": [
+        "Survey and comparative analysis of phishing detection techniques: current trends, challenges, and future directions"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0001-6087-7208",
+          "authenticated-orcid": false,
+          "given": "Ashvini",
+          "family": "Jadhav",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0002-4538-754X",
+          "authenticated-orcid": false,
+          "given": "Pankaj R.",
+          "family": "Chandre",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "IAES International Journal of Artificial Intelligence (IJ-AI)"
+      ],
+      "volume": "14",
+      "issue": "2",
+      "page": "853",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            4,
+            1
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.11591/ijai.v14.i2.pp853-866"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "page2021",
+    "doi": "10.1136/bmj.n71",
+    "metadados": {
+      "DOI": "10.1136/bmj.n71",
+      "title": [
+        "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-4242-7526",
+          "authenticated-orcid": false,
+          "given": "Matthew J",
+          "family": "Page",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Joanne E",
+          "family": "McKenzie",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Patrick M",
+          "family": "Bossuyt",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Isabelle",
+          "family": "Boutron",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tammy C",
+          "family": "Hoffmann",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Cynthia D",
+          "family": "Mulrow",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Larissa",
+          "family": "Shamseer",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jennifer M",
+          "family": "Tetzlaff",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elie A",
+          "family": "Akl",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sue E",
+          "family": "Brennan",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Roger",
+          "family": "Chou",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Julie",
+          "family": "Glanville",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jeremy M",
+          "family": "Grimshaw",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Asbjørn",
+          "family": "Hróbjartsson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Manoj M",
+          "family": "Lalu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tianjing",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Elizabeth W",
+          "family": "Loder",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Evan",
+          "family": "Mayo-Wilson",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Steve",
+          "family": "McDonald",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Luke A",
+          "family": "McGuinness",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lesley A",
+          "family": "Stewart",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "James",
+          "family": "Thomas",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Andrea C",
+          "family": "Tricco",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Vivian A",
+          "family": "Welch",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Penny",
+          "family": "Whiting",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "David",
+          "family": "Moher",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "BMJ"
+      ],
+      "page": "n71",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            3,
+            29
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1136/bmj.n71"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "tranco",
+    "doi": "10.14722/ndss.2019.23386",
+    "metadados": {
+      "DOI": "10.14722/ndss.2019.23386",
+      "title": [
+        "Tranco: A Research-Oriented Top Sites Ranking Hardened Against Manipulation"
+      ],
+      "author": [
+        {
+          "given": "Victor",
+          "family": "Le Pochat",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Tom",
+          "family": "Van Goethem",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Samaneh",
+          "family": "Tajalizadehkhoob",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Maciej",
+          "family": "Korczynski",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Wouter",
+          "family": "Joosen",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Proceedings 2019 Network and Distributed System Security Symposium"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2019
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.14722/ndss.2019.23386"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias.bib",
+    "chave": "nist2025",
+    "doi": "10.6028/NIST.SP.800-61r3",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr005",
+    "doi": "10.7759/s44389-026-00250-4",
+    "metadados": {
+      "DOI": "10.7759/s44389-026-00250-4",
+      "title": [
+        "&lt;p&gt;A Comprehensive Survey of Machine Learning and Deep Learning Techniques for Ethereum Phishing Detection&lt;/p&gt;\r \r &lt;p&gt; &lt;/p&gt;"
+      ],
+      "author": [
+        {
+          "given": "Santosh S",
+          "family": "Doifode",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Anand S",
+          "family": "Rajawat",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Cureus Journal of Computer Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            27
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.7759/s44389-026-00250-4"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr006",
+    "doi": "10.5281/zenodo.19701701",
+    "metadados": {
+      "erro": "HTTP Error 404: Not Found"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr014",
+    "doi": "10.1007/s13748-026-00448-6",
+    "metadados": {
+      "DOI": "10.1007/s13748-026-00448-6",
+      "title": [
+        "Phishing in the age of distributed intelligence: taxonomies, detection strategies, and the emerging role of federated learning"
+      ],
+      "author": [
+        {
+          "given": "Esraa",
+          "family": "Daoud",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Javier",
+          "family": "Garcia-Blas",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Sadi",
+          "family": "Alawadi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jesus",
+          "family": "Carretero",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Progress in Artificial Intelligence"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            4,
+            13
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1007/s13748-026-00448-6"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr018",
+    "doi": "10.1109/access.2023.3237798",
+    "metadados": {
+      "DOI": "10.1109/access.2023.3237798",
+      "title": [
+        "A Survey of Intelligent Detection Designs of HTML URL Phishing Attacks"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-7405-7646",
+          "authenticated-orcid": false,
+          "given": "Sultan",
+          "family": "Asiri",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Computer Science, The University of Alabama, Tuscaloosa, AL, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8549-6794",
+          "authenticated-orcid": false,
+          "given": "Yang",
+          "family": "Xiao",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Computer Science, The University of Alabama, Tuscaloosa, AL, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-8380-2487",
+          "authenticated-orcid": false,
+          "given": "Saleh",
+          "family": "Alzahrani",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Computer Science, The University of Alabama, Tuscaloosa, AL, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-6754-8976",
+          "authenticated-orcid": false,
+          "given": "Shuhui",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Department of Electrical and Computer Engineering, The University of Alabama, Tuscaloosa, AL, USA"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-0474-953X",
+          "authenticated-orcid": false,
+          "given": "Tieshan",
+          "family": "Li",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Automation Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "IEEE Access"
+      ],
+      "volume": "11",
+      "page": "6421-6443",
+      "published": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.1109/access.2023.3237798"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr019",
+    "doi": "10.17148/ijarcce.2022.11728",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr025",
+    "doi": "10.48175/ijarsct-19963",
+    "metadados": {
+      "DOI": "10.48175/ijarsct-19963",
+      "title": [
+        "A Comprehensive Review of Phishing Attack Detection Using Machine Learning Techniques"
+      ],
+      "author": [
+        {
+          "family": "Mr. Vishal Borate",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Dr. D. Y. Patil College of Engineering & Innovation Talegaon, Pune, India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "family": "Dr. Alpana Adsul",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Dr. D. Y. Patil College of Engineering & Innovation Talegaon, Pune, India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "family": "Mr. Rohit Dhakane",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Dr. D. Y. Patil College of Engineering & Innovation Talegaon, Pune, India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "family": "Mr. Shahuraj Gawade",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Dr. D. Y. Patil College of Engineering & Innovation Talegaon, Pune, India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "family": "Ms. Shubhangi Ghodake",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Dr. D. Y. Patil College of Engineering & Innovation Talegaon, Pune, India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "family": "Mr. Pranit Jadhav",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Dr. D. Y. Patil College of Engineering & Innovation Talegaon, Pune, India"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Advanced Research in Science, Communication and Technology"
+      ],
+      "page": "435-441",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            26
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.48175/ijarsct-19963"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr030",
+    "doi": "10.31185/wjps.145",
+    "metadados": {
+      "DOI": "10.31185/wjps.145",
+      "title": [
+        "Phishing Website Detection Using Machine Learning: A Review"
+      ],
+      "author": [
+        {
+          "given": "Marwa",
+          "family": "Al saedi",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nahla",
+          "family": "Abbas Flayh",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Wasit Journal for Pure sciences"
+      ],
+      "volume": "2",
+      "issue": "2",
+      "page": "270-281",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            29
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.31185/wjps.145"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr034",
+    "doi": "10.3389/frai.2025.1496580",
+    "metadados": {
+      "DOI": "10.3389/frai.2025.1496580",
+      "title": [
+        "AI in phishing detection: a bibliometric review"
+      ],
+      "author": [
+        {
+          "given": "Daniela",
+          "family": "Popescul",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Laura Diana",
+          "family": "Radu",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Frontiers in Artificial Intelligence"
+      ],
+      "volume": "8",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            10,
+            23
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.3389/frai.2025.1496580"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr037",
+    "doi": "10.32734/jocai.v9.i1-19904",
+    "metadados": {
+      "DOI": "10.32734/jocai.v9.i1-19904",
+      "title": [
+        "Phishing Detection Techniques: A review"
+      ],
+      "author": [
+        {
+          "given": "Majid",
+          "family": "Abdolrazzagh-Nezhad",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Nafise",
+          "family": "Langarib",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Data Science: Journal of Computing and Applied Informatics"
+      ],
+      "volume": "9",
+      "issue": "1",
+      "page": "32-46",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            1,
+            31
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.32734/jocai.v9.i1-19904"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr038",
+    "doi": "10.34010/injiiscom.v3i2.8805",
+    "metadados": {
+      "DOI": "10.34010/injiiscom.v3i2.8805",
+      "title": [
+        "Phishing Website Detection Using Several Machine Learning Algorithms: A Review Paper"
+      ],
+      "author": [
+        {
+          "given": "Alexander M.",
+          "family": "Veach",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Munther",
+          "family": "Abualkibash",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Informatics, Information System and Computer Engineering (INJIISCOM)"
+      ],
+      "volume": "3",
+      "issue": "2",
+      "page": "219-230",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            12,
+            26
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.34010/injiiscom.v3i2.8805"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr039",
+    "doi": "10.17577/ijertv9is040759",
+    "metadados": {
+      "DOI": "10.17577/ijertv9is040759",
+      "title": [
+        "Review on Phishing Sites Detection Techniques"
+      ],
+      "author": [
+        {
+          "family": "Oza Pranali P.",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "Deepak Upadhyay",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Gujarat Technological University",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Engineering Research and"
+      ],
+      "volume": "V9",
+      "issue": "04",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            5,
+            8
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.17577/ijertv9is040759"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr041",
+    "doi": "10.33130/ajct.2020v06i02.008",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr042",
+    "doi": "10.31185/wjps.143",
+    "metadados": {
+      "DOI": "10.31185/wjps.143",
+      "title": [
+        "A Critical Review: Revisiting Phishing Attacks Classification and Analysis of Techniques Employed in Taxonomies"
+      ],
+      "author": [
+        {
+          "given": "Riyadh Rahef Nuiaa",
+          "family": "Al Ogaili",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Selvakumar",
+          "family": "Manickam",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Wasit Journal for Pure sciences"
+      ],
+      "volume": "2",
+      "issue": "2",
+      "page": "251-269",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            29
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.31185/wjps.143"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr043",
+    "doi": "10.32628/cseit2390227",
+    "metadados": {
+      "DOI": "10.32628/cseit2390227",
+      "title": [
+        "A Review on Phishing Website Detection Using Machine Learning Approach"
+      ],
+      "author": [
+        {
+          "family": "Nikita Pawar",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "ME Student, Computer Science and Engineering, Sipna COET, Amravati, Maharashtra, India"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "Dr. P. A. Tijare",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Professor, Computer Science and Engineering, Sipna COET, Amravati, Maharashtra, India"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Scientific Research in Computer Science, Engineering and Information Technology"
+      ],
+      "page": "267-272",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            4,
+            1
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.32628/cseit2390227"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr044",
+    "doi": "10.15680/ijircce.2024.1202054",
+    "metadados": {
+      "DOI": "10.15680/ijircce.2024.1202054",
+      "title": [
+        "A Survey on Email Phishing Detection Techniques"
+      ],
+      "author": [
+        {
+          "given": "Aaron",
+          "family": "Horta",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "A.",
+          "family": "Rengarajan",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Innovative Research in Computer and Communication Engineering"
+      ],
+      "volume": "12",
+      "issue": "02",
+      "page": "1047-1053",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            2,
+            25
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.15680/ijircce.2024.1202054"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr047",
+    "doi": "10.22214/ijraset.2024.63091",
+    "metadados": {
+      "DOI": "10.22214/ijraset.2024.63091",
+      "title": [
+        "A Comprehensive Review on an Advanced Machine Learning Approach for Enhancing Phishing Website Detection"
+      ],
+      "author": [
+        {
+          "given": "Gulshan",
+          "family": "Kumar",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Dr. Kokila",
+          "family": "S",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal for Research in Applied Science and Engineering Technology"
+      ],
+      "issue": "6",
+      "page": "335-341",
+      "published": {
+        "date-parts": [
+          [
+            2024,
+            6,
+            30
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.22214/ijraset.2024.63091"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr048",
+    "doi": "10.30534/ijeter/2021/069102021",
+    "metadados": {
+      "DOI": "10.30534/ijeter/2021/069102021",
+      "title": [
+        "A Review of Ensemble Learning-Based Solutions for Phishing Website Detection"
+      ],
+      "container-title": [
+        "International Journal of Emerging Trends in Engineering Research"
+      ],
+      "volume": "9",
+      "issue": "10",
+      "page": "1332-1335",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            10,
+            7
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.30534/ijeter/2021/069102021"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr049",
+    "doi": "10.22214/ijraset.2025.73836",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr050",
+    "doi": "10.33545/26633582.2021.v3.i1a.47",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr051",
+    "doi": "10.22214/ijraset.2021.38756",
+    "metadados": {
+      "DOI": "10.22214/ijraset.2021.38756",
+      "title": [
+        "Review on Phishing Attack Detection using Recurrent Neural Network"
+      ],
+      "author": [
+        {
+          "given": "Suraj Rakesh",
+          "family": "Gupta",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal for Research in Applied Science and Engineering Technology"
+      ],
+      "volume": "9",
+      "issue": "11",
+      "page": "185-188",
+      "published": {
+        "date-parts": [
+          [
+            2021,
+            11,
+            30
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.22214/ijraset.2021.38756"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr052",
+    "doi": "10.22214/ijraset.2022.42843",
+    "metadados": {
+      "DOI": "10.22214/ijraset.2022.42843",
+      "title": [
+        "Survey on Phishing Websites Detection using Machine Learning"
+      ],
+      "author": [
+        {
+          "given": "Mr. B Ravi",
+          "family": "Raju",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "S Sai",
+          "family": "likhitha",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "N",
+          "family": "Deepa",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "S",
+          "family": "Sushma",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal for Research in Applied Science and Engineering Technology"
+      ],
+      "volume": "10",
+      "issue": "5",
+      "page": "2376-2381",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            31
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.22214/ijraset.2022.42843"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr054",
+    "doi": "10.33564/ijeast.2025.v10i02.005",
+    "metadados": {
+      "DOI": "10.33564/ijeast.2025.v10i02.005",
+      "title": [
+        "A COMPREHENSIVE REVIEW OF PHISHING URL DETECTION: MACHINE LEARNING, DEEP LEARNING, AND XAI PERSPECTIVES"
+      ],
+      "author": [
+        {
+          "name": "Department of AI&DS AISSMS Institute of Information Technology, Pune, Maharashtra, India",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Ms. Bhagyashree",
+          "family": "Lambture",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Srushti",
+          "family": "Chordia",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Department of AI&DS AISSMS Institute of Information Technology, Pune, Maharashtra, India",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Rutika",
+          "family": "Dabholkar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Department of AI&DS AISSMS Institute of Information Technology, Pune, Maharashtra, India",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "given": "Aditya",
+          "family": "Bhargude",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "name": "Department of AI&DS AISSMS Institute of Information Technology, Pune, Maharashtra, India",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Engineering Applied Sciences and Technology"
+      ],
+      "volume": "10",
+      "issue": "02",
+      "page": "27-30",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            6,
+            1
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.33564/ijeast.2025.v10i02.005"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr055",
+    "doi": "10.48175/ijarsct-15395",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr057",
+    "doi": "10.56726/irjmets82714",
+    "metadados": {
+      "DOI": "10.56726/irjmets82714",
+      "title": [
+        "A Review of Artificial Intelligence Techniques for Phishing Detection in Emails and URLs"
+      ],
+      "container-title": [
+        "International Research Journal of Modernization in Engineering Technology &amp; Science"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            12
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.56726/irjmets82714"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr058",
+    "doi": "10.5281/zenodo.17668288",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr060",
+    "doi": "10.5281/zenodo.18334408",
+    "metadados": {
+      "erro": "HTTP Error 404: Not Found"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr062",
+    "doi": "10.22214/ijraset.2023.57518",
+    "metadados": {
+      "DOI": "10.22214/ijraset.2023.57518",
+      "title": [
+        "A Review on Online Phishing Detection Using Machine Learning"
+      ],
+      "author": [
+        {
+          "given": "Adinath",
+          "family": "Admane",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Abhishek",
+          "family": "Andhale",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aaditya",
+          "family": "Assalkar",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Om",
+          "family": "Bastapure",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Aparna V.",
+          "family": "Mote",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal for Research in Applied Science and Engineering Technology"
+      ],
+      "volume": "11",
+      "issue": "12",
+      "page": "1655-1657",
+      "published": {
+        "date-parts": [
+          [
+            2023,
+            12,
+            31
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.22214/ijraset.2023.57518"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr063",
+    "doi": "10.5281/zenodo.21584378",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr065",
+    "doi": "10.46243/jst.2020.v5.i6.pp11-18",
+    "metadados": {
+      "DOI": "10.46243/jst.2020.v5.i6.pp11-18",
+      "title": [
+        "A Survey on Phishing Detection and The Importance of Feature\nSelection In Data Mining Classification Algorithms"
+      ],
+      "container-title": [
+        "Journal of Science &amp; Technology"
+      ],
+      "issue": "Volume 5",
+      "page": "11-18",
+      "published": {
+        "date-parts": [
+          [
+            2020,
+            9,
+            22
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.46243/jst.2020.v5.i6.pp11-18"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr066",
+    "doi": "10.56975/ijnti.v3i5.231300",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr067",
+    "doi": "10.37394/232018.2025.13.51",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr068",
+    "doi": "10.56990/bajest/2025.040205",
+    "metadados": {
+      "DOI": "10.56990/bajest/2025.040205",
+      "title": [
+        "A Systematic Review of a Deep Learning Algorithm for Phishing Attack Detection"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0004-5940-4023",
+          "authenticated-orcid": false,
+          "given": "Fahmi",
+          "family": "Sabeeh",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0001-9210-7080",
+          "authenticated-orcid": false,
+          "given": "Abdulbasit",
+          "family": "AL Azzawi",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Bilad Alrafidain Journal for Engineering Science and Technology"
+      ],
+      "volume": "4",
+      "issue": "2",
+      "page": "49-56",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            15
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.56990/bajest/2025.040205"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr070",
+    "doi": "10.5281/zenodo.22203387",
+    "metadados": {
+      "erro": "HTTP Error 404: Not Found"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr076",
+    "doi": "10.26483/ijarcs.v17i1.7407",
+    "metadados": {
+      "DOI": "10.26483/ijarcs.v17i1.7407",
+      "title": [
+        "DEVELOPING A PREDICTIVE MODEL FOR PHISHING WEBSITE DETECTION USING APACHE SPARK: A SURVEY"
+      ],
+      "author": [
+        {
+          "given": "Faisal Abdullah",
+          "family": "Althobaiti",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Information Technology  King Abdulaziz University,  Jeddah, Saudi Arabia"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "international journal of advanced research in computer science"
+      ],
+      "volume": "17",
+      "issue": "1",
+      "page": "28-37",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            2,
+            28
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.26483/ijarcs.v17i1.7407"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr077",
+    "doi": "10.56975/ijsdr.v10i12.306465",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr078",
+    "doi": "10.70382/hijcisr.v07i9.027",
+    "metadados": {
+      "DOI": "10.70382/hijcisr.v07i9.027",
+      "title": [
+        "ENHANCING PHISHING DETECTION IN FINANCIAL INFORMATION SYSTEMS USING DEEP NEURAL NETWORKS: A REVIEW"
+      ],
+      "author": [
+        {
+          "family": "ALLEN, AKINKITAN AJOSE",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "family": "AKINOLA, SOLOMON OLALEKAN",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Convergent and Informatics Science Research"
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            5,
+            31
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.70382/hijcisr.v07i9.027"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr079",
+    "doi": "10.22214/ijraset.2026.83288",
+    "metadados": {
+      "erro": "HTTP Error 429: Too Many Requests"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr080",
+    "doi": "10.38124/ijisrt/26may787",
+    "metadados": {
+      "DOI": "10.38124/ijisrt/26may787",
+      "title": [
+        "Integration of Cyber Threat Intelligence and machine Learning for Phishing Detection: A Review"
+      ],
+      "author": [
+        {
+          "given": "Aishabanu",
+          "family": "Multani",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Santosh",
+          "family": "Saha",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Innovative Science and Research Technology"
+      ],
+      "page": "2483",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            5,
+            30
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.38124/ijisrt/26may787"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr081",
+    "doi": "10.17148/ijarcce.2026.15910",
+    "metadados": {
+      "DOI": "10.17148/ijarcce.2026.15910",
+      "title": [
+        "Lightweight and Explainable Real-Time Detection of Social Media-Borne Phishing URLS: A Critical Review for Indian Context"
+      ],
+      "author": [
+        {
+          "given": "Pushpam",
+          "family": "Kumari",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "IJARCCE"
+      ],
+      "volume": "15",
+      "issue": "9",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            8
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.17148/ijarcce.2026.15910"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr082",
+    "doi": "10.5281/zenodo.18667553",
+    "metadados": {
+      "erro": "HTTP Error 404: Not Found"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr084",
+    "doi": "10.5120/ijca94108b96b3cc",
+    "metadados": {
+      "DOI": "10.5120/ijca94108b96b3cc",
+      "title": [
+        "Machine Learning Algorithms for Phishing Website Detection: A Structured Comparative Review"
+      ],
+      "author": [
+        {
+          "given": "Franklin",
+          "family": "S.",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Krishna",
+          "family": "R.",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Lakshmi Devi",
+          "family": "C.",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Computer Applications"
+      ],
+      "volume": "187",
+      "issue": "137",
+      "page": "14-22",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            20
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.5120/ijca94108b96b3cc"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr087",
+    "doi": "10.31305/trjtm2025.v05.n04.003",
+    "metadados": {
+      "DOI": "10.31305/trjtm2025.v05.n04.003",
+      "title": [
+        "Phishing Detection Using Deep Learning: A Systematic Review"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0009-0008-4480-3805",
+          "authenticated-orcid": false,
+          "given": "Abduljalil Muhammad",
+          "family": "Jantabo",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0009-0002-9459-8818",
+          "authenticated-orcid": false,
+          "given": "Jyoti",
+          "family": "Shekhawat",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "TECHNO REVIEW Journal of Technology and Management"
+      ],
+      "volume": "5",
+      "issue": "4",
+      "page": "20-33",
+      "published": {
+        "date-parts": [
+          [
+            2025,
+            12,
+            31
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.31305/trjtm2025.v05.n04.003"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr089",
+    "doi": "10.32604/cmes.2026.078774",
+    "metadados": {
+      "DOI": "10.32604/cmes.2026.078774",
+      "title": [
+        "Privacy-Preserving Phishing Detection: A Systematic Review of LLMs, Federated Learning, and Blockchain Integration"
+      ],
+      "author": [
+        {
+          "given": "Ghadi",
+          "family": "Almaktoom",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Suliman",
+          "family": "Aladhadh",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Salim El",
+          "family": "Khediri",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "Computer Modeling in Engineering &amp; Sciences"
+      ],
+      "volume": "147",
+      "issue": "2",
+      "page": "1-10",
+      "published": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.32604/cmes.2026.078774"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr090",
+    "doi": "10.5281/zenodo.20362599",
+    "metadados": {
+      "erro": "HTTP Error 404: Not Found"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr093",
+    "doi": "10.33003/fjs-2026-1014-5671",
+    "metadados": {
+      "DOI": "10.33003/fjs-2026-1014-5671",
+      "title": [
+        "Review on Phishing Threat Advancement in Todays Digital Environments: Detection Techniques, Agents and Future Directions"
+      ],
+      "author": [
+        {
+          "given": "Dauda",
+          "family": "Buhari",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Futminna"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Idris",
+          "family": "Ismaila",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "id": [
+                {
+                  "id": "https://ror.org/0568y3j03",
+                  "id-type": "ROR",
+                  "asserted-by": "publisher"
+                }
+              ],
+              "name": "Federal University of Technology Minna"
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Moses",
+          "family": "Noel Dogonyaro",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Suleiman",
+          "family": "Ahmad",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "FUDMA Journal of Sciences"
+      ],
+      "volume": "10",
+      "issue": "14",
+      "page": "367-272",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            8,
+            27
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.33003/fjs-2026-1014-5671"
+    },
+    "data_consulta": "2026-09-22"
+  },
+  {
+    "arquivo": "referencias_corpus.bib",
+    "chave": "rslr095",
+    "doi": "10.69968/ijisem.2026v5i3120-123",
+    "metadados": {
+      "DOI": "10.69968/ijisem.2026v5i3120-123",
+      "title": [
+        "Small Language Models for Phishing Website Detection: A Review of Cost, Performance, and Privacy Trade-Offs"
+      ],
+      "author": [
+        {
+          "family": "Krithika Mani",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "container-title": [
+        "International Journal of Innovations in Science, Engineering And Management"
+      ],
+      "page": "120-123",
+      "published": {
+        "date-parts": [
+          [
+            2026,
+            7,
+            20
+          ]
+        ]
+      },
+      "URL": "https://doi.org/10.69968/ijisem.2026v5i3120-123"
+    },
+    "data_consulta": "2026-09-22"
+  }
+]

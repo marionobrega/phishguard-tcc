@@ -1,0 +1,76 @@
+modelo,repeticao,dobra,n_raizes,fp_raizes
+LR lexical,1,1,30,5
+LR lexical,1,2,32,9
+LR lexical,1,3,29,2
+LR lexical,1,4,32,1
+LR lexical,1,5,33,5
+Random Forest,1,1,30,30
+Random Forest,1,2,32,32
+Random Forest,1,3,29,29
+Random Forest,1,4,32,32
+Random Forest,1,5,33,33
+SVM RBF,1,1,30,7
+SVM RBF,1,2,32,11
+SVM RBF,1,3,29,7
+SVM RBF,1,4,32,8
+SVM RBF,1,5,33,10
+LR n-gramas,1,1,30,9
+LR n-gramas,1,2,32,6
+LR n-gramas,1,3,29,8
+LR n-gramas,1,4,32,8
+LR n-gramas,1,5,33,10
+LR só host,1,1,30,1
+LR só host,1,2,32,3
+LR só host,1,3,29,0
+LR só host,1,4,32,1
+LR só host,1,5,33,3
+LR lexical,2,1,31,5
+LR lexical,2,2,32,4
+LR lexical,2,3,30,2
+LR lexical,2,4,30,3
+LR lexical,2,5,33,6
+Random Forest,2,1,31,31
+Random Forest,2,2,32,32
+Random Forest,2,3,30,30
+Random Forest,2,4,30,30
+Random Forest,2,5,33,33
+SVM RBF,2,1,31,13
+SVM RBF,2,2,32,4
+SVM RBF,2,3,30,7
+SVM RBF,2,4,30,6
+SVM RBF,2,5,33,14
+LR n-gramas,2,1,31,7
+LR n-gramas,2,2,32,9
+LR n-gramas,2,3,30,8
+LR n-gramas,2,4,30,8
+LR n-gramas,2,5,33,10
+LR só host,2,1,31,1
+LR só host,2,2,32,2
+LR só host,2,3,30,3
+LR só host,2,4,30,1
+LR só host,2,5,33,2
+LR lexical,3,1,31,2
+LR lexical,3,2,32,3
+LR lexical,3,3,33,5
+LR lexical,3,4,30,6
+LR lexical,3,5,30,5
+Random Forest,3,1,31,31
+Random Forest,3,2,32,32
+Random Forest,3,3,33,33
+Random Forest,3,4,30,30
+Random Forest,3,5,30,30
+SVM RBF,3,1,31,4
+SVM RBF,3,2,32,9
+SVM RBF,3,3,33,7
+SVM RBF,3,4,30,6
+SVM RBF,3,5,30,10
+LR n-gramas,3,1,31,5
+LR n-gramas,3,2,32,11
+LR n-gramas,3,3,33,7
+LR n-gramas,3,4,30,8
+LR n-gramas,3,5,30,10
+LR só host,3,1,31,0
+LR só host,3,2,32,2
+LR só host,3,3,33,2
+LR só host,3,4,30,3
+LR só host,3,5,30,1

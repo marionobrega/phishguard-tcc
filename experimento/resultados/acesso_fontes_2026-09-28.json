@@ -1,0 +1,36 @@
+[
+  {
+    "fonte": "Scopus",
+    "url": "https://www.scopus.com/search/form.uri?display=basic",
+    "status_http": 200,
+    "bytes": 195,
+    "observacao": "Resposta recuperada; acesso não equivale a busca/exportação concluída"
+  },
+  {
+    "fonte": "IEEE Xplore",
+    "url": "https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=phishing%20survey",
+    "status_http": 200,
+    "bytes": 37538,
+    "observacao": "Resposta recuperada; acesso não equivale a busca/exportação concluída"
+  },
+  {
+    "fonte": "ACM DL",
+    "url": "https://dl.acm.org/action/doSearch?AllField=phishing+survey",
+    "erro": "HTTP Error 403: Forbidden",
+    "observacao": "Não recuperado; não contou como busca executada"
+  },
+  {
+    "fonte": "PhishTank",
+    "url": "https://data.phishtank.com/data/online-valid.csv",
+    "status_http": 200,
+    "bytes": 14823833,
+    "observacao": "Resposta recuperada; acesso não equivale a busca/exportação concluída"
+  },
+  {
+    "fonte": "OpenPhish",
+    "url": "https://openphish.com/feed.txt",
+    "status_http": 200,
+    "bytes": 13615,
+    "observacao": "Resposta recuperada; acesso não equivale a busca/exportação concluída"
+  }
+]

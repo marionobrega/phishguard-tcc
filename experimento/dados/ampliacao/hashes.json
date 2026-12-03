@@ -1,0 +1,42 @@
+[
+  {
+    "arquivo": "amostra_tranco.csv",
+    "bytes": 35655,
+    "sha256": "4d3235d4a90ef814fc8b99e04d7c3143e8847dd876ae900c1bc072bf2ae68315"
+  },
+  {
+    "arquivo": "tentativa_acesso_IEEE_Xplore.html",
+    "bytes": 37538,
+    "sha256": "466cd264706dddcc1c5f38260478a7df27f24189139e772e83aebb7a14a62cb5"
+  },
+  {
+    "arquivo": "fonte_OpenPhish.bin",
+    "bytes": 13615,
+    "sha256": "d7e1dd75945137844b6717e13826640e95437872f907848c17235189f55bf9f3"
+  },
+  {
+    "arquivo": "fonte_PhishTank.bin",
+    "bytes": 14823833,
+    "sha256": "e9593b6b32a54612fc4390cf54d7a862a9b7e8af3a6618097b07db34494c7009"
+  },
+  {
+    "arquivo": "tentativa_acesso_Scopus.html",
+    "bytes": 195,
+    "sha256": "5b131ca14aa96311d3432b0062c7443d3b0e6346ec279bd376a75f0a76bcd5d7"
+  },
+  {
+    "arquivo": "negativos_paginas_internas_candidatos.csv",
+    "bytes": 6652,
+    "sha256": "d693992d558d7dc34c5fd9860d61c1fe114bc0a0f488f167517c36afa2033949"
+  },
+  {
+    "arquivo": "positivos_fontes.csv",
+    "bytes": 12867140,
+    "sha256": "d733d87bc473f0ca25e09f35d6134f70e2bc1890f9b9de844749fa31d7b3bda2"
+  },
+  {
+    "arquivo": "registro_coleta.json",
+    "bytes": 782,
+    "sha256": "5671d87a2460e824abfa9b7d13629b94b13b46fadab18c55cc1bbf7de21422cb"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "executado_utc": "2026-10-12T19:48:56.812203+00:00",
+  "natureza": "análise de sensibilidade posterior ao congelamento",
+  "resultados_congelados_alterados": false,
+  "sementes": [
+    42,
+    43,
+    44
+  ],
+  "dobras": 5,
+  "limiar": 0.5,
+  "raizes_s1": 156,
+  "substituicoes_s2": 156,
+  "proporcao_sem_caminho": {
+    "positivos": 0.5484764542936288,
+    "negativos_original": 0.0,
+    "negativos_equilibrado": 0.43213296398891965
+  },
+  "raizes_visitadas": false,
+  "python": "3.13.16",
+  "sklearn": "1.8.0"
+}

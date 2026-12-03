@@ -1,0 +1,21 @@
+\begin{table}[H]\centering\footnotesize
+\caption{Diferença de F1 em relação à LR lexical, com o teste $t$ corrigido de Nadeau e Bengio}\label{tab:teste-estatistico}
+\begin{tabular}{p{.36\textwidth}rrrr}\toprule
+Procedimento & $\Delta$F1 & IC 95\% corrigido & $p$ corrigido & $p$ sem correção \\\midrule
+\multicolumn{5}{l}{\textit{Conjunto original}}\\
+\quad Random Forest & $+0{,}027$ & $[-0{,}001;\ +0{,}056]$ & 0{,}060 & 0{,}001 \\
+\quad SVM RBF & $+0{,}017$ & $[-0{,}006;\ +0{,}040]$ & 0{,}137 & 0{,}004 \\
+\quad LR n-gramas & $+0{,}012$ & $[-0{,}020;\ +0{,}044]$ & 0{,}429 & 0{,}098 \\
+\quad LR só host & $-0{,}001$ & $[-0{,}024;\ +0{,}023]$ & 0{,}949 & 0{,}890 \\
+\quad Boosting lexical & $+0{,}023$ & $[-0{,}018;\ +0{,}064]$ & 0{,}247 & 0{,}020 \\
+\quad CNN de caracteres & $+0{,}001$ & $[-0{,}038;\ +0{,}040]$ & 0{,}950 & 0{,}891 \\
+\multicolumn{5}{l}{\textit{Caminho equilibrado (S2)}}\\
+\quad Random Forest & $-0{,}012$ & $[-0{,}048;\ +0{,}024]$ & 0{,}480 & 0{,}136 \\
+\quad SVM RBF & $+0{,}015$ & $[-0{,}008;\ +0{,}037]$ & 0{,}196 & 0{,}010 \\
+\quad LR n-gramas & $-0{,}001$ & $[-0{,}043;\ +0{,}040]$ & 0{,}952 & 0{,}895 \\
+\quad LR só host & $+0{,}001$ & $[-0{,}027;\ +0{,}030]$ & 0{,}922 & 0{,}832 \\
+\quad Boosting lexical & $-0{,}002$ & $[-0{,}031;\ +0{,}028]$ & 0{,}894 & 0{,}772 \\
+\quad CNN de caracteres & $-0{,}010$ & $[-0{,}054;\ +0{,}034]$ & 0{,}636 & 0{,}309 \\
+\bottomrule\end{tabular}
+\nota{$\Delta$F1 positivo indica F1 maior que o da LR lexical; 15 partições pareadas (3 repetições $\times$ 5 dobras), razão teste/treino de 0{,}250 e 14 graus de liberdade.}
+\end{table}

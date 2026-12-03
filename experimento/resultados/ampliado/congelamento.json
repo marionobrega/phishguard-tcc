@@ -1,0 +1,23 @@
+{
+  "congelado_utc": "2026-09-28T18:51:19.392479+00:00",
+  "modelo": "LR lexical",
+  "limiar": 0.5,
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "dataset_sha256": "c6daedb1329b5d4b16ef643436bee6dcc29e039e2ac78802e1619dc65b33be95",
+  "modelo_sha256": "c0d69212f366aba2372a4277edfc7104d22275337290b0f20b5a8ee47b213424",
+  "codigo_sha256": "eb5c5a6194312e43ea517cf52649f3d29c5b1010db82ae05aaa5f4fddd4d59dc",
+  "extrator_sha256": "d16bbbe1dc30292eecc3e742e606790de49b40395b773bb3c90f8a698afde89a",
+  "extrator_base_sha256": "8775befb75b9fd67ec813f80685324c49378a6540c8ad2d35c20eef1f53c9081",
+  "psl_sha256": "257b298daca42f6d8ec964e238c2a55518e14f09d3117917ec8acee6f188503e",
+  "inicio_teste": "2026-09-29",
+  "fim_teste": "2026-10-26",
+  "avaliacao_permitida_a_partir": "2026-10-27",
+  "min_dias_distintos": 14,
+  "proibido_reajustar_com_teste": true,
+  "arquivos_reserva_sha256": {
+    "dominios_desenvolvimento.csv": "592ca41723fe99a45384028569eb4fdb76f938070108b0974a13587cb78be57a",
+    "sementes_futuras.csv": "dcb918902d426b6e6739cfc95227d537b9bd5ff4fa357cf00b6ad06d6307d770",
+    "urls_conhecidas_sha256.txt": "64cb8f929385f4520efecf6f02c514e5bff618459fac3ac5dc7c4647113d4928"
+  }
+}

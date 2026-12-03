@@ -1,0 +1,33 @@
+{
+  "coleta_utc": "2026-09-28T18:44:15.780675+00:00",
+  "negativos": 361,
+  "dominios": 140,
+  "brasileiros": 122,
+  "faixas": {
+    "100001-1000000": 123,
+    "brasileiros": 121,
+    "1001-100000": 89,
+    "1-1000": 27,
+    "institucional_br": 1
+  },
+  "status": {
+    "aceito_provisorio": 381,
+    "robots_indisponivel": 96,
+    "falha_recuperacao": 81,
+    "excluido_conteudo_ou_status": 58,
+    "sem_links_internos_elegiveis": 34,
+    "falha_interna": 18,
+    "robots_proibe": 17,
+    "raiz_sem_html_200": 11,
+    "excluido_dominio_em_feed": 7
+  },
+  "rotulo": "aproximacao por proveniencia e disponibilidade; nao certificacao de seguranca",
+  "psl_sha256": "257b298daca42f6d8ec964e238c2a55518e14f09d3117917ec8acee6f188503e",
+  "sementes_na_ultima_retomada": 128,
+  "sementes_planejadas": 403,
+  "dominios_semente_processados": 403,
+  "primeira_coleta_registrada": "2026-09-28T14:05:54.652671+00:00",
+  "ultima_coleta_registrada": "2026-09-28T18:44:15.780675+00:00",
+  "negativos_antes_robots": 380,
+  "exclusoes_robots_origem": 19
+}

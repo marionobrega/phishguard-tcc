@@ -1,0 +1,151 @@
+id,familia_tecnica,ordem_sorteio,cota_familia,titulo,ano,doi,situacao
+S3625,atributos manuais/ML clássico,1,20,PhishBlock: Real-Time Phishing Detection Browser Extension with Monitoring System Using Hybrid Datasets Machine Learning Models,2026,10.1109/CICN70047.2026.11594162,texto integral não obtido
+S0654,atributos manuais/ML clássico,2,20,Is this URL Safe: Detection of Malicious URLs Using Global Vector for Word Representation,2022,10.1109/ICOIN53446.2022.9687204,texto integral não obtido
+S0143,atributos manuais/ML clássico,3,20,Malicious URL Detection based on Machine Learning,2020,https://doi.org/10.14569/ijacsa.2020.0110119,incluído
+S0825,atributos manuais/ML clássico,4,20,A Visionary Approach to Detect Spoofing Website using Machine Learning Algorithms,2023,10.1109/ICCCI56745.2023.10128396,texto integral não obtido
+S3336,atributos manuais/ML clássico,5,20,Enhanced Phishing Detection Using Machine Learning and URL Analysis,2026,,excluído pelo resumo: idioma (texto em indonésio)
+S3458,atributos manuais/ML clássico,6,20,Identification of URL-Based Attacks from IP Data,2026,https://doi.org/10.64823/ijter.2605029,excluído no texto integral: sem avaliação experimental quantitativa (só resultados funcionais)
+S2509,atributos manuais/ML clássico,7,20,Markicek: A Telegram-Based Bot for Real-Time Detection of Malicious URLs and Files,2025,10.1109/ICoCICs68032.2025.11384020,texto integral não obtido
+S1211,atributos manuais/ML clássico,8,20,Website Phishing Detection of Machine Learning Approach using SMOTE method,2023,10.1109/ICECCT56650.2023.10179745,texto integral não obtido
+S2963,atributos manuais/ML clássico,9,20,A Unified Multi-Channel Phishing Detection Framework Using Machine Learning and Rule-Based Threat Analysis,2026,https://doi.org/10.5281/zenodo.21743123,"excluído no texto integral: fora dos tipos de documento: preprint no Zenodo, sem publicação em periódico ou conferência (vaga não reposta)"
+S2254,atributos manuais/ML clássico,10,20,Development of a High-Precision Model for Detecting Malicious Domain Names in Anti-spam Systems Using Artificial Intelligence Technologies,2025,10.1007/978-3-032-02272-1_17,texto integral não obtido
+S0321,atributos manuais/ML clássico,11,20,Dr. Phish : Phishing Website Detector,2021,10.1051/e3sconf/202129701032,incluído
+S2828,atributos manuais/ML clássico,12,20,URL- Based Phishing Detection Using Catboost,2025,10.1109/ICCCA66364.2025.11325141,texto integral não obtido
+S1509,atributos manuais/ML clássico,13,20,Experience Replay: A value-based deep reinforcement approach for Malicious URL Detection in the Tor Browser,2024,10.1109/ICCPCT61902.2024.10672781,texto integral não obtido
+S2144,atributos manuais/ML clássico,14,20,Comparative analysis of machine learning algorithms for phishing detection,2025,https://doi.org/10.30574/wjarr.2025.27.3.3216,incluído
+S2826,atributos manuais/ML clássico,15,20,URL based hybrid machine learning phishing detection,2025,10.1063/5.0292819,texto integral não obtido
+S3540,atributos manuais/ML clássico,16,20,Machine Learning-Based Phishing URL Detection System Using Random Forest Algorithm Integrated with a WhatsApp Bot,2026,https://doi.org/10.31763/iota.v6i3.1212,incluído
+S1891,atributos manuais/ML clássico,17,20,A Heuristic Based Approach for Detection of Phishing Websites from URL’s Using Machine Learning,2025,https://doi.org/10.54660/ijfei.2025.2.2.51-55,texto integral não obtido
+S0826,atributos manuais/ML clássico,18,20,A WEB APPLICATION FOR REAL-TIME PHISHING WEBSITE DETECTION,2023,https://doi.org/10.55041/ijsrem26477,texto integral não obtido
+S2377,atributos manuais/ML clássico,19,20,Free-Phish: detecting phishing websites hosted on free web hosting domains,2025,https://doi.org/10.1080/1206212x.2024.2448835,texto integral não obtido
+S1535,atributos manuais/ML clássico,20,20,HYBRIDIZED MACHINE LEARNING PREDICTION FOR THE EXPOSURE OF PHISHING$WEBSITES,2024,https://doi.org/10.26483/ijarcs.v15i4.7095,texto integral não obtido
+S2553,atributos manuais/ML clássico,21,20,PSM - Phishing Site Mitigation,2025,10.1109/ICCCT63501.2025.11020104,texto integral não obtido
+S3707,atributos manuais/ML clássico,22,20,Phishing URL Detection: The CyberShield Hybrid Detection System,2026,https://doi.org/10.5281/zenodo.22657509,incluído
+S3689,atributos manuais/ML clássico,23,20,Phishing Detection using Machine Learning and Explainable Fusion,2026,10.1109/ICIICS67880.2026.11483471,texto integral não obtido (resumo não lido)
+S3087,atributos manuais/ML clássico,24,20,Adversarial threat evaluation of machine learning-based phishing detectors: a cybersecurity-focused black-box perspective,2026,10.1504/IJICS.2026.10077273,texto integral não obtido
+S2390,atributos manuais/ML clássico,25,20,HyRANN-UPD: Enhancing Phishing URL Detection Using Ridge Regression-Based Feature Selection and Artificial Neural Networks,2025,https://doi.org/10.5120/ijca2025924689,incluído
+S2335,atributos manuais/ML clássico,26,20,Ensemble Learning Approach for Phishing Website Detection Using an Optimal Greedy Stacking Model,2025,10.1007/s40031-024-01134-8,texto integral não obtido (resumo não lido)
+S1725,atributos manuais/ML clássico,27,20,Phishing Website Detection Using Hybrid Machine Learning Model,2024,10.1109/IC2E362166.2024.10826907,texto integral não obtido (resumo não lido)
+S1223,atributos manuais/ML clássico,28,20,A Comprehensive Model for Spam Detection and Phishing Link Detection,2024,https://doi.org/10.32628/cseit24103109,incluído
+S3384,atributos manuais/ML clássico,29,20,Explainable Machine Learning Framework for Phishing URL Detection,2026,10.1109/CSPA68262.2026.11517679,texto integral não obtido (resumo não lido)
+S2186,atributos manuais/ML clássico,30,20,"DRL, TF-IDF and SMOTE based Malicious URLs Detection and Classification",2025,10.1109/AECTSD65988.2025.11410979,texto integral não obtido (resumo não lido)
+S0540,atributos manuais/ML clássico,31,20,Analysis and Design of a Predictive Model for Phishing Detection Based on Url and Email Corpus; [Análisis y Diseño de un Modelo Predictivo para Detección de Phishing Basado en Url y Corpus del Correo Electrónico],2022,10.33333/rp.vol50n3.03,excluído no texto integral: texto integral em espanhol (critério de idioma)
+S0466,atributos manuais/ML clássico,32,20,Semantic Based Greedy Levy Gradient Boosting Algorithm for Phishing Detection,2021,https://doi.org/10.32604/csse.2022.019300,incluído
+S0533,atributos manuais/ML clássico,33,20,An Enhanced Phishing Detection Tool Using Deep Learning From URL,2022,10.1109/SmartNets55823.2022.9993984,texto integral não obtido (resumo não lido)
+S3774,atributos manuais/ML clássico,34,20,Real-Time Detection and Explainable Analysis of Unsafe URLs Using Catboost and Random Forest Ensembles,2026,10.1109/IEMENTech202669403.2026.11434080,texto integral não obtido (resumo não lido)
+S1720,atributos manuais/ML clássico,35,20,Phishing Website Detection System Using Machine Learning,2024,https://doi.org/10.46253/jnacs.v7i2.a1,incluído
+S1879,atributos manuais/ML clássico,36,20,A Customized Fusion of RF and XGB for Enhanced Malicious URL Detection,2025,10.1007/978-981-96-5238-9_50,texto integral não obtido (resumo não lido)
+S2454,atributos manuais/ML clássico,37,20,Leveraging machine learning to proactively identify phishing campaigns before they strike,2025,https://doi.org/10.1186/s40537-025-01174-x,incluído
+S1519,atributos manuais/ML clássico,38,20,Facilitating Secure Web Browsing by Utilizing Supervised Filtration of Malicious URLs,2024,10.1007/978-981-99-6586-1_31,texto integral não obtido (resumo não lido)
+S0521,atributos manuais/ML clássico,39,20,A predictive model for phishing detection,2022,10.1016/j.jksuci.2019.12.005,texto integral não obtido (resumo não lido)
+S0331,atributos manuais/ML clássico,40,20,Evolutionary Optimization of Neuro-Symbolic Integration for Phishing URL Detection,2021,10.1007/978-3-030-86271-8_8,texto integral não obtido (resumo não lido)
+S2690,atributos manuais/ML clássico,41,20,Phishing website detection system using machine learning,2025,https://doi.org/10.26634/jcom.13.2.22310,texto integral não obtido (resumo não lido)
+S1772,atributos manuais/ML clássico,42,20,Retracted: Phishing Detection System Through Hybrid Machine Learning Based on URL,2024,10.1109/ICEEICT61591.2024.10718484,texto integral não obtido (resumo não lido)
+S1703,atributos manuais/ML clássico,43,20,Phishing URL Detection Using XGBoost,2024,https://doi.org/10.22214/ijraset.2024.61807,texto integral não obtido
+S0441,atributos manuais/ML clássico,44,20,Phishing Website Prediction: A Machine Learning Approach,2021,10.1007/978-981-33-4299-6_12,texto integral não obtido (resumo não lido)
+S0514,atributos manuais/ML clássico,45,20,A content and URL analysis-based efficient approach to detect smishing SMS in intelligent systems,2022,10.1002/int.23035,texto integral não obtido (resumo não lido)
+S2529,atributos manuais/ML clássico,46,20,Optimized Data Processing and Genetic Algorithm based Feature Selection Method to Detect URL Phishing Attacks Using Reinforcement Learning,2025,https://doi.org/10.52783/jisem.v10i18s.2904,texto integral não obtido
+S2388,atributos manuais/ML clássico,47,20,HawkPhish-DNN cybersecurity model: adaptive hybrid optimization and deep learning for enhanced multi-objective phishing URL detection,2025,https://doi.org/10.1007/s41870-025-02597-8,incluído
+S3023,atributos manuais/ML clássico,48,20,AI-Driven Phishing URL Detection for Campus Networks,2026,https://doi.org/10.5281/zenodo.18174634,excluído no texto integral: fora dos tipos de documento: depósito no Zenodo registrado como Working paper; publicação em periódico não confirmada (vaga não reposta)
+S0865,atributos manuais/ML clássico,49,20,Blockage of Phishing Attacks Through Machine Learning Classification Techniques and Fine Tuning its Accuracy,2023,10.1109/SMARTGENCON60755.2023.10442605,texto integral não obtido (resumo não lido)
+S0787,atributos manuais/ML clássico,50,20,Website Phishing Detection Using Machine Learning Classification Algorithms,2022,10.1007/978-3-031-19647-8_16,texto integral não obtido (resumo não lido)
+S0403,atributos manuais/ML clássico,51,20,PWDGAN: Generating Adversarial Malicious URL Examples for Deceiving Black-Box Phishing Website Detector using GANs,2021,10.1109/ICMLANT53170.2021.9690540,texto integral não obtido (resumo não lido)
+S2027,atributos manuais/ML clássico,52,20,Advanced Strategies for Phishing Detection and Prevention,2025,10.1109/ICoEIT63558.2025.11211605,texto integral não obtido (resumo não lido)
+S0107,atributos manuais/ML clássico,53,20,Enhancing A New Classification for IDN Homograph Attack Detection,2020,10.1109/DASC-PICom-CBDCom-CyberSciTech49142.2020.00093,texto integral não obtido (resumo não lido)
+S2155,atributos manuais/ML clássico,54,20,Comprehensive Phishing Detection with GeoIP Integration,2025,10.1063/5.0262913,texto integral não obtido (resumo não lido)
+S3334,atributos manuais/ML clássico,55,20,Enhanced Phishing Detection : A Hybrid SVM-Genetic Algorithm Approach,2026,https://doi.org/10.65540/jar.v30i1.1362,incluído
+S2286,atributos manuais/ML clássico,56,20,Enhance the machine learning algorithm performance in phishing detection with keyword features,2025,10.1109/CNIOT65435.2025.11070642,texto integral não obtido (resumo não lido)
+S3052,atributos manuais/ML clássico,57,20,ALGORITHM BASED DETECTION OF MALICIOUS URLS FOR ENHANCED CYBERSECURITY,2026,https://doi.org/10.64751/ijdim.2025.v4.n4.1010,incluído
+S3677,atributos manuais/ML clássico,58,20,Phishing Detection System through Hybrid Machine learning Model,2026,,texto integral não obtido
+S0255,atributos manuais/ML clássico,59,20,An Implementation of Fraudulent URL Detection with Advanced Feature and ML Technique,2021,https://doi.org/10.48175/ijarsct-1033,texto integral não obtido
+S3074,atributos manuais/ML clássico,60,20,Adaptive Phishing URL Detection Using Hybrid Fuzzy C-Means Clustering and XGBOOST,2026,https://doi.org/10.33640/2405-609x.3475,incluído
+S0477,atributos manuais/ML clássico,61,20,The emergence threat of phishing attack and the detection techniques using machine learning models,2021,10.1109/ACMI53878.2021.9528204,texto integral não obtido (resumo não lido)
+S3130,atributos manuais/ML clássico,62,20,An Intelligent Machine Learning-based System for Detection of Phishing Domains Using AI/ML,2026,,texto integral não obtido
+S3100,atributos manuais/ML clássico,63,20,An Enhanced Machine Learning Ensemble Framework for Malicious URL Detection Using NLP and Undersampling Techniques,2026,10.1109/ICCCES62661.2026.11436995,texto integral não obtido (resumo não lido)
+S0733,atributos manuais/ML clássico,64,20,Phishing Websites Detection using Machine Learning with URL Analysis,2022,10.1109/AIC55036.2022.9848895,texto integral não obtido (resumo não lido)
+S1838,atributos manuais/ML clássico,65,20,User-Centric Web Application for Phishing URL Detection by Machine Learning Model,2024,10.1109/ISCIT63075.2024.10793657,texto integral não obtido (resumo não lido)
+S2271,atributos manuais/ML clássico,66,20,Effective ensemble learning phishing detection system using hybrid feature selection,2025,10.1016/j.jnca.2025.104251,texto integral não obtido (resumo não lido)
+S1935,atributos manuais/ML clássico,67,20,A Proactive Approach for Fake Website Detection Using Machine Learning,2025,https://doi.org/10.55041/ijsrem43597,texto integral não obtido (resumo não lido)
+S2317,atributos manuais/ML clássico,68,20,Enhancing Phishing Detection with URL Title Analysis and Ensemble Machine Learning,2025,10.1109/ICICV64824.2025.11086036,texto integral não obtido (resumo não lido)
+S1360,atributos manuais/ML clássico,69,20,Comparison of Machine Learning Models for Identifying Malicious URLs,2024,10.1109/ICITEICS61368.2024.10625423,texto integral não obtido (resumo não lido)
+S0562,atributos manuais/ML clássico,70,20,Classification of Malicious Websites Using Feature Based Machine Learning Techniques,2022,10.1007/978-981-19-3394-3_67,texto integral não obtido (resumo não lido)
+S3385,atributos manuais/ML clássico,71,20,Explainable Machine Learning Framework for Phishing URL Detection with a Realistic Large-Scale Dataset,2026,10.1109/ICHORA69329.2026.11537041,texto integral não obtido (resumo não lido)
+S0333,atributos manuais/ML clássico,72,20,Exploring Phishing Detection Using Search Engine Optimization and Uniform Resource Locator based Information,2021,,excluído no texto integral: dissertação de mestrado (fora dos tipos de documento: artigo de periódico ou de conferência)
+S0495,atributos manuais/ML clássico,73,20,A Heterogeneous Machine Learning Ensemble Framework for Malicious Webpage Detection,2022,https://doi.org/10.3390/app122312070,texto integral não obtido
+S2123,atributos manuais/ML clássico,74,20,Can Features for Phishing URL Detection Be Trusted Across Diverse Datasets? A Case Study with Explainable AI,2025,https://doi.org/10.1145/3704522.3704532,incluído
+S0880,atributos manuais/ML clássico,75,20,Comparative Evaluation of Machine Learning Models for Malicious URL Detection,2023,10.1109/ICCST59048.2023.10726851,texto integral não obtido (resumo não lido)
+S0412,atributos manuais/ML clássico,76,20,Phishing Detection Using Artificial Intelligence,2021,,texto integral não obtido
+S0193,atributos manuais/ML clássico,77,20,Smishing Detector: A security model to detect smishing through SMS content analysis and URL behavior analysis,2020,10.1016/j.future.2020.03.021,texto integral não obtido (resumo não lido)
+S1884,atributos manuais/ML clássico,78,20,A Feature-Driven Approach to Phishing URL Detection Using Machine Learning,2025,https://doi.org/10.22624/aims/digital/v13n2p9xxx,incluído
+S2769,atributos manuais/ML clássico,79,20,Securing the Web using URL based Analysis and Machine Learning Algorithms,2025,10.1109/ICPCSN65854.2025.11035585,texto integral não obtido (resumo não lido)
+S0295,atributos manuais/ML clássico,80,20,Detecting Phishing of Short Uniform Resource Locators using classification techniques,2021,10.1109/ICCCNT51525.2021.9579888,texto integral não obtido (resumo não lido)
+S2952,atributos manuais/ML clássico,81,20,A Robust IDS System for Intelligent Phishing Website Detection,2026,https://doi.org/10.18178/ijeetc.15.2.116-127,incluído
+S1283,atributos manuais/ML clássico,82,20,Advanced Phishing Detection: Leveraging t-SNE Feature Extraction and Machine Learning on a Comprehensive URL Dataset,2024,https://doi.org/10.26650/acin.1521835,incluído
+S3710,híbrido com conteúdo,1,11,"Phishing Website Detection Using Hybrid Models: BERT, GNN, and LightGBM",2026,https://doi.org/10.22214/ijraset.2026.83683,incluído
+S0667,híbrido com conteúdo,2,11,Machine Learning Techniques for Italian Phishing Detection,2022,,incluído
+S1143,híbrido com conteúdo,3,11,Proactive Brand-Targeting Phishing Website Detection using a Hybrid Feature-based Approach with Machine Learning,2023,,incluído
+S0597,híbrido com conteúdo,4,11,Detection of Fake Educational Sites Using Fuzzy String Match,2022,10.1109/TELE55498.2022.9800955,texto integral não obtido
+S3659,híbrido com conteúdo,5,11,PhishScore: An Interpretable Multi-Source Phishing Detection Framework with Adaptive Risk Scoring,2026,10.1109/IMSA70415.2026.11700334,texto integral não obtido
+S3530,híbrido com conteúdo,6,11,Machine Learning Based Phishing Website Detection System,2026,https://doi.org/10.64764/ijietas.v2.i1.04,incluído
+S0346,híbrido com conteúdo,7,11,Generative Adverserial Analysis of Phishing Attacks on Static and Dynamic Content of Webpages,2021,10.1109/ISPA-BDCloud-SocialCom-SustainCom52081.2021.00222,excluído pelo resumo: usa só conteúdo da página (declara não usar a URL)
+S3606,híbrido com conteúdo,8,11,PHISHING DETECTION,2026,,texto integral não obtido
+S2326,híbrido com conteúdo,9,11,Enhancing Web Security through Machine Learning-based Detection of Phishing Websites,2025,https://doi.org/10.5815/ijcnis.2025.01.04,texto integral não obtido
+S2885,híbrido com conteúdo,10,11,A Framework for Real-Time Phishing Resource Locator Detection Using Structural and Lexical Feature Analysis Based on Machine Learning,2026,https://doi.org/10.63671/ijsesr.v2i4.171,texto integral não obtido
+S3225,híbrido com conteúdo,11,11,Cyber Sentry - Protecting Users from Zero-Day Phishing,2026,10.1109/ICDSAAI69492.2026.11505218,texto integral não obtido
+S2721,híbrido com conteúdo,12,11,Real Time Phishing Site Detection Using Transformer Ensemble Models,2025,10.1109/ICAAIC64647.2025.11330770,texto integral não obtido
+S0022,híbrido com conteúdo,13,11,A Malicious URL Detection Method Based on CNN,2020,10.1109/TOCS50858.2020.9339761,texto integral não obtido (resumo não lido)
+S3864,híbrido com conteúdo,14,11,Systematic XGBoost Pipeline for Phishing Website Detection: Hyperparameter Tuning Approach with Nested Cross-Validation,2026,https://doi.org/10.25139/inform.v11i1.11221,incluído
+S0910,híbrido com conteúdo,15,11,Detecting Phishing URLs using the BERT Transformer Model,2023,10.1109/BigData59044.2023.10386782,texto integral não obtido (resumo não lido)
+S2557,híbrido com conteúdo,16,11,Performance Comparison of Machine Learning Models for Phishing Website Detection Based on Multilayer Perceptron,2025,https://doi.org/10.30880/emait.2025.06.01.002,incluído
+S3356,híbrido com conteúdo,17,11,Enhancing Phishing URL Detection with Graph Neural Networks: A Combination of URL and HTML Features,2026,10.1007/978-3-032-09321-9_8,texto integral não obtido (resumo não lido)
+S2235,híbrido com conteúdo,18,11,Detection of Fake Websites Using Machine Learning Algorithms,2025,10.1109/ASYU67174.2025.11208375,texto integral não obtido (resumo não lido)
+S0931,híbrido com conteúdo,19,11,Detection of Phishing Domain Using Logistic Regression Technique and Feature Extraction Using BERT Classification Model,2023,10.1109/SMARTGENCON60755.2023.10442975,texto integral não obtido (resumo não lido)
+S0988,híbrido com conteúdo,20,11,Hybrid Feature-Based Machine Learning Method for Phishing URL Detection,2023,10.1109/ICSCCC58608.2023.10176901,texto integral não obtido (resumo não lido)
+S3144,híbrido com conteúdo,21,11,An improved weighted metric genetic algorithm based feature selection approach for classification of phishing URLs,2026,https://doi.org/10.11591/ijai.v15.i5.pp4144-4158,incluído
+S1119,híbrido com conteúdo,22,11,Phishing Website Detection Using Natural Language Processing and Deep Learning Algorithm,2023,10.4028/p-4oja18,texto integral não obtido
+S3159,híbrido com conteúdo,23,11,Artificial Intelligence for Phishing and Social-Engineering Detection: A Machine Learning Evaluation on a Benchmark URL Dataset,2026,https://doi.org/10.57041/c8cf4x04,incluído
+S2129,híbrido com conteúdo,24,11,"Classifying Cybersecurity Threats in URLs Using Decision Tree and Naive Bayes Algorithms: A Data Mining Approach for Phishing, Defacement, and Benign Threat Detection",2025,https://doi.org/10.63913/jcl.v1i2.11,incluído
+S2673,híbrido com conteúdo,25,11,Phishing Website Detection using Machine Learning Techniques,2025,,texto integral não obtido
+S2658,híbrido com conteúdo,26,11,Phishing Website Detection Using Artificial Intelligence,2025,https://doi.org/10.22214/ijraset.2025.75389,texto integral não obtido
+S0019,híbrido com conteúdo,27,11,A Deep Learning Technique for Web Phishing Detection Combined URL Features and Visual Similarity,2020,https://doi.org/10.5121/ijcnc.2020.12503,incluído
+S1505,híbrido com conteúdo,28,11,Evaluating the Efficacy of Machine Learning Methods in Phishing Detection: A Comparative Analysis,2024,10.1109/ICBDS61829.2024.10837224,texto integral não obtido (resumo não lido)
+S2267,híbrido com conteúdo,29,11,ENHANCING PHISH-NET USING NEURALNETWORK,2025,https://doi.org/10.56726/irjmets83055,excluído no texto integral: sem avaliação experimental quantitativa (nenhum resultado numérico)
+S2995,híbrido com conteúdo,30,11,AGENT-MD: A HUMAN-GOVERNED AGENTIC AI FRAMEWORK FOR EXPLAINABLE AND UNCERTAINTY-AWARE MALICIOUS DOMAIN DETECTION,2026,https://doi.org/10.71146/kjmr935,texto integral não obtido
+S1203,híbrido com conteúdo,31,11,Visualisation and Classification of Phishing URL using Ensemble Learning Algorithms and Hyper-Parameter Tuning,2023,10.1109/ICSCCC58608.2023.10176642,texto integral não obtido (resumo não lido)
+S3028,híbrido com conteúdo,32,11,"AI-Enabled Phishing, Deepfakes, and Social Engineering: Emerging Threats and Countermeasure Strategies",2026,https://doi.org/10.63282/3050-9416.ijaibdcms-v7i2p130,"excluído pelo resumo: revisão de ameaças, sem detector avaliado"
+S0213,híbrido com conteúdo,33,11,A Hybrid Machine Learning Model to Detect Reflected XSS Attack,2021,https://doi.org/10.17694/bajece.927417,"excluído pelo resumo: detecção de XSS, não de phishing"
+S3373,híbrido com conteúdo,34,11,Explainable AI Framework for Phishing Detection Using Hybrid URL and Content Features,2026,10.1109/AIEI69164.2026.11496781,texto integral não obtido (resumo não lido)
+S3280,híbrido com conteúdo,35,11,"Detecting Phishing Websites Using a Hybrid Approach with DistilBERT, GNN and LightGBM",2026,https://doi.org/10.22214/ijraset.2026.84076,texto integral não obtido
+S3748,híbrido com conteúdo,36,11,Predictive URL Intelligence for Cyber Security,2026,https://doi.org/10.33425/3066-1226.1243,texto integral não obtido (resumo não lido)
+S3032,híbrido com conteúdo,37,11,AI-Fraud Website Detection System,2026,https://doi.org/10.47392/irjaeh.2026.0401,excluído no texto integral: sem avaliação experimental de detecção de phishing (a seção de resultados descreve outro sistema: criptografia de imagens com CNN)
+S3166,híbrido com conteúdo,38,11,Avances en la detección de phishing: una revisión sistemática de enfoques de machine learning y NLP,2026,https://doi.org/10.15381/risi.v19i1.32523,"excluído pelo resumo: revisão sistemática, em espanhol"
+S2359,híbrido com conteúdo,39,11,Explainable and Adversarially Evaluated CNN for Visual Phishing Detection,2025,10.1109/DISCOVER66922.2025.11258928,texto integral não obtido (resumo não lido)
+S3569,híbrido com conteúdo,40,11,Multi-Feature Hybrid Deep Learning Model for Phishing Website Detection,2026,https://doi.org/10.5281/zenodo.19731740,incluído
+S1399,sequência/CNN-RNN,1,6,Detecting Phishing URLs Based on a Deep Learning Approach to Prevent Cyber-Attacks,2024,https://doi.org/10.3390/app142210086,incluído
+S2021,sequência/CNN-RNN,2,6,"Advanced AI-Powered Phishing URL Detection Using Ensemble Algorithm with RNN, BILSTM, GRU Approach",2025,10.1109/GINOTECH63460.2025.11077041,texto integral não obtido
+S0921,sequência/CNN-RNN,3,6,Detecting phishing attacks using Convolutional Neural Network and LSTM,2023,10.1109/ICACITE57410.2023.10183234,texto integral não obtido
+S2204,sequência/CNN-RNN,4,6,Deep Learning-Based Phishing Website Detection Using Hybrid CNN–LSTM and NLP Feature Integration,2025,10.1109/ICERCS65898.2025.11580680,texto integral não obtido
+S0432,sequência/CNN-RNN,5,6,Phishing Website Detection Using Fast.ai library,2021,10.1109/ICCICT50803.2021.9510059,texto integral não obtido
+S1469,sequência/CNN-RNN,6,6,Enhanced Phishing Website Detection Using Dual-Layer CNN and GRU with Attention Mechanism and Lexical NLP Features,2024,10.1007/s42979-024-03282-6,texto integral não obtido
+S2524,sequência/CNN-RNN,7,6,ORZ-ScH: A Low-Latency Phishing URL Detection Framework Using N-Gram-Based Feature Modeling,2025,10.1109/NMITCON65824.2025.11187491,texto integral não obtido (resumo não lido)
+S0939,sequência/CNN-RNN,8,6,Detection of Phreaking Website Using Various Algorithms,2023,https://doi.org/10.47392/irjash.2023.s041,texto integral não obtido
+S1701,sequência/CNN-RNN,9,6,Phishing URL Detection Using Deep Learning with CNN Models,2024,10.1109/ICoICI62503.2024.10696243,texto integral não obtido (resumo não lido)
+S3432,sequência/CNN-RNN,10,6,Hybrid Feature-Based Malicious URL Detection using Machine Learning and Deep Learning Techniques,2026,10.1109/CISCT69589.2026.11726973,texto integral não obtido (resumo não lido)
+S0040,sequência/CNN-RNN,11,6,An Effective Phishing Detection Model Based on Character Level Convolutional Neural Network from URL,2020,https://doi.org/10.3390/electronics9091514,incluído
+S1686,sequência/CNN-RNN,12,6,Phishing Detection Using Machine Learning Algorithm,2024,https://doi.org/10.32628/cseit2410228,incluído
+S2894,sequência/CNN-RNN,13,6,A Hybrid Deep Learning Ensemble for Multi-Class Malicious URL Detection in Arabic and English,2026,https://doi.org/10.59628/jast.v4i6.2961,incluído
+S3423,sequência/CNN-RNN,14,6,HyDNN: A Hybrid Deep Learning Approach for Phishing URL Detection,2026,https://doi.org/10.28991/esj-2026-010-03-033,incluído
+S2076,sequência/CNN-RNN,15,6,Anomaly detection based capsnet for malicious Url detection system,2025,10.1007/s11276-025-03960-0,texto integral não obtido (resumo não lido)
+S3676,sequência/CNN-RNN,16,6,Phishing Attack Detection with Minimal Features Using Snake-Frog Predator Optimization Algorithm with RNN and LSTM,2026,10.1109/ICITIIT68860.2026.11499498,texto integral não obtido (resumo não lido)
+S0064,sequência/CNN-RNN,17,6,Composition of ensembles of recurrent neural networks for phishing websites detection,2020,10.1007/978-3-030-57672-1_22,texto integral não obtido (resumo não lido)
+S2629,sequência/CNN-RNN,18,6,Phishing URL Detection Using Machine Learning and Deep Learning in NLP,2025,10.1109/ICCI64209.2025.10987478,texto integral não obtido (resumo não lido)
+S3481,sequência/CNN-RNN,19,6,Intelligent Deep Learning-Based System for Improved Phishing Identification Accuracy in Web Platforms,2026,10.1109/I3CTCON68242.2026.11508030,texto integral não obtido (resumo não lido)
+S3541,sequência/CNN-RNN,20,6,Machine Learning-Based Phishing URL Detection Using Lexical and Structural Features,2026,https://doi.org/10.5120/ijcaebeeeb7bb333,incluído
+S3688,transformer/LLM,1,3,Phishing Detection in Web Domains: New intelligent tool leveraging the effectiveness of emerging Generative models,2026,10.1145/3773966.3779407,incluído
+S2687,transformer/LLM,2,3,Phishing email uniform resource locator detection based on large language model,2025,10.1117/12.3061506,texto integral não obtido
+S2913,transformer/LLM,3,3,A Large-Scale Pretrained Model for Malicious URL Detection,2026,10.1007/978-3-031-93254-0_5,texto integral não obtido
+S3848,transformer/LLM,4,3,Social Engineering and Phishing Protection using AI-Driven Methods,2026,https://doi.org/10.5120/ijca067d2c636364,incluído
+S1221,transformer/LLM,5,3,A Comparative Study on Detecting Phishing URLs Leveraging Pre-trained BERT Variants,2024,10.1109/CINE63708.2024.10881521,texto integral não obtido (resumo não lido)
+S3197,transformer/LLM,6,3,Comparative Analysis of Classical Machine Learning and Transformer-Based Models for Phishing URL Detection,2026,10.1109/ICMI68585.2026.11539839,texto integral não obtido (resumo não lido)
+S0805,transformer/LLM,7,3,A Large-Scale Pretrained Deep Model for Phishing URL Detection,2023,10.1109/ICASSP49357.2023.10095719,texto integral não obtido (resumo não lido)
+S2789,transformer/LLM,8,3,Stacking Large Language Models is All You Need: A Case Study on Phishing Url Detection,2025,10.2478/jaiscr-2025-0017,incluído

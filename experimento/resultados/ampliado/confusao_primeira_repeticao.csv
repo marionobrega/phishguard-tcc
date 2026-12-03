@@ -1,0 +1,6 @@
+modelo,tn,fp,fn,tp
+LR lexical,328,33,48,313
+Random Forest,347,14,38,323
+SVM RBF,332,29,35,326
+LR n-gramas,318,43,27,334
+LR só host,339,22,56,305

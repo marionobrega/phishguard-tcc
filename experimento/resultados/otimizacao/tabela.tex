@@ -1,0 +1,22 @@
+% Gerado por experimento/otimizacao_hiperparametros.py
+\begin{table}[H]\centering\footnotesize
+\caption{Otimização de hiperparâmetros com validação aninhada agrupada por domínio (médias nas 15 partições externas)}\label{tab:otimizacao}
+\setlength{\tabcolsep}{4pt}\begin{tabular}{p{.13\textwidth}p{.19\textwidth}rrrrrr}\toprule
+Modelo & Configuração & Acurácia & Precisão & Recall & F1 (DP) & FPR & Tempo (s) \\\midrule
+Regressão logística & Configuração fixada & 0,891 & 0,907 & 0,873 & 0,889 (0,027) & 0,091 & 0,1 \\
+ & Grid Search & 0,894 & 0,905 & 0,885 & 0,893 (0,031) & 0,096 & 4,5 \\
+ & Randomized Search & 0,894 & 0,908 & 0,880 & 0,892 (0,027) & 0,092 & 4,5 \\
+ & Otimização bayesiana & 0,894 & 0,907 & 0,882 & 0,893 (0,029) & 0,093 & 37,0 \\
+\midrule
+SVM RBF & Configuração fixada & 0,906 & 0,927 & 0,883 & 0,904 (0,026) & 0,071 & 0,1 \\
+ & Grid Search & 0,895 & 0,899 & 0,896 & 0,896 (0,025) & 0,105 & 9,2 \\
+ & Randomized Search & 0,898 & 0,917 & 0,879 & 0,896 (0,026) & 0,082 & 6,6 \\
+ & Otimização bayesiana & 0,904 & 0,924 & 0,884 & 0,902 (0,025) & 0,076 & 48,5 \\
+\midrule
+Random Forest & Configuração fixada & 0,919 & 0,948 & 0,886 & 0,916 (0,021) & 0,049 & 10,6 \\
+ & Grid Search & 0,915 & 0,941 & 0,886 & 0,912 (0,020) & 0,056 & 611,9 \\
+ & Randomized Search & 0,914 & 0,949 & 0,876 & 0,911 (0,018) & 0,048 & 513,2 \\
+ & Otimização bayesiana & 0,917 & 0,951 & 0,881 & 0,914 (0,020) & 0,046 & 556,3 \\
+\bottomrule\end{tabular}
+\nota{Tempo: soma das 15 buscas, em segundos.}
+\end{table}

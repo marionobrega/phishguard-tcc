@@ -1,0 +1,19 @@
+{
+  "data_execucao": "2026-09-28",
+  "python": "3.12.14",
+  "sklearn": "1.8.0",
+  "n": 600,
+  "sementes": [
+    42,
+    43,
+    44
+  ],
+  "dobras": 5,
+  "agrupamento": "hostname; não domínio registrável",
+  "ajuste_hiperparametros": false,
+  "limiar": 0.5,
+  "curvas": "Primeira repetição fixada previamente",
+  "interpretacao": "Diagnóstico posterior no snapshot conhecido; não CV aninhada, não teste intocado. DP das dobras não é intervalo de confiança.",
+  "calibracao": "Somente avaliação das probabilidades; não recalibração",
+  "ap": "average_precision_score, não integração trapezoidal"
+}

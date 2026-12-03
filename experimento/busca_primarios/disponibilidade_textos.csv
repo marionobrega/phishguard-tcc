@@ -1,0 +1,41 @@
+codigo,id,familia_tecnica,ordem_sorteio,titulo,texto_integral
+Q01,S3625,atributos manuais/ML clássico,1,PhishBlock: Real-Time Phishing Detection Browser Extension with Monitoring System Using Hybrid Datasets Machine Learning Models,indisponível (acesso pago ou arquivo errado)
+Q02,S0654,atributos manuais/ML clássico,2,Is this URL Safe: Detection of Malicious URLs Using Global Vector for Word Representation,indisponível (acesso pago ou arquivo errado)
+Q03,S0143,atributos manuais/ML clássico,3,Malicious URL Detection based on Machine Learning,obtido
+Q04,S0825,atributos manuais/ML clássico,4,A Visionary Approach to Detect Spoofing Website using Machine Learning Algorithms,indisponível (acesso pago ou arquivo errado)
+Q05,S3458,atributos manuais/ML clássico,6,Identification of URL-Based Attacks from IP Data,obtido
+Q06,S2509,atributos manuais/ML clássico,7,Markicek: A Telegram-Based Bot for Real-Time Detection of Malicious URLs and Files,indisponível (acesso pago ou arquivo errado)
+Q07,S1211,atributos manuais/ML clássico,8,Website Phishing Detection of Machine Learning Approach using SMOTE method,indisponível (acesso pago ou arquivo errado)
+Q08,S2963,atributos manuais/ML clássico,9,A Unified Multi-Channel Phishing Detection Framework Using Machine Learning and Rule-Based Threat Analysis,obtido
+Q09,S2254,atributos manuais/ML clássico,10,Development of a High-Precision Model for Detecting Malicious Domain Names in Anti-spam Systems Using Artificial Intelligence Technologies,indisponível (acesso pago ou arquivo errado)
+Q10,S0321,atributos manuais/ML clássico,11,Dr. Phish : Phishing Website Detector,obtido
+Q11,S2828,atributos manuais/ML clássico,12,URL- Based Phishing Detection Using Catboost,indisponível (acesso pago ou arquivo errado)
+Q12,S1509,atributos manuais/ML clássico,13,Experience Replay: A value-based deep reinforcement approach for Malicious URL Detection in the Tor Browser,indisponível (acesso pago ou arquivo errado)
+Q13,S2144,atributos manuais/ML clássico,14,Comparative analysis of machine learning algorithms for phishing detection,obtido
+Q14,S2826,atributos manuais/ML clássico,15,URL based hybrid machine learning phishing detection,indisponível (acesso pago ou arquivo errado)
+Q15,S3540,atributos manuais/ML clássico,16,Machine Learning-Based Phishing URL Detection System Using Random Forest Algorithm Integrated with a WhatsApp Bot,obtido
+Q16,S1891,atributos manuais/ML clássico,17,A Heuristic Based Approach for Detection of Phishing Websites from URL’s Using Machine Learning,indisponível (acesso pago ou arquivo errado)
+Q17,S0826,atributos manuais/ML clássico,18,A WEB APPLICATION FOR REAL-TIME PHISHING WEBSITE DETECTION,indisponível (acesso pago ou arquivo errado)
+Q18,S2377,atributos manuais/ML clássico,19,Free-Phish: detecting phishing websites hosted on free web hosting domains,indisponível (acesso pago ou arquivo errado)
+Q19,S1535,atributos manuais/ML clássico,20,HYBRIDIZED MACHINE LEARNING PREDICTION FOR THE EXPOSURE OF PHISHING$WEBSITES,indisponível (acesso pago ou arquivo errado)
+Q20,S2553,atributos manuais/ML clássico,21,PSM - Phishing Site Mitigation,indisponível (acesso pago ou arquivo errado)
+Q21,S3710,híbrido com conteúdo,1,"Phishing Website Detection Using Hybrid Models: BERT, GNN, and LightGBM",obtido
+Q22,S0667,híbrido com conteúdo,2,Machine Learning Techniques for Italian Phishing Detection,obtido
+Q23,S1143,híbrido com conteúdo,3,Proactive Brand-Targeting Phishing Website Detection using a Hybrid Feature-based Approach with Machine Learning,obtido
+Q24,S0597,híbrido com conteúdo,4,Detection of Fake Educational Sites Using Fuzzy String Match,indisponível (acesso pago ou arquivo errado)
+Q25,S3659,híbrido com conteúdo,5,PhishScore: An Interpretable Multi-Source Phishing Detection Framework with Adaptive Risk Scoring,indisponível (acesso pago ou arquivo errado)
+Q26,S3530,híbrido com conteúdo,6,Machine Learning Based Phishing Website Detection System,obtido
+Q27,S3606,híbrido com conteúdo,8,PHISHING DETECTION,indisponível (acesso pago ou arquivo errado)
+Q28,S2326,híbrido com conteúdo,9,Enhancing Web Security through Machine Learning-based Detection of Phishing Websites,indisponível (acesso pago ou arquivo errado)
+Q29,S2885,híbrido com conteúdo,10,A Framework for Real-Time Phishing Resource Locator Detection Using Structural and Lexical Feature Analysis Based on Machine Learning,indisponível (acesso pago ou arquivo errado)
+Q30,S3225,híbrido com conteúdo,11,Cyber Sentry - Protecting Users from Zero-Day Phishing,indisponível (acesso pago ou arquivo errado)
+Q31,S2721,híbrido com conteúdo,12,Real Time Phishing Site Detection Using Transformer Ensemble Models,indisponível (acesso pago ou arquivo errado)
+Q32,S1399,sequência/CNN-RNN,1,Detecting Phishing URLs Based on a Deep Learning Approach to Prevent Cyber-Attacks,obtido
+Q33,S2021,sequência/CNN-RNN,2,"Advanced AI-Powered Phishing URL Detection Using Ensemble Algorithm with RNN, BILSTM, GRU Approach",indisponível (acesso pago ou arquivo errado)
+Q34,S0921,sequência/CNN-RNN,3,Detecting phishing attacks using Convolutional Neural Network and LSTM,indisponível (acesso pago ou arquivo errado)
+Q35,S2204,sequência/CNN-RNN,4,Deep Learning-Based Phishing Website Detection Using Hybrid CNN–LSTM and NLP Feature Integration,indisponível (acesso pago ou arquivo errado)
+Q36,S0432,sequência/CNN-RNN,5,Phishing Website Detection Using Fast.ai library,indisponível (acesso pago ou arquivo errado)
+Q37,S1469,sequência/CNN-RNN,6,Enhanced Phishing Website Detection Using Dual-Layer CNN and GRU with Attention Mechanism and Lexical NLP Features,indisponível (acesso pago ou arquivo errado)
+Q38,S3688,transformer/LLM,1,Phishing Detection in Web Domains: New intelligent tool leveraging the effectiveness of emerging Generative models,obtido
+Q39,S2687,transformer/LLM,2,Phishing email uniform resource locator detection based on large language model,indisponível (acesso pago ou arquivo errado)
+Q40,S2913,transformer/LLM,3,A Large-Scale Pretrained Model for Malicious URL Detection,indisponível (acesso pago ou arquivo errado)

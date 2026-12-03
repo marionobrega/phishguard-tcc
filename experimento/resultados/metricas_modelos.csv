@@ -1,0 +1,4 @@
+modelo,cv_f1_media,cv_f1_desvio,acuracia_teste,precisao_teste,recall_teste,f1_teste,auc_teste
+Regressao Logistica,0.988235,0.023529,0.973333,1.000000,0.946667,0.972603,0.999289
+Random Forest,0.986037,0.022831,0.993333,1.000000,0.986667,0.993289,0.999822
+SVM (RBF),0.981784,0.023840,0.986667,1.000000,0.973333,0.986486,0.999822

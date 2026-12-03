@@ -1,0 +1,25 @@
+atributo,nome,phishing,legitimo,delta_cliff,outliers_pct
+path_length,Comprimento do caminho,1 [1--11],16 [10--28],-0.616,6.2
+host_length,Comprimento do host,24 [18--30],17 [13--19],0.546,4.4
+tld_length,Comprimento do TLD,3 [3--3],2 [2--3],0.503,1.9
+slashes,Barras,3 [3--3],4 [3--4],-0.455,4.6
+letter_ratio,Razão de letras,"0,75 [0,68--0,80]","0,80 [0,78--0,83]",-0.427,7.6
+digit_ratio,Razão de dígitos,"0,04 [0--0,13]",0 [0--0],0.383,10.4
+uses_https,Uso de HTTPS,"72,3\%","98,9\%",-0.266,
+entropy,Entropia de caracteres,"4,18 [3,97--4,39]","4,08 [3,94--4,21]",0.22,3.3
+subdomains,Subdomínios (PSL),0 [0--1],1 [0--1],-0.212,0.3
+url_length,Comprimento da URL,40 [31--49],41 [34--54],-0.096,8.0
+query_parameters,Parâmetros de consulta,0 [0--0],0 [0--0],0.089,4.7
+query_length,Comprimento da consulta,0 [0--0],0 [0--0],0.089,4.7
+question_marks,Interrogações,0 [0--0],0 [0--0],0.089,4.7
+equals,Sinais de igual,0 [0--0],0 [0--0],0.086,4.6
+suspicious_terms,Termos suspeitos,0 [0--0],0 [0--0],0.072,7.5
+dots,Pontos,2 [2--2],2 [2--2],0.039,37.1
+hyphens,Hífens,1 [0--2],1 [0--2],0.034,5.3
+ampersands,``\&'',0 [0--0],0 [0--0],0.03,1.5
+at_signs,Arrobas,0 [0--0],0 [0--0],0.011,0.6
+explicit_port,Porta explícita,"0,8\%","0,0\%",0.008,
+percent_signs,Sinais de porcentagem,0 [0--0],0 [0--0],-0.006,1.1
+underscores,Sublinhados,0 [0--0],0 [0--0],-0.005,4.2
+host_is_ip,Host em formato IP,"0,3\%","0,0\%",0.003,
+punycode,Punycode,"0,0\%","0,0\%",0.0,

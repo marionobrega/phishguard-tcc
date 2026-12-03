@@ -1,0 +1,181 @@
+modelo,metodo,repeticao,dobra,parametros
+Regressão logística,Configuração fixada,1,1,{}
+Regressão logística,Grid Search,1,1,"{""clf__C"": 1, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,1,1,"{""clf__C"": 3.907967156822881, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,1,1,"{""clf__C"": 1.8214548318355843, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,1,2,{}
+Regressão logística,Grid Search,1,2,"{""clf__C"": 1000, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Randomized Search,1,2,"{""clf__C"": 0.4731474644815003, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,1,2,"{""clf__C"": 999.7777730179552, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,1,3,{}
+Regressão logística,Grid Search,1,3,"{""clf__C"": 1000, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,1,3,"{""clf__C"": 0.1767016940294795, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,1,3,"{""clf__C"": 724.2132500718653, ""clf__class_weight"": null}"
+Regressão logística,Configuração fixada,1,4,{}
+Regressão logística,Grid Search,1,4,"{""clf__C"": 1000, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,1,4,"{""clf__C"": 17.718847354806815, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,1,4,"{""clf__C"": 105.76211650904162, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,1,5,{}
+Regressão logística,Grid Search,1,5,"{""clf__C"": 1000, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,1,5,"{""clf__C"": 17.718847354806815, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,1,5,"{""clf__C"": 540.5898881406362, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,2,1,{}
+Regressão logística,Grid Search,2,1,"{""clf__C"": 10, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,2,1,"{""clf__C"": 9.920676282679887, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,2,1,"{""clf__C"": 11.495701237714947, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,2,2,{}
+Regressão logística,Grid Search,2,2,"{""clf__C"": 100, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,2,2,"{""clf__C"": 73.48832554965512, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,2,2,"{""clf__C"": 0.6051532818127101, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,2,3,{}
+Regressão logística,Grid Search,2,3,"{""clf__C"": 0.1, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,2,3,"{""clf__C"": 535.1175806851005, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,2,3,"{""clf__C"": 0.11035195558437182, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,2,4,{}
+Regressão logística,Grid Search,2,4,"{""clf__C"": 1, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,2,4,"{""clf__C"": 8.280070606177047, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,2,4,"{""clf__C"": 1.3393101007869412, ""clf__class_weight"": null}"
+Regressão logística,Configuração fixada,2,5,{}
+Regressão logística,Grid Search,2,5,"{""clf__C"": 100, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,2,5,"{""clf__C"": 73.48832554965512, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,2,5,"{""clf__C"": 117.88909342620641, ""clf__class_weight"": null}"
+Regressão logística,Configuração fixada,3,1,{}
+Regressão logística,Grid Search,3,1,"{""clf__C"": 10, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Randomized Search,3,1,"{""clf__C"": 0.01118821750500864, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,3,1,"{""clf__C"": 0.013839562428780447, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,3,2,{}
+Regressão logística,Grid Search,3,2,"{""clf__C"": 1000, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,3,2,"{""clf__C"": 102.10638297806332, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,3,2,"{""clf__C"": 1000.0, ""clf__class_weight"": null}"
+Regressão logística,Configuração fixada,3,3,{}
+Regressão logística,Grid Search,3,3,"{""clf__C"": 10, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,3,3,"{""clf__C"": 6.153554818971638, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,3,3,"{""clf__C"": 4.123054216845414, ""clf__class_weight"": null}"
+Regressão logística,Configuração fixada,3,4,{}
+Regressão logística,Grid Search,3,4,"{""clf__C"": 10, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,3,4,"{""clf__C"": 6.153554818971638, ""clf__class_weight"": null}"
+Regressão logística,Otimização bayesiana,3,4,"{""clf__C"": 7.925599339270162, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Configuração fixada,3,5,{}
+Regressão logística,Grid Search,3,5,"{""clf__C"": 1000, ""clf__class_weight"": null}"
+Regressão logística,Randomized Search,3,5,"{""clf__C"": 555.6897862699045, ""clf__class_weight"": ""balanced""}"
+Regressão logística,Otimização bayesiana,3,5,"{""clf__C"": 409.2849866118155, ""clf__class_weight"": null}"
+SVM RBF,Configuração fixada,1,1,{}
+SVM RBF,Grid Search,1,1,"{""clf__C"": 1, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,1,1,"{""clf__C"": 0.8179499475211672, ""clf__gamma"": 0.03752055855124281}"
+SVM RBF,Otimização bayesiana,1,1,"{""clf__C"": 48.58122195571262, ""clf__gamma"": 0.001}"
+SVM RBF,Configuração fixada,1,2,{}
+SVM RBF,Grid Search,1,2,"{""clf__C"": 10, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,1,2,"{""clf__C"": 6.847920095574777, ""clf__gamma"": 0.002621087878265439}"
+SVM RBF,Otimização bayesiana,1,2,"{""clf__C"": 43.02340068289615, ""clf__gamma"": 0.027088031298716668}"
+SVM RBF,Configuração fixada,1,3,{}
+SVM RBF,Grid Search,1,3,"{""clf__C"": 100, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,1,3,"{""clf__C"": 0.3972110727381912, ""clf__gamma"": 0.034890188454913866}"
+SVM RBF,Otimização bayesiana,1,3,"{""clf__C"": 6.590067634471447, ""clf__gamma"": 0.026182359235743552}"
+SVM RBF,Configuração fixada,1,4,{}
+SVM RBF,Grid Search,1,4,"{""clf__C"": 1, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,1,4,"{""clf__C"": 0.8179499475211672, ""clf__gamma"": 0.03752055855124281}"
+SVM RBF,Otimização bayesiana,1,4,"{""clf__C"": 25.041499136197736, ""clf__gamma"": 0.02061045404501547}"
+SVM RBF,Configuração fixada,1,5,{}
+SVM RBF,Grid Search,1,5,"{""clf__C"": 100, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,1,5,"{""clf__C"": 31.428808908401084, ""clf__gamma"": 0.004335281794951565}"
+SVM RBF,Otimização bayesiana,1,5,"{""clf__C"": 100.0, ""clf__gamma"": 0.0053463259163697985}"
+SVM RBF,Configuração fixada,2,1,{}
+SVM RBF,Grid Search,2,1,"{""clf__C"": 10, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,2,1,"{""clf__C"": 39.80576022940333, ""clf__gamma"": 0.004603487705829324}"
+SVM RBF,Otimização bayesiana,2,1,"{""clf__C"": 0.6766369927867896, ""clf__gamma"": 0.04219335049320116}"
+SVM RBF,Configuração fixada,2,2,{}
+SVM RBF,Grid Search,2,2,"{""clf__C"": 100, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,2,2,"{""clf__C"": 1.6404701944650253, ""clf__gamma"": 0.008877474082252482}"
+SVM RBF,Otimização bayesiana,2,2,"{""clf__C"": 1.4183899466386318, ""clf__gamma"": 0.015386067447151517}"
+SVM RBF,Configuração fixada,2,3,{}
+SVM RBF,Grid Search,2,3,"{""clf__C"": 100, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,2,3,"{""clf__C"": 9.96025917468009, ""clf__gamma"": 0.04202295971021335}"
+SVM RBF,Otimização bayesiana,2,3,"{""clf__C"": 21.724211673686682, ""clf__gamma"": 0.02709964221415698}"
+SVM RBF,Configuração fixada,2,4,{}
+SVM RBF,Grid Search,2,4,"{""clf__C"": 100, ""clf__gamma"": 0.001}"
+SVM RBF,Randomized Search,2,4,"{""clf__C"": 39.80576022940333, ""clf__gamma"": 0.004603487705829324}"
+SVM RBF,Otimização bayesiana,2,4,"{""clf__C"": 34.33498120375289, ""clf__gamma"": 0.002552022882873548}"
+SVM RBF,Configuração fixada,2,5,{}
+SVM RBF,Grid Search,2,5,"{""clf__C"": 100, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,2,5,"{""clf__C"": 9.96025917468009, ""clf__gamma"": 0.04202295971021335}"
+SVM RBF,Otimização bayesiana,2,5,"{""clf__C"": 100.0, ""clf__gamma"": 0.01556243746854623}"
+SVM RBF,Configuração fixada,3,1,{}
+SVM RBF,Grid Search,3,1,"{""clf__C"": 100, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,3,1,"{""clf__C"": 17.136473158328148, ""clf__gamma"": 0.012064310573113902}"
+SVM RBF,Otimização bayesiana,3,1,"{""clf__C"": 6.421101320525486, ""clf__gamma"": 0.010246000244833308}"
+SVM RBF,Configuração fixada,3,2,{}
+SVM RBF,Grid Search,3,2,"{""clf__C"": 10, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,3,2,"{""clf__C"": 76.13400488234838, ""clf__gamma"": 0.023434911987514098}"
+SVM RBF,Otimização bayesiana,3,2,"{""clf__C"": 4.773727610282593, ""clf__gamma"": 0.002089126334538391}"
+SVM RBF,Configuração fixada,3,3,{}
+SVM RBF,Grid Search,3,3,"{""clf__C"": 10, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,3,3,"{""clf__C"": 8.694241255511193, ""clf__gamma"": 0.0043800032866841195}"
+SVM RBF,Otimização bayesiana,3,3,"{""clf__C"": 21.787703322903294, ""clf__gamma"": 0.001}"
+SVM RBF,Configuração fixada,3,4,{}
+SVM RBF,Grid Search,3,4,"{""clf__C"": 1, ""clf__gamma"": ""scale""}"
+SVM RBF,Randomized Search,3,4,"{""clf__C"": 1.518233791242677, ""clf__gamma"": 0.016873991639106994}"
+SVM RBF,Otimização bayesiana,3,4,"{""clf__C"": 0.46986184733200503, ""clf__gamma"": 0.024924044372342028}"
+SVM RBF,Configuração fixada,3,5,{}
+SVM RBF,Grid Search,3,5,"{""clf__C"": 100, ""clf__gamma"": 0.01}"
+SVM RBF,Randomized Search,3,5,"{""clf__C"": 17.136473158328148, ""clf__gamma"": 0.012064310573113902}"
+SVM RBF,Otimização bayesiana,3,5,"{""clf__C"": 11.042218790940144, ""clf__gamma"": 0.011252272098528205}"
+Random Forest,Configuração fixada,1,1,{}
+Random Forest,Grid Search,1,1,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Randomized Search,1,1,"{""max_depth"": 15, ""max_features"": ""log2"", ""min_samples_leaf"": 5}"
+Random Forest,Otimização bayesiana,1,1,"{""max_depth"": 3, ""max_features"": 0.1, ""min_samples_leaf"": 4}"
+Random Forest,Configuração fixada,1,2,{}
+Random Forest,Grid Search,1,2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}"
+Random Forest,Randomized Search,1,2,"{""max_depth"": 15, ""max_features"": ""log2"", ""min_samples_leaf"": 5}"
+Random Forest,Otimização bayesiana,1,2,"{""max_depth"": 19, ""max_features"": 0.1, ""min_samples_leaf"": 4}"
+Random Forest,Configuração fixada,1,3,{}
+Random Forest,Grid Search,1,3,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Randomized Search,1,3,"{""max_depth"": 15, ""max_features"": ""log2"", ""min_samples_leaf"": 5}"
+Random Forest,Otimização bayesiana,1,3,"{""max_depth"": 36, ""max_features"": 0.2258868684411387, ""min_samples_leaf"": 5}"
+Random Forest,Configuração fixada,1,4,{}
+Random Forest,Grid Search,1,4,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,1,4,"{""max_depth"": 20, ""max_features"": ""sqrt"", ""min_samples_leaf"": 7}"
+Random Forest,Otimização bayesiana,1,4,"{""max_depth"": 18, ""max_features"": 0.1, ""min_samples_leaf"": 6}"
+Random Forest,Configuração fixada,1,5,{}
+Random Forest,Grid Search,1,5,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,1,5,"{""max_depth"": 15, ""max_features"": ""log2"", ""min_samples_leaf"": 5}"
+Random Forest,Otimização bayesiana,1,5,"{""max_depth"": 24, ""max_features"": 0.1, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,2,1,{}
+Random Forest,Grid Search,2,1,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,2,1,"{""max_depth"": 15, ""max_features"": ""log2"", ""min_samples_leaf"": 3}"
+Random Forest,Otimização bayesiana,2,1,"{""max_depth"": 19, ""max_features"": 0.1, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,2,2,{}
+Random Forest,Grid Search,2,2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,2,2,"{""max_depth"": 20, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Otimização bayesiana,2,2,"{""max_depth"": 30, ""max_features"": 0.1, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,2,3,{}
+Random Forest,Grid Search,2,3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Randomized Search,2,3,"{""max_depth"": 20, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Otimização bayesiana,2,3,"{""max_depth"": 34, ""max_features"": 0.22206536925860385, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,2,4,{}
+Random Forest,Grid Search,2,4,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,2,4,"{""max_depth"": 20, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Otimização bayesiana,2,4,"{""max_depth"": 23, ""max_features"": 0.1591861798766743, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,2,5,{}
+Random Forest,Grid Search,2,5,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,2,5,"{""max_depth"": 15, ""max_features"": ""log2"", ""min_samples_leaf"": 3}"
+Random Forest,Otimização bayesiana,2,5,"{""max_depth"": 28, ""max_features"": 0.1, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,3,1,{}
+Random Forest,Grid Search,3,1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Randomized Search,3,1,"{""max_depth"": 10, ""max_features"": 0.3, ""min_samples_leaf"": 3}"
+Random Forest,Otimização bayesiana,3,1,"{""max_depth"": 25, ""max_features"": 0.40316630857540203, ""min_samples_leaf"": 3}"
+Random Forest,Configuração fixada,3,2,{}
+Random Forest,Grid Search,3,2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}"
+Random Forest,Randomized Search,3,2,"{""max_depth"": 10, ""max_features"": 0.3, ""min_samples_leaf"": 3}"
+Random Forest,Otimização bayesiana,3,2,"{""max_depth"": 40, ""max_features"": 0.1, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,3,3,{}
+Random Forest,Grid Search,3,3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 1}"
+Random Forest,Randomized Search,3,3,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 8}"
+Random Forest,Otimização bayesiana,3,3,"{""max_depth"": 38, ""max_features"": 0.1, ""min_samples_leaf"": 1}"
+Random Forest,Configuração fixada,3,4,{}
+Random Forest,Grid Search,3,4,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Randomized Search,3,4,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 8}"
+Random Forest,Otimização bayesiana,3,4,"{""max_depth"": 20, ""max_features"": 0.1520887747917356, ""min_samples_leaf"": 2}"
+Random Forest,Configuração fixada,3,5,{}
+Random Forest,Grid Search,3,5,"{""max_depth"": 10, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}"
+Random Forest,Randomized Search,3,5,"{""max_depth"": 10, ""max_features"": 0.3, ""min_samples_leaf"": 3}"
+Random Forest,Otimização bayesiana,3,5,"{""max_depth"": 20, ""max_features"": 0.1520887747917356, ""min_samples_leaf"": 2}"

@@ -1,0 +1,8 @@
+id,motivo,repor
+S0540,texto integral em espanhol (critério de idioma),sim
+S3458,sem avaliação experimental quantitativa (só resultados funcionais),sim
+S0333,dissertação de mestrado (fora dos tipos de documento: artigo de periódico ou de conferência),sim
+S2267,sem avaliação experimental quantitativa (nenhum resultado numérico),sim
+S3032,sem avaliação experimental de detecção de phishing (a seção de resultados descreve outro sistema: criptografia de imagens com CNN),sim
+S2963,"fora dos tipos de documento: preprint no Zenodo, sem publicação em periódico ou conferência",não
+S3023,fora dos tipos de documento: depósito no Zenodo registrado como Working paper; publicação em periódico não confirmada,não

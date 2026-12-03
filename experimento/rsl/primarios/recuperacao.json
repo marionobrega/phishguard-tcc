@@ -1,0 +1,44 @@
+[
+  {
+    "id": "P01",
+    "url": "https://mdpi-res.com/d_attachment/electronics/electronics-09-01514/article_deploy/electronics-09-01514-v2.pdf",
+    "sha256": "9645a2f3463858e750b798b0fa05ea2ef2d1fa9009cc97546f4d98387777f2c8",
+    "paginas": 24,
+    "status": "recuperado"
+  },
+  {
+    "id": "P02",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2021/12/URLTran_Milcom2021.pdf",
+    "sha256": "bd9db3b9a6b7548b8767da221b4acfef50bcbb8ff6c1441ba8bffb00bcf450ac",
+    "paginas": 8,
+    "status": "recuperado"
+  },
+  {
+    "id": "P03",
+    "url": "https://www.nature.com/articles/s41598-022-10841-5.pdf",
+    "sha256": "b53a1347ebc7c20dc284ba52dfd0163a745ea8533df65463e2fbe94b9ee64773",
+    "paginas": 19,
+    "status": "recuperado"
+  },
+  {
+    "id": "P04",
+    "url": "https://www.jstage.jst.go.jp/article/ipsjjip/32/0/32_973/_pdf/-char/en",
+    "sha256": "ed3c5f329d4a8896962d9320df967593db09911ade14c2df71311a0f5a43b384",
+    "paginas": 17,
+    "status": "recuperado"
+  },
+  {
+    "id": "P05",
+    "url": "https://mdpi-res.com/d_attachment/electronics/electronics-12-00232/article_deploy/electronics-12-00232-v2.pdf",
+    "sha256": "774f858bef9064fc0856e405667f8d9514ee0ed62564da51ed47483b2574f24c",
+    "paginas": 18,
+    "status": "recuperado"
+  },
+  {
+    "id": "P06",
+    "url": "https://mdpi-res.com/d_attachment/electronics/electronics-10-01492/article_deploy/electronics-10-01492.pdf",
+    "sha256": "47631f80481e87e733dc514c1516f9bb61f280e4ae15a1eb59581c3ac3133d0d",
+    "paginas": 16,
+    "status": "recuperado"
+  }
+]

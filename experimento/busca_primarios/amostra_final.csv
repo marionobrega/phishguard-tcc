@@ -1,0 +1,39 @@
+id,familia_tecnica,ordem_sorteio,cota_familia,titulo,ano,doi
+S0143,atributos manuais/ML clássico,3,20,Malicious URL Detection based on Machine Learning,2020,https://doi.org/10.14569/ijacsa.2020.0110119
+S0321,atributos manuais/ML clássico,11,20,Dr. Phish : Phishing Website Detector,2021,10.1051/e3sconf/202129701032
+S2144,atributos manuais/ML clássico,14,20,Comparative analysis of machine learning algorithms for phishing detection,2025,https://doi.org/10.30574/wjarr.2025.27.3.3216
+S3540,atributos manuais/ML clássico,16,20,Machine Learning-Based Phishing URL Detection System Using Random Forest Algorithm Integrated with a WhatsApp Bot,2026,https://doi.org/10.31763/iota.v6i3.1212
+S3707,atributos manuais/ML clássico,22,20,Phishing URL Detection: The CyberShield Hybrid Detection System,2026,https://doi.org/10.5281/zenodo.22657509
+S2390,atributos manuais/ML clássico,25,20,HyRANN-UPD: Enhancing Phishing URL Detection Using Ridge Regression-Based Feature Selection and Artificial Neural Networks,2025,https://doi.org/10.5120/ijca2025924689
+S1223,atributos manuais/ML clássico,28,20,A Comprehensive Model for Spam Detection and Phishing Link Detection,2024,https://doi.org/10.32628/cseit24103109
+S0466,atributos manuais/ML clássico,32,20,Semantic Based Greedy Levy Gradient Boosting Algorithm for Phishing Detection,2021,https://doi.org/10.32604/csse.2022.019300
+S1720,atributos manuais/ML clássico,35,20,Phishing Website Detection System Using Machine Learning,2024,https://doi.org/10.46253/jnacs.v7i2.a1
+S2454,atributos manuais/ML clássico,37,20,Leveraging machine learning to proactively identify phishing campaigns before they strike,2025,https://doi.org/10.1186/s40537-025-01174-x
+S2388,atributos manuais/ML clássico,47,20,HawkPhish-DNN cybersecurity model: adaptive hybrid optimization and deep learning for enhanced multi-objective phishing URL detection,2025,https://doi.org/10.1007/s41870-025-02597-8
+S3334,atributos manuais/ML clássico,55,20,Enhanced Phishing Detection : A Hybrid SVM-Genetic Algorithm Approach,2026,https://doi.org/10.65540/jar.v30i1.1362
+S3052,atributos manuais/ML clássico,57,20,ALGORITHM BASED DETECTION OF MALICIOUS URLS FOR ENHANCED CYBERSECURITY,2026,https://doi.org/10.64751/ijdim.2025.v4.n4.1010
+S3074,atributos manuais/ML clássico,60,20,Adaptive Phishing URL Detection Using Hybrid Fuzzy C-Means Clustering and XGBOOST,2026,https://doi.org/10.33640/2405-609x.3475
+S2123,atributos manuais/ML clássico,74,20,Can Features for Phishing URL Detection Be Trusted Across Diverse Datasets? A Case Study with Explainable AI,2025,https://doi.org/10.1145/3704522.3704532
+S1884,atributos manuais/ML clássico,78,20,A Feature-Driven Approach to Phishing URL Detection Using Machine Learning,2025,https://doi.org/10.22624/aims/digital/v13n2p9xxx
+S2952,atributos manuais/ML clássico,81,20,A Robust IDS System for Intelligent Phishing Website Detection,2026,https://doi.org/10.18178/ijeetc.15.2.116-127
+S1283,atributos manuais/ML clássico,82,20,Advanced Phishing Detection: Leveraging t-SNE Feature Extraction and Machine Learning on a Comprehensive URL Dataset,2024,https://doi.org/10.26650/acin.1521835
+S3710,híbrido com conteúdo,1,11,"Phishing Website Detection Using Hybrid Models: BERT, GNN, and LightGBM",2026,https://doi.org/10.22214/ijraset.2026.83683
+S0667,híbrido com conteúdo,2,11,Machine Learning Techniques for Italian Phishing Detection,2022,
+S1143,híbrido com conteúdo,3,11,Proactive Brand-Targeting Phishing Website Detection using a Hybrid Feature-based Approach with Machine Learning,2023,
+S3530,híbrido com conteúdo,6,11,Machine Learning Based Phishing Website Detection System,2026,https://doi.org/10.64764/ijietas.v2.i1.04
+S3864,híbrido com conteúdo,14,11,Systematic XGBoost Pipeline for Phishing Website Detection: Hyperparameter Tuning Approach with Nested Cross-Validation,2026,https://doi.org/10.25139/inform.v11i1.11221
+S2557,híbrido com conteúdo,16,11,Performance Comparison of Machine Learning Models for Phishing Website Detection Based on Multilayer Perceptron,2025,https://doi.org/10.30880/emait.2025.06.01.002
+S3144,híbrido com conteúdo,21,11,An improved weighted metric genetic algorithm based feature selection approach for classification of phishing URLs,2026,https://doi.org/10.11591/ijai.v15.i5.pp4144-4158
+S3159,híbrido com conteúdo,23,11,Artificial Intelligence for Phishing and Social-Engineering Detection: A Machine Learning Evaluation on a Benchmark URL Dataset,2026,https://doi.org/10.57041/c8cf4x04
+S2129,híbrido com conteúdo,24,11,"Classifying Cybersecurity Threats in URLs Using Decision Tree and Naive Bayes Algorithms: A Data Mining Approach for Phishing, Defacement, and Benign Threat Detection",2025,https://doi.org/10.63913/jcl.v1i2.11
+S0019,híbrido com conteúdo,27,11,A Deep Learning Technique for Web Phishing Detection Combined URL Features and Visual Similarity,2020,https://doi.org/10.5121/ijcnc.2020.12503
+S3569,híbrido com conteúdo,40,11,Multi-Feature Hybrid Deep Learning Model for Phishing Website Detection,2026,https://doi.org/10.5281/zenodo.19731740
+S1399,sequência/CNN-RNN,1,6,Detecting Phishing URLs Based on a Deep Learning Approach to Prevent Cyber-Attacks,2024,https://doi.org/10.3390/app142210086
+S0040,sequência/CNN-RNN,11,6,An Effective Phishing Detection Model Based on Character Level Convolutional Neural Network from URL,2020,https://doi.org/10.3390/electronics9091514
+S1686,sequência/CNN-RNN,12,6,Phishing Detection Using Machine Learning Algorithm,2024,https://doi.org/10.32628/cseit2410228
+S2894,sequência/CNN-RNN,13,6,A Hybrid Deep Learning Ensemble for Multi-Class Malicious URL Detection in Arabic and English,2026,https://doi.org/10.59628/jast.v4i6.2961
+S3423,sequência/CNN-RNN,14,6,HyDNN: A Hybrid Deep Learning Approach for Phishing URL Detection,2026,https://doi.org/10.28991/esj-2026-010-03-033
+S3541,sequência/CNN-RNN,20,6,Machine Learning-Based Phishing URL Detection Using Lexical and Structural Features,2026,https://doi.org/10.5120/ijcaebeeeb7bb333
+S3688,transformer/LLM,1,3,Phishing Detection in Web Domains: New intelligent tool leveraging the effectiveness of emerging Generative models,2026,10.1145/3773966.3779407
+S3848,transformer/LLM,4,3,Social Engineering and Phishing Protection using AI-Driven Methods,2026,https://doi.org/10.5120/ijca067d2c636364
+S2789,transformer/LLM,8,3,Stacking Large Language Models is All You Need: A Case Study on Phishing Url Detection,2025,10.2478/jaiscr-2025-0017

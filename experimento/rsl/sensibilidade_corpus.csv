@@ -1,0 +1,15 @@
+tipo,categoria,corpus_ampliado_n,corpus_ampliado_total,nucleo_n,nucleo_total
+método,ML classico,47,50,7,7
+método,NLP/LLM,21,50,6,7
+método,deep learning,36,50,7,7
+método,explicabilidade,7,50,2,7
+método,federado/privacidade,3,50,1,7
+método,heuristicas/regras,36,50,6,7
+método,hibrido/ensemble,40,50,7,7
+método,listas/reputacao,37,50,7,7
+método,similaridade/visao,26,50,6,7
+objeto,URL/site,44,50,7,7
+objeto,blockchain,2,50,0,7
+objeto,e-mail,19,50,5,7
+objeto,rede social,2,50,0,7
+objeto,voz / aplicativos Android,1,50,0,7

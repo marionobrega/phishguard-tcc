@@ -1,0 +1,53 @@
+% Gerado por experimento/busca_primarios/sintese_primarios.py
+\newcommand{\PrimIncl}{38}
+\newcommand{\PrimPercorridos}{150}
+\newcommand{\PrimNaoObtidos}{100}
+\newcommand{\PrimExclTexto}{7}
+\newcommand{\PrimExclResumo}{5}
+\newcommand{\PrimSoURL}{14}
+\newcommand{\PrimConteudo}{22}
+\newcommand{\PrimMsg}{2}
+\newcommand{\PrimHoldout}{23}
+\newcommand{\PrimCV}{4}
+\newcommand{\PrimNL}{10}
+\newcommand{\PrimSim}{1}
+\newcommand{\PrimDominio}{0}
+\newcommand{\PrimNovo}{3}
+\newcommand{\PrimNovoParcial}{1}
+\newcommand{\PrimLat}{7}
+\newcommand{\PrimCod}{2}
+\newcommand{\PrimAccN}{35}
+\newcommand{\PrimAccMed}{97,4}
+\newcommand{\PrimAccQi}{96,3}
+\newcommand{\PrimAccQs}{98,9}
+\newcommand{\PrimAccAlta}{32}
+\newcommand{\TabelaPrimCaracteristicas}{%
+\begin{table}[htbp]\centering\small
+\caption{Características dos 38 estudos primários lidos na íntegra}\label{tab:prim40-caracteristicas}
+\begin{tabular}{lr}\toprule Característica & Estudos \\\midrule
+Entrada: somente URL & 14 \\
+Entrada: URL com conteúdo ou dados externos & 22 \\
+Entrada: URL e texto de mensagem & 2 \\
+Divisão aleatória única (\textit{holdout}) & 23 \\
+Validação cruzada & 4 \\
+Divisão não localizada ou simulação & 11 \\
+Separação dos dados por domínio & 0 \\
+Teste com dados novos ou de outra fonte & 3 (+1 parcial) \\
+Latência ou custo medido & 7 \\
+Código disponível & 2 \\
+Acurácia principal: mediana (1º--3º quartil), 35 estudos & 97,4\% (96,3--98,9\%) \\
+\bottomrule\end{tabular}
+
+\end{table}}
+\newcommand{\TabelaPrimNovos}{%
+\begin{table}[htbp]\centering\small
+\caption{Estudos primários com avaliações em dados adicionais ou conjuntos distintos}\label{tab:prim40-novos}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.6cm}>{\raggedright\arraybackslash}p{10.4cm}}\toprule Estudo & Resultado relatado \\\midrule
+Do Xuan et al. (2020) \cite{prims0143} & 96,28\% $\rightarrow$ cerca de 91\% no teste adicional de 225 URLs \\
+Rajshree e Sutha (2026) \cite{prims3707} & RF 87\% e 91\% com as 4 camadas em 500 domínios recém-registrados, sem teste interno equivalente \\
+Mia et al. (2025) \cite{prims2123} & mesmos 20 atributos comuns: 92\% $\rightarrow$ 51\% (treino D1, teste D2) e 93\% $\rightarrow$ 59\% (treino D2, teste D1) \\
+Al-Shaibany (2026) \cite{prims2894} & 99,43\% (inglês) e 89,07\% (árabe), com modelo e atributos próprios para cada idioma; modelo único: 91,2\% e 82,5\% \\
+Dsouza et al. (2026) \cite{prims3423} & 98,87\% (Mendeley), 97,63\% (UCI) e 93,77\% (conjunto próprio recente), cada um avaliado no próprio conjunto \\
+\bottomrule\end{tabular}
+
+\end{table}}

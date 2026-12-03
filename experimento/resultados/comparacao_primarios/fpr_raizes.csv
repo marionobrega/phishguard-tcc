@@ -1,0 +1,4 @@
+modelo,fpr_raizes
+Boosting lexical,1.0
+CNN de caracteres,0.23076923076923075
+LR lexical,0.1346153846153846

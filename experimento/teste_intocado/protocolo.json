@@ -1,0 +1,50 @@
+{
+  "titulo": "Teste intocado do PhishGuard Local (modelo congelado do conjunto ampliado)",
+  "congelado_utc": "2026-10-16T00:05:49.967764+00:00",
+  "motivo": "Pedido da orientadora (28/09/2026): teste realmente intocado e janela temporal maior.",
+  "coleta_inicio": "2026-10-17",
+  "coleta_fim": "2026-10-30",
+  "dias_minimos": 10,
+  "avaliacao_a_partir_de": "2026-10-31",
+  "modelo": "LR lexical congelada (resultados/ampliado/phishguard_ampliado.joblib)",
+  "limiar": 0.5,
+  "sementes_por_faixa_por_dia": 7,
+  "paginas_internas_por_dominio": 2,
+  "minimo_por_classe": 50,
+  "regras_do_conjunto": [
+    "remover domínios do desenvolvimento e URLs repetidas",
+    "no máximo 3 URLs por domínio",
+    "domínios presentes nos feeds saem da classe negativa",
+    "mesmo número de positivos e negativos em cada estrato de presença de caminho (semente 42)"
+  ],
+  "metricas_primarias": [
+    "F1",
+    "precisão",
+    "recall",
+    "FPR",
+    "AP",
+    "Brier"
+  ],
+  "metricas_secundarias": [
+    "métricas por estrutura (com/sem caminho)",
+    "recall por fonte",
+    "controle 'sem caminho → phishing'"
+  ],
+  "proibido": [
+    "reajustar modelo, atributos ou limiar",
+    "avaliar mais de uma vez",
+    "excluir dias ou fontes após ver resultados"
+  ],
+  "hashes_sha256": {
+    "resultados/ampliado/phishguard_ampliado.joblib": "c0d69212f366aba2372a4277edfc7104d22275337290b0f20b5a8ee47b213424",
+    "atributos_ampliados.py": "d16bbbe1dc30292eecc3e742e606790de49b40395b773bb3c90f8a698afde89a",
+    "experimento_urls.py": "8775befb75b9fd67ec813f80685324c49378a6540c8ad2d35c20eef1f53c9081",
+    "validar_ampliacao.py": "ab8a8c9104ce8073e08fe78d3d4e2c1d475353a0466fd2ed7efaca5ed7c281b1",
+    "dados/public_suffix_list.dat": "257b298daca42f6d8ec964e238c2a55518e14f09d3117917ec8acee6f188503e",
+    "resultados/ampliado/sementes_futuras.csv": "dcb918902d426b6e6739cfc95227d537b9bd5ff4fa357cf00b6ad06d6307d770",
+    "resultados/ampliado/dominios_desenvolvimento.csv": "592ca41723fe99a45384028569eb4fdb76f938070108b0974a13587cb78be57a",
+    "resultados/ampliado/urls_conhecidas_sha256.txt": "64cb8f929385f4520efecf6f02c514e5bff618459fac3ac5dc7c4647113d4928",
+    "teste_intocado/coletar.py": "581d7f4413970dca31ceb1b4bf121f42630a73fd9c5a4ec836076f38bbae3973",
+    "teste_intocado/avaliar.py": "407f285701ed2b7639c594bd9f3de79ebd47286802223aee168ea3b73f9379b6"
+  }
+}

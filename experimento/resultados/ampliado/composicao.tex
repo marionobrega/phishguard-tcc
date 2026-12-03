@@ -1,0 +1,15 @@
+\begin{table}[H]\centering
+\caption{Composição efetivamente utilizada no desenvolvimento ampliado}\label{tab:ampliado-dados}
+\begin{tabular}{lr}\toprule Indicador & Quantidade \\\midrule
+URLs totais & 722 \\
+URLs positivas & 361 \\
+URLs negativas & 361 \\
+Domínios registráveis & 478 \\
+Negativos sob sufixo brasileiro & 122 \\
+Negativos da cauda longa (100001--1000000) & 123 \\
+Negativos com caminho interno & 361 \\
+Positivos com caminho interno & 163 \\
+\bottomrule\end{tabular}
+\end{table}
+
+A amostra utiliza 361 negativos e 361 positivos. A proveniência positiva foi distribuída em PhishTank: 181, OpenPhish: 176, OpenPhish+PhishTank: 4. A amostragem positiva limita a três URLs por domínio e tenta equilibrar as fontes, preservando duplicatas de origem como uma única URL. A normalização remove fragmentos e padroniza esquema e autoridade; entradas incompatíveis com o extrator são excluídas e registradas.

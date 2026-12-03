@@ -1,0 +1,33 @@
+% Gerado por experimento/analise_exploratoria.py
+\begin{table}[H]\centering\footnotesize
+\caption{Estatística descritiva dos 24 atributos por classe no conjunto ampliado ($n=722$)}\label{tab:exploratoria}
+\begin{tabular}{p{.3\textwidth}p{.19\textwidth}p{.19\textwidth}rr}\toprule
+Atributo & Phishing ($n=361$)$^a$ & Legítimo ($n=361$)$^a$ & $\delta$ de Cliff$^b$ & \textit{Outliers}$^c$ \\\midrule
+Comprimento do caminho & 1 [1--11] & 16 [10--28] & $-$0,616 & 6,2 \\
+Comprimento do host & 24 [18--30] & 17 [13--19] & 0,546 & 4,4 \\
+Comprimento do TLD & 3 [3--3] & 2 [2--3] & 0,503 & 1,9 \\
+Barras & 3 [3--3] & 4 [3--4] & $-$0,455 & 4,6 \\
+Razão de letras & 0,75 [0,68--0,80] & 0,80 [0,78--0,83] & $-$0,427 & 7,6 \\
+Razão de dígitos & 0,04 [0--0,13] & 0 [0--0] & 0,383 & 10,4 \\
+Uso de HTTPS & 72,3\% & 98,9\% & $-$0,266 & -- \\
+Entropia de caracteres & 4,18 [3,97--4,39] & 4,08 [3,94--4,21] & 0,22 & 3,3 \\
+Subdomínios (PSL) & 0 [0--1] & 1 [0--1] & $-$0,212 & 0,3 \\
+Comprimento da URL & 40 [31--49] & 41 [34--54] & $-$0,096 & 8,0 \\
+Parâmetros de consulta & 0 [0--0] & 0 [0--0] & 0,089 & 4,7 \\
+Comprimento da consulta & 0 [0--0] & 0 [0--0] & 0,089 & 4,7 \\
+Interrogações & 0 [0--0] & 0 [0--0] & 0,089 & 4,7 \\
+Sinais de igual & 0 [0--0] & 0 [0--0] & 0,086 & 4,6 \\
+Termos suspeitos & 0 [0--0] & 0 [0--0] & 0,072 & 7,5 \\
+Pontos & 2 [2--2] & 2 [2--2] & 0,039 & 37,1 \\
+Hífens & 1 [0--2] & 1 [0--2] & 0,034 & 5,3 \\
+``\&'' & 0 [0--0] & 0 [0--0] & 0,03 & 1,5 \\
+Arrobas & 0 [0--0] & 0 [0--0] & 0,011 & 0,6 \\
+Porta explícita & 0,8\% & 0,0\% & 0,008 & -- \\
+Sinais de porcentagem & 0 [0--0] & 0 [0--0] & $-$0,006 & 1,1 \\
+Sublinhados & 0 [0--0] & 0 [0--0] & $-$0,005 & 4,2 \\
+Host em formato IP & 0,3\% & 0,0\% & 0,003 & -- \\
+Punycode & 0,0\% & 0,0\% & 0,0 & -- \\
+\bottomrule\end{tabular}
+\par\smallskip\parbox{.92\textwidth}{\scriptsize $^a$ Mediana [1º--3º quartil]; para atributos binários, percentual de URLs com o atributo. $^b$ Tamanho de efeito entre $-1$ e $1$: valores positivos indicam valores maiores no phishing; $|\delta| \geq 0{,}474$ é convencionalmente considerado grande. $^c$ Percentual de URLs fora de 1,5 intervalo interquartil (regra de Tukey), nas duas classes juntas.}
+
+\end{table}

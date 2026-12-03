@@ -1,0 +1,4 @@
+# Dependências extras, apenas para executar experimento/fluxo_ml_phishguard.ipynb
+# (instale também requirements.txt e requirements-otimizacao.txt)
+ipykernel==7.4.0
+nbconvert==7.17.2

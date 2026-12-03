@@ -1,0 +1,60 @@
+{
+  "registros_triados": 3925,
+  "decisoes": {
+    "elegível provável": 2487,
+    "incerto": 862,
+    "excluir": 576
+  },
+  "motivos_exclusao": {
+    "revisão ou survey (lista separada)": 173,
+    "alvo é e-mail/mensagem, não a URL (título)": 163,
+    "outro alvo (blockchain, QR code, SMS de voz, redes sociais)": 78,
+    "não trata de phishing nem de URL maliciosa": 62,
+    "detecção só por imagem, sem URL": 54,
+    "não usa URL nem site como entrada": 21,
+    "fora do período (antes de 2020)": 14,
+    "detecção só de e-mail/mensagem, sem URL": 11
+  },
+  "motivos_incerto": {
+    "cita site mas não a URL explicitamente": 538,
+    "resumo não descreve avaliação experimental": 292,
+    "sem resumo no registro": 32
+  },
+  "elegiveis_por_familia": {
+    "atributos manuais/ML clássico": 1263,
+    "híbrido com conteúdo": 697,
+    "sequência/CNN-RNN": 347,
+    "transformer/LLM": 180
+  },
+  "cotas_40": {
+    "atributos manuais/ML clássico": 20,
+    "híbrido com conteúdo": 11,
+    "sequência/CNN-RNN": 6,
+    "transformer/LLM": 3
+  },
+  "semente": 42,
+  "lidos_na_confirmacao": 42,
+  "excluidos_na_confirmacao": {
+    "S3336": "idioma (texto em indonésio)",
+    "S0346": "usa só conteúdo da página (declara não usar a URL)"
+  },
+  "amostra_final": 40,
+  "validacao_regras": {
+    "calibracao": {
+      "n": 80,
+      "elegiveis_lidos": 40,
+      "elegiveis_mantidos_pela_regra": 37,
+      "elegiveis_excluidos_pela_regra": 0,
+      "nao_elegiveis_lidos": 10,
+      "nao_elegiveis_aceitos_pela_regra": 0
+    },
+    "validacao": {
+      "n": 80,
+      "elegiveis_lidos": 34,
+      "elegiveis_mantidos_pela_regra": 33,
+      "elegiveis_excluidos_pela_regra": 0,
+      "nao_elegiveis_lidos": 15,
+      "nao_elegiveis_aceitos_pela_regra": 2
+    }
+  }
+}

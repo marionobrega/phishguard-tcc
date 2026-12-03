@@ -1,0 +1,19 @@
+% Gerado por experimento/otimizacao_hiperparametros.py
+\begin{table}[H]\centering\footnotesize
+\caption{Hiperparâmetros escolhidos pelas buscas nas 15 partições externas}\label{tab:otimizacao-parametros}
+\begin{tabular}{p{.16\textwidth}p{.2\textwidth}>{\raggedright\arraybackslash}p{.54\textwidth}}\toprule
+Modelo & Busca & Hiperparâmetros escolhidos \\\midrule
+Regressão logística & Grid Search & C=1000, class\_weight=None (5 de 15) \\
+ & Randomized Search & C: mediana 9,92; class\_weight=None (8 de 15) \\
+ & Otimização bayesiana & C: mediana 11,5; class\_weight=balanced (9 de 15) \\
+\midrule
+SVM RBF & Grid Search & C=100, gamma=0,01 (6 de 15) \\
+ & Randomized Search & C: mediana 9,96; gamma: mediana 0,0121 \\
+ & Otimização bayesiana & C: mediana 21,7; gamma: mediana 0,0154 \\
+\midrule
+Random Forest & Grid Search & max\_depth=10, max\_features=sqrt, min\_samples\_leaf=2 (4 de 15) \\
+ & Randomized Search & max\_depth: mediana 15; max\_features=log2 (6 de 15); min\_samples\_leaf: mediana 3 \\
+ & Otimização bayesiana & max\_depth: mediana 24; max\_features: mediana 0,1; min\_samples\_leaf: mediana 1 \\
+\bottomrule\end{tabular}
+\nota{Grid Search: configuração mais frequente e em quantas partições foi escolhida; buscas aleatória e bayesiana: mediana dos valores contínuos e valor mais frequente dos categóricos.}
+\end{table}

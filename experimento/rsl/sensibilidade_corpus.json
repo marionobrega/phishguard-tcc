@@ -1,0 +1,26 @@
+{
+  "criterio_nucleo": "publicação por IEEE, Springer Nature ou Frontiers",
+  "corpus_ampliado": 50,
+  "nucleo": 7,
+  "ids_nucleo": [
+    "R001",
+    "R014",
+    "R015",
+    "R017",
+    "R018",
+    "R021",
+    "R034"
+  ],
+  "metodos_presentes_nos_dois": [
+    "ML classico",
+    "NLP/LLM",
+    "deep learning",
+    "explicabilidade",
+    "federado/privacidade",
+    "heuristicas/regras",
+    "hibrido/ensemble",
+    "listas/reputacao",
+    "similaridade/visao"
+  ],
+  "metodos_ausentes_no_nucleo": []
+}

@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "n_total": 600,
+  "n_phishing": 300,
+  "n_legitimas": 300,
+  "split_teste": 0.25,
+  "validacao_cruzada": "StratifiedKFold(n_splits=5, shuffle=True, random_state=42)",
+  "modelo_selecionado_por_f1_cv": "Regressao Logistica",
+  "nota_auditoria": "Analise exploratoria; o teste nao constitui avaliacao confirmatoria externa independente.",
+  "fontes": {
+    "openphish": {
+      "arquivo": "/workspace/scratch/0c45059ec7ae/revisao_20260917/capstone-latex-template-main/experimento/dados/openphish.txt",
+      "sha256": "4711254ebfe8665487a98e657cbe64aa5e4371e2ce31af5f75b865dd688a2fea"
+    },
+    "tranco": {
+      "arquivo": "/workspace/scratch/0c45059ec7ae/revisao_20260917/capstone-latex-template-main/experimento/dados/tranco.zip",
+      "sha256": "553242b62ae505a997506c2b31386acbef484f5b4f777b41b6b1dacb8c338774"
+    }
+  },
+  "data_obtencao_fontes": "2026-09-15",
+  "limitacao_principal": "Amostra pequena e fontes com vies de construcao; resultados nao representam desempenho em producao."
+}

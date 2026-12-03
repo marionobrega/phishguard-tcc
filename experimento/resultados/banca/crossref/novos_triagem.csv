@@ -1,0 +1,35 @@
+doi,titulo,ano,consultas,no_openalex,triagem
+10.1007/s10115-022-01672-x,Applications of deep learning for phishing detection: a systematic literature review,2022,B1+B3,False,potencialmente elegível
+10.1016/j.array.2026.100775,A systematic literature review of large language models in phishing attack generation and detection,2026,B3,False,potencialmente elegível
+10.1016/j.bcra.2025.100424,"A Systematic Review on Ethereum Phishing Scam Detection: Challenges, Empirical Insights, and Future Directions",2025,B3,False,potencialmente elegível
+10.1016/j.jksuci.2023.01.004,A systematic literature review on phishing website detection techniques,2023,B1+B3+B5,False,potencialmente elegível
+10.1016/j.procs.2021.05.077,Phishing Email Detection Using Natural Language Processing Techniques: A Literature Survey,2021,B2,False,potencialmente elegível
+10.1049/icp.2025.1560,Phishing for clues: a comprehensive review of machine learning-based URL detection,2025,B1,False,potencialmente elegível
+10.1051/itmconf/20235701008,Detecting Phishing Websites using recent Techniques: A Systematic Literature Review,2023,B3+B5,False,potencialmente elegível
+10.1109/access.2022.3166474,Phishing Classification Techniques: A Systematic Literature Review,2022,B5,False,potencialmente elegível
+10.1109/access.2022.3183083,A Systematic Literature Review on Phishing Email Detection Using Natural Language Processing Techniques,2022,B3+B5,False,potencialmente elegível
+10.1109/access.2023.3293063,Uncovering the Cloak: A Systematic Review of Techniques Used to Conceal Phishing Websites,2023,B5,False,excluido: fora do escopo técnico
+10.1109/access.2025.3579584,Multimodal Phishing Detection on Social Networking Sites: A Systematic Review,2025,B1+B3,False,potencialmente elegível
+10.1109/access.2025.3630334,Feature Engineering for Phishing Website Detection Using Machine Learning: A Systematic Review,2025,B1+B3,False,potencialmente elegível
+10.1142/s0219467827500136,A Systematic Review on Website Phishing Attack Detection for Online Users,2025,B1+B3,False,potencialmente elegível
+10.1155/acis/6730072,An In-Depth Analysis of Modern Phishing Detection Methods: A Comprehensive Systematic Literature Review,2026,B3,False,potencialmente elegível
+10.11591/ijai.v14.i4.pp3022-3032,A comprehensive review of interpretable machine learning techniques for phishing attack detection,2025,B1+B5,False,potencialmente elegível
+10.11591/ijece.v15i6.pp5863-5878,Exploring feature engineering and explainable AI for phishing website detection: a systematic literature review,2025,B3,False,potencialmente elegível
+10.2139/ssrn.4108334,A Briefed Review on Phishing Attacks and Detection Approaches,2022,B1,False,potencialmente elegível
+10.21512/ijcshai.v1i1.12155,"A Systematic Literature Review: Cyber Attack: Phishing Environments, Techniques, and Detection Mechanism",2024,B1+B3+B5,False,potencialmente elegível
+10.22214/ijraset.2026.79156,Phishing Detection Techniques: A Systematic Review,2026,B1+B3+B5,False,potencialmente elegível
+10.23919/icn.2023.0027,A Systematic Review: Detecting Phishing Websites Using Data Mining Models,2023,B3,False,potencialmente elegível
+10.24203/7pmk5z83,A SYSTEMATIC LITERATURE REVIEW ON PHISHING DETECTION MODEL,2025,B1+B3,False,potencialmente elegível
+10.3390/electronics12010042,Business Email Compromise Phishing Detection Based on Machine Learning: A Systematic Literature Review,2022,B1+B3,False,potencialmente elegível
+10.3390/electronics12214545,A Systematic Review on Deep-Learning-Based Phishing Email Detection,2023,B1+B3,False,potencialmente elegível
+10.3390/electronics13193823,A Systematic Review of Deep Learning Techniques for Phishing Email Detection,2024,B1+B3+B5,False,potencialmente elegível
+10.3390/electronics14183744,Machine Learning and Neural Networks for Phishing Detection: A Systematic Review (2017–2024),2025,B1+B3,False,potencialmente elegível
+10.3390/make8040086,"Quantum Machine Learning for Phishing Detection: A Systematic Review of Current Techniques, Challenges, and Future Directions",2026,B3+B5,False,potencialmente elegível
+10.54364/aaiml.2025.53231,A Systematic Review of Artificial Intelligence Techniques for Phishing Detection,2025,B1+B3+B5,False,potencialmente elegível
+10.55041/ijsrem29671,A Systematic Review of Evaluating the Efficiency of Hybrid Machine Learning Techniques in Unmasking Phishing URLs,2024,B5,False,potencialmente elegível
+10.57185/a47tqt77,Explainable Artificial Intelligence for Phishing Detection and Its Implications for Health Information System Security: A Systematic Literature Review,2026,B3,False,potencialmente elegível
+10.58213/expary35,Multilingual Phishing Detection in Cybersecurity: A Review of Machine Learning Approaches,2025,B1,False,potencialmente elegível
+10.63956/jitar.v1i2.39,NLP and Deep Learning for Phishing and Social Engineering Detection: A Systematic Review (2018–2026),2025,B3,False,potencialmente elegível
+10.64388/irev10i3-1723012,Machine Learning-Based Phishing Detection Techniques: A Systematic Literature Review,2026,B1+B3+B5,False,potencialmente elegível
+10.64680/jisads.v3i2.55,A SYSTEMATIC LITERATURE REVIEW ON EXISTING PHISHING EMAILS ATTACKS DETECTION USING CONVOLUTIONAL NEURAL NETWORKS (CNN) AND BI-LSTM TECHNIQUES,2026,B3,False,potencialmente elegível
+10.69968/ijisem.2026v5i229-37,Phishing Website Detection: A Systematic Review of URL-Based and Deep Learning Approaches,2026,B1+B3,False,potencialmente elegível

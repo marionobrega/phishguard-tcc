@@ -1,0 +1,30 @@
+{
+  "n": 722,
+  "por_classe": {
+    "0": 361,
+    "1": 361
+  },
+  "fontes": {
+    "Negativo por proveniência": 361,
+    "PhishTank": 181,
+    "OpenPhish": 176,
+    "OpenPhish+PhishTank": 4
+  },
+  "negativos_faixa": {
+    "100001-1000000": 123,
+    "brasileiros": 121,
+    "1001-100000": 89,
+    "1-1000": 27,
+    "institucional_br": 1
+  },
+  "dominios": 478,
+  "brasileiros": 124,
+  "negativos_br": 122,
+  "conflitos_dominio": 0,
+  "urls_duplicadas": 0,
+  "exclusoes_sintaxe": 0,
+  "dominios_por_classe": {
+    "0": 140,
+    "1": 338
+  }
+}

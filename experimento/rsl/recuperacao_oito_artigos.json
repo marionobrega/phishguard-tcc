@@ -1,0 +1,90 @@
+[
+  {
+    "id": "R005",
+    "sha256_historico": "0efd0adab39752af36285945073eb8601b12f2bca9b56bfd9c7f0bc965200b2d",
+    "sha256_atual": "0efd0adab39752af36285945073eb8601b12f2bca9b56bfd9c7f0bc965200b2d",
+    "identidade_bytes": true,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://assets.cureusjournals.com/artifacts/upload/review_article/pdf/18735/CureusJournals_1873520260828-85561-rbhhkx.pdf"
+  },
+  {
+    "id": "R047",
+    "sha256_historico": "58f60ff65064f349b35a762eec6afaf61ea367008a07e7833992ba07f11d3cc9",
+    "sha256_atual": "f8d04431a5b7042a3f7318c257723f0d7e3f56a01e0eb926bed78c3b0e0631ac",
+    "identidade_bytes": false,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://www.ijraset.com/best-journal/a-comprehensive-review-on-deep-learning-model-for-multi-class-satellite-image-classification-and-prediction-968"
+  },
+  {
+    "id": "R049",
+    "sha256_historico": "97b609a6018ac9f011ae3c0f634df409df59a6fc68402c3572feb3f22fca64d6",
+    "sha256_atual": "b96c101ec9bca892d1296b8b957dd8944362d7924eb4118b6e1067a2684c32a2",
+    "identidade_bytes": false,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://www.ijraset.com/best-journal/a-survey-on-phishing-email-detection-techniques-using-lstm-and-deep-learning"
+  },
+  {
+    "id": "R051",
+    "sha256_historico": "ce089bad31b40cf22855042f3676fcf20a6dc3e9ef2b6ce6e06c8c842190c5c0",
+    "sha256_atual": "ed298df57fa49ba4b032bd009df9c9747f09c3664ae459001ef433be9fa0f8b4",
+    "identidade_bytes": false,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://www.ijraset.com/best-journal/phishing-attack-detection-using-recurrent-neural-network"
+  },
+  {
+    "id": "R052",
+    "sha256_historico": "c72edc20be655c660b8aa0148faf921682bfb7c18e2e22bfe30ff5aeaff4aab0",
+    "sha256_atual": "6705c5a409bb22aa5cd9a1c2d42aceab4d158096f47934d23cf5ce54d8dade50",
+    "identidade_bytes": false,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://www.ijraset.com/best-journal/survey-on-phishing-websites-detection-using-machine-learning"
+  },
+  {
+    "id": "R062",
+    "sha256_historico": "6a2ad2365280631aa8071189e1ad48fda85e6ebeb52997a3547b92196b97f072",
+    "sha256_atual": "e24ff60184b214ff3a9022f0041304da3ec87683b68cf0bfd732132d67e3db3f",
+    "identidade_bytes": false,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://www.ijraset.com/best-journal/a-review-on-online-phishing-detection-using-machine-learning"
+  },
+  {
+    "id": "R079",
+    "sha256_historico": "d4848f894b6af66ab6470b82f94bb85274a3ab1d7a93bbcc5081f5fc503a02bf",
+    "sha256_atual": "448dc534b73c01b2cc0e736395fdeb3b729b9af880b5a994a352ffb2b3b6532b",
+    "identidade_bytes": false,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://www.ijraset.com/best-journal/early-stage-voice-phishing-detection-with-runtime-permission-request-a-review"
+  },
+  {
+    "id": "R087",
+    "sha256_historico": "61accaccf5d242800d14ccba56c2ef86bfef5c9998faf1e94844931de3a1b497",
+    "sha256_atual": "61accaccf5d242800d14ccba56c2ef86bfef5c9998faf1e94844931de3a1b497",
+    "identidade_bytes": true,
+    "criterio": "Título, DOI e autores conferidos nas páginas iniciais do PDF editorial; nova cópia preservada quando hash diverge.",
+    "responsavel": "Assistente (conferência assistida; não é revisão independente humana)",
+    "data": "2026-09-22",
+    "paginas_identidade": "1-2",
+    "url": "https://technoreview.co.in/index.php/TRJTM/article/view/110/80"
+  }
+]

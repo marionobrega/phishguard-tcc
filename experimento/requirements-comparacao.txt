@@ -1,0 +1,3 @@
+# Dependência extra, apenas para experimento/comparacao_primarios.py
+# (instale também experimento/requirements.txt)
+torch==2.14.1

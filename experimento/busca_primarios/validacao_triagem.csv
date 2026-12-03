@@ -1,0 +1,161 @@
+id,leitura,amostra,decisao_regra,motivo_regra,titulo
+S0113,não elegível,calibracao,excluir,revisão ou survey (lista separada),Feature Selections for the Classification of Webpages to Detect Phishing Attacks: A Survey
+S0115,não elegível,calibracao,incerto,cita site mas não a URL explicitamente,HTMLPhish: Enabling Phishing Web Page Detection by Applying Deep Learning Techniques on HTML Analysis
+S0143,elegível,calibracao,elegível provável,,Malicious URL Detection based on Machine Learning
+S0167,incerto pelo resumo,calibracao,incerto,cita site mas não a URL explicitamente,Phishing Website Detection Using Machine Learning Classifiers Optimized by Feature Selection
+S0220,elegível,calibracao,elegível provável,,A Phishing Detection Method Based on Data Mining
+S0392,incerto pelo resumo,calibracao,incerto,cita site mas não a URL explicitamente,Modular Platform for Detecting and Classifying Phishing Websites Using Cyber Threat Intelligence
+S0398,elegível,calibracao,elegível provável,,OMUI-HML: An optimal malicious URL detection and classification using hybrid machine learning technique
+S0447,incerto pelo resumo,calibracao,elegível provável,,Practical thinking on neural network phishing website detection research based on decision tree and optimal feature selection
+S0477,incerto pelo resumo,calibracao,elegível provável,,The emergence threat of phishing attack and the detection techniques using machine learning models
+S0500,elegível,calibracao,elegível provável,,A Machine-Learning Based Approach for Detecting Phishing URLs
+S0511,elegível,calibracao,elegível provável,,A Trustworthy Swift Weapon to Detect the Phishing URLs by Machine Learning Approaches
+S0556,elegível,calibracao,incerto,resumo não descreve avaliação experimental,CNN based Prediction Analysis for Web Phishing Prevention
+S0587,incerto pelo resumo,calibracao,incerto,cita site mas não a URL explicitamente,Detecting Phishing Cyber Attack Based on Fuzzy Rules and Differential Evaluation
+S0692,elegível,calibracao,incerto,resumo não descreve avaliação experimental,PHISHING WEBSITE DETECTOR
+S0721,elegível,calibracao,elegível provável,,Phishing URL Detection using Machine Learning
+S0862,elegível,calibracao,elegível provável,,Benchmarking Model URL Features and Image Based for Phishing URL Detection
+S0915,elegível,calibracao,elegível provável,,Detecting Phishing Websites using Machine Learning Algorithm
+S0923,incerto pelo resumo,calibracao,elegível provável,,Detection of Fake Websites using Machine Learning Techniques
+S1008,não elegível,calibracao,excluir,"alvo é e-mail/mensagem, não a URL (título)",Intelligent Smishing Detection System for Massive Users
+S1041,elegível,calibracao,elegível provável,,Malicious URL Detection Using Machine Learning
+S1088,incerto pelo resumo,calibracao,elegível provável,,Phishing Detection System Based on the SVM Active Learning Algorithm
+S1149,elegível,calibracao,elegível provável,,Randomized Active Learning to Identify Phishing URL
+S1202,incerto pelo resumo,calibracao,excluir,"detecção só por imagem, sem URL",Vision GNN Based Phishing Website Detection
+S1221,elegível,calibracao,elegível provável,,A Comparative Study on Detecting Phishing URLs Leveraging Pre-trained BERT Variants
+S1327,elegível,calibracao,elegível provável,,Application of a Piecewise Linear Decision Tree Algorithm to Detect Phishing URLs in IoT Devices
+S1337,incerto pelo resumo,calibracao,elegível provável,,Automatic phishing website detection and prevention model using transformer deep belief network
+S1374,incerto pelo resumo,calibracao,elegível provável,,DEPHIDES: Deep Learning Based Phishing Detection System
+S1385,elegível,calibracao,elegível provável,,Deep Reinforcement Learning-based Malicious URL Detection with Feature Selection
+S1503,não elegível,calibracao,incerto,resumo não descreve avaliação experimental,Evading Anti-Phishing Models: A Field Note Documenting an Experience in the Machine Learning Security Evasion Competition 2022
+S1550,incerto pelo resumo,calibracao,incerto,cita site mas não a URL explicitamente,Improved Detection of Phishing Websites using Machine Learning
+S1660,elegível,calibracao,elegível provável,,Performance Exploration of ML and DL Techniques for Malicious URL Detection: A PSO Based Feature Selection Approach
+S1661,elegível,calibracao,elegível provável,,PhiSN: Phishing URL Detection Using Segmentation and NLP Features
+S1718,incerto pelo resumo,calibracao,elegível provável,,Phishing Website Detection
+S1724,elegível,calibracao,incerto,resumo não descreve avaliação experimental,Phishing Website Detection Using Ensemble Learning Models
+S1826,elegível,calibracao,elegível provável,,URL based phishing attack detection using BiLSTM-gated highway attention block convolutional neural network
+S1827,elegível,calibracao,elegível provável,,URL filtering using machine learning algorithms
+S1964,incerto pelo resumo,calibracao,elegível provável,,A Unified Approach on Phishing Detection using Chrome Extension Integrating ML and NLP
+S1983,elegível,calibracao,elegível provável,,AI Shield: A Hybrid Machine Learning and Deep Learning Approach for Detecting Malicious URLs
+S2004,incerto pelo resumo,calibracao,elegível provável,,AI-powered Phishing Detection Systems: A Comparative Study
+S2068,elegível,calibracao,elegível provável,,An integrated CSPPC and BiLSTM framework for malicious URL detection
+S2084,incerto pelo resumo,calibracao,elegível provável,,Apriori-Based Analysis of Website Phishing
+S2100,elegível,calibracao,elegível provável,,BERT-based Semantic Matching for Detecting Phishing URLs in Email Content
+S2194,não elegível,calibracao,incerto,cita site mas não a URL explicitamente,Decoding Phishing Evasion: Analyzing Attacker Strategies to Circumvent Detection Systems
+S2227,não elegível,calibracao,excluir,não trata de phishing nem de URL maliciosa,Detecting YouTube Spam using Supervised Machine Learning Algorithms
+S2269,não elegível,calibracao,excluir,"outro alvo (blockchain, QR code, SMS de voz, redes sociais)",EPAD: Ethereum phishing scam detection via graph contrastive learning
+S2331,incerto pelo resumo,calibracao,excluir,"detecção só por imagem, sem URL",Enhancing phishing site detection and prevention through machine learning with image classification
+S2346,incerto pelo resumo,calibracao,excluir,"alvo é e-mail/mensagem, não a URL (título)",Evaluation and Performance of a Phishing Electronic Mail Detection Model
+S2385,elegível,calibracao,elegível provável,,Guardians of the Web: Harnessing Machine Learning to Combat Phishing Attacks
+S2539,incerto pelo resumo,calibracao,elegível provável,,PHISH OR LEGIT? QUANTIFYING WEB-BASED THREAT SIGNALS THROUGH PREDICTIVE ANALYTICS AND FEATURE ATTRIBUTION
+S2547,incerto pelo resumo,calibracao,incerto,cita site mas não a URL explicitamente,PHISHING WEBSITE DETECTION USING LSTM NETWORKS: A DEEP LEARNING APPROACH
+S2585,incerto pelo resumo,calibracao,elegível provável,,"PhishShield: Benchmarking ML, DL, and Ensemble Models for Phishing Detection with XGBoost-Based Real-Time Defense"
+S2668,elegível,calibracao,elegível provável,,Phishing Website Detection Using URL Features
+S2745,incerto pelo resumo,calibracao,elegível provável,,Revolutionizing Smart Energy Management with AI: A Study of Machine Learning Classifiers in Phishing Website Detection
+S2750,elegível,calibracao,elegível provável,,SECURE LINKER: ENSEMBLE-DRIVEN MALICIOUS URL DETECTION FOR SAFER WEB NAVIGATION
+S2773,elegível,calibracao,elegível provável,,Smart Detection of Malicious URLs Using a Hybrid Machine Learning Approach
+S2796,elegível,calibracao,elegível provável,,Suspicious Link Analyzer Using Artificial Intelligence
+S2810,incerto pelo resumo,calibracao,elegível provável,,Towards Practical Phishing Detection: Addressing Challenges with Hybrid Machine Learning Architectures
+S2817,incerto pelo resumo,calibracao,incerto,resumo não descreve avaliação experimental,UNMASKING CYBER THREATS - LEVERAGING MACHINE LEARNING TO DETECT PHISHING WEBSITES
+S2834,elegível,calibracao,elegível provável,,Uniform Resource Locator Phishing Detection Using Novel eXtreme Gradient Boosting Algorithm in Comparison With Term Frequency-Inverse Document Frequency +N Gram to Improve Accuracy
+S2942,não elegível,calibracao,excluir,"detecção só por imagem, sem URL",A PREDICTIVE MACHINE INTELLIGENCE MODEL FOR MOBILE MALWARE FORECASTING
+S3010,elegível,calibracao,elegível provável,,AI-Based Phishing Email and Link Detection Framework Through Generative AI and Explainable ML
+S3178,incerto pelo resumo,calibracao,elegível provável,,Building a Smarter Way to Catch Phishing Sites using How Users Interact with Pages
+S3199,elegível,calibracao,elegível provável,,Comparative Analysis of Ensemble Machine Learning Methods for Phishing URL Classification
+S3217,incerto pelo resumo,calibracao,elegível provável,,Crafting evasive phishing URLs: exploiting tokenizer vulnerabilities in transformer-based detection systems
+S3277,elegível,calibracao,elegível provável,,Detecting Fraudulent URLs on Arabic Social Platforms Using an Explainable Machine Learning Approach
+S3294,elegível,calibracao,elegível provável,,Detection of Phishing URLs Using Machine Learning and Multi-Level Feature Extraction
+S3533,incerto pelo resumo,calibracao,elegível provável,,Machine Learning for Phishing Website Detection: An Analysis of Classification Algorithm
+S3547,elegível,calibracao,elegível provável,,Machine learning approaches for phishing detection and cybersecurity awareness in digital infrastructure
+S3551,elegível,calibracao,elegível provável,,Malicious URL Detection Using Deep Learning
+S3554,elegível,calibracao,elegível provável,,Malicious URL Detection Using Machine Learning Algorithms
+S3559,incerto pelo resumo,calibracao,elegível provável,,Malicious Web Page Detection: A Comparative Analysis of Machine Learning with Geospatial Features
+S3598,incerto pelo resumo,calibracao,incerto,cita site mas não a URL explicitamente,Optimizing Weighted Random Forests for Phishing Website Detection
+S3613,incerto pelo resumo,calibracao,elegível provável,,PIPPF: A Hybrid Pre-Indexing Phishing Prevention Framework using Machine Learning and Structural Similarity Analysis
+S3645,elegível,calibracao,elegível provável,,PhishGuard: ML-Based Phishing URL Detector with Virus Total API & Chrome Extension
+S3657,não elegível,calibracao,excluir,"alvo é e-mail/mensagem, não a URL (título)",PhishRoute: Cost-Aware Multi-Agent Gating for Phishing Email Detection
+S3671,elegível,calibracao,elegível provável,,PhishZero: A Self-Supervised Transformer Framework for Robust Zero-Shot Malicious URL Detection
+S3680,elegível,calibracao,elegível provável,,Phishing Detection Using DNS and IP Filtering
+S3755,não elegível,calibracao,excluir,"outro alvo (blockchain, QR code, SMS de voz, redes sociais)",QRphish: An Automated QR Code Phishing Detection Approach
+S3785,elegível,calibracao,elegível provável,,Real-Time Phishing Website Detection Using Lexical URL Features with Weighted Soft Voting Ensemble
+S3908,incerto pelo resumo,calibracao,incerto,resumo não descreve avaliação experimental,Web page phishing detection Using Neural Network
+S0016,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,A Comparative Analysis on Artificial Intelligence Techniques for Web Phishing Classification
+S0049,elegível,validacao,elegível provável,,Automatic detection of new phishing domains using machine learning
+S0100,incerto pelo resumo,validacao,elegível provável,,Development of anti-phishing browser based on random forest and rule of extraction framework
+S0307,incerto pelo resumo,validacao,elegível provável,,Detection of Data Breaching Websites using Machine Learning
+S0354,elegível,validacao,elegível provável,,Implementing Smarteye - Fishy URL Detection Using URL Features and CNN
+S0378,não elegível,validacao,excluir,revisão ou survey (lista separada),Machine LearningTechniquesfor Detection of Website Phishing: A Review for Promises and Challenges
+S0456,incerto pelo resumo,validacao,excluir,revisão ou survey (lista separada),Review Process on URL Phishing
+S0568,não elegível,validacao,excluir,"alvo é e-mail/mensagem, não a URL (título)",Comparative Results of Spam Email Detection Using Machine Learning Algorithms
+S0611,elegível,validacao,elegível provável,,Detection of URL-based Phishing Attacks Using Neural Networks
+S0641,não elegível,validacao,incerto,cita site mas não a URL explicitamente,Implementation of CNN-MLP and CNN-LSTM for MitM Attack Detection System
+S0644,elegível,validacao,elegível provável,,Implementing Multiclass Classification to find the Optimal Machine Learning Model for Forecasting Malicious URLs
+S0684,incerto pelo resumo,validacao,excluir,"detecção só por imagem, sem URL",Novel Approach to Phishing Detection Using ML and Visual Similarity
+S0688,elegível,validacao,elegível provável,,Optimized URL Feature Selection Based on Genetic-Algorithm-Embedded Deep Learning for Phishing Website Detection
+S0762,não elegível,validacao,excluir,não trata de phishing nem de URL maliciosa,Social Engineering Attack and Scam Detection using Advanced Natural Langugae Processing Algorithm
+S0808,incerto pelo resumo,validacao,incerto,resumo não descreve avaliação experimental,A Machine Learning Approach to Identifying Phishing Websites: A Comparative Study of Classification Models and Ensemble Learning Techniques
+S0817,não elegível,validacao,excluir,revisão ou survey (lista separada),A Review on Online Phishing Detection Using Machine Learning
+S0878,incerto pelo resumo,validacao,incerto,resumo não descreve avaliação experimental,Classification of Phishing Websites using Machine Learning Models
+S1052,elegível,validacao,incerto,resumo não descreve avaliação experimental,Malware and Phishing URL Detection using Machine Learning
+S1077,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,PhiKitA: Phishing Kit Attacks Dataset for Phishing Websites Identification
+S1092,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,Phishing Detection using Gradient Boosting Classifier
+S1152,incerto pelo resumo,validacao,elegível provável,,Real-Time Phishing Attack Detection through Advanced Machine Learning Techniques
+S1170,elegível,validacao,elegível provável,,Safeguarding your Data from Malicious URLs using Machine Learning
+S1252,não elegível,validacao,excluir,revisão ou survey (lista separada),A Review of Phishing Detection Research; [网络钓鱼检测研究综述]
+S1273,elegível,validacao,elegível provável,,AN INTELLIGENT IDENTIFICATION AND CLASSIFICATION SYSTEM FOR PHISHING UNIFORM RESOURCE LOCATORS (URLs)
+S1312,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,An efficient detection of phishing sites in cloud computing using enhanced convolution neural network compared over linear regression with improved accuracy
+S1350,não elegível,validacao,elegível provável,,Combating Phishing in the Age of Fake News: A Novel Approach with Text-to-Text Transfer Transformer
+S1366,elegível,validacao,elegível provável,,Cyber Shield An AI-Driven Solution For Identifying Phishing Websites
+S1406,elegível,validacao,elegível provável,,Detection Of Phishing Attacks Based On Url By Using Machine Learning
+S1422,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,Detection of Phishing Website using Machine Learning
+S1426,elegível,validacao,elegível provável,,Detection of Phishing Websites by Using URL Analysis
+S1642,elegível,validacao,elegível provável,,Optimizing Phishing Detection: Leveraging URL Features with Machine Learning
+S1674,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,Phishdect: An Optimised Deep Neural Network Algorithm for Detecting Phishing Attacks in Online Platform
+S1695,não elegível,validacao,excluir,"alvo é e-mail/mensagem, não a URL (título)",Phishing Email Detection using Machine Learning
+S1697,incerto pelo resumo,validacao,incerto,resumo não descreve avaliação experimental,Phishing Recognition Software based on Machine Learning
+S1738,elegível,validacao,elegível provável,,Phishing Websites Detection and Evaluation Using Machine Learning
+S1742,incerto pelo resumo,validacao,elegível provável,,Phishing detection algorithm based on attention and feature fusion; [基于注意力机制与特征融合的网络钓鱼检测算法]
+S1783,incerto pelo resumo,validacao,elegível provável,,STRENGTHENING DEFENSES AGAINST WEB SPOOFING WITH PHISH CATCHERS USING MACHINE LEARNING
+S1797,incerto pelo resumo,validacao,elegível provável,,SmartiPhish: a reinforcement learning-based intelligent anti-phishing solution to detect spoofed website attacks
+S1811,incerto pelo resumo,validacao,elegível provável,,The Comprehensive Deep Learning Models for Phishing Attack Detection
+S1861,elegível,validacao,elegível provável,,"A Comparative Analysis of Machine Learning, Ensemble Learning, and Deep Learning Models in Detecting Malicious URLs"
+S1994,elegível,validacao,elegível provável,,AI-Enabled Phishing Links Detection Using Machine Learning Models
+S2041,elegível,validacao,elegível provável,,An Effective Detection Approach for Phishing URL Using ResMLP
+S2066,elegível,validacao,elegível provável,,An efficient novel approach on text summarization through machine learning paradigm for detecting phishing domains
+S2206,incerto pelo resumo,validacao,excluir,"detecção só por imagem, sem URL",Demo: PhishSense: A LLM-Enhanced Multimodal Framework for Phishing Website Detection
+S2318,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,Enhancing Phishing Detection: A Comparative Analysis of Machine Learning Techniques
+S2332,elegível,validacao,elegível provável,,"Ensemble Based Detection of Phishing URLs Using Hybrid, Deep Learning and Machine Learning Models"
+S2338,elegível,validacao,elegível provável,,Ensemble-Based Phishing URL Detection: A Stacking Framework with Real-Time Deployment
+S2373,incerto pelo resumo,validacao,elegível provável,,Find my phish: phishing detection browser extension using deep learning methods by merging datasets
+S2459,elegível,validacao,elegível provável,,Lightweight malicious URL detection using deep learning and large language models
+S2460,não elegível,validacao,excluir,"alvo é e-mail/mensagem, não a URL (título)",List-unsubscribe-sensible phishing email and ransomware identification using a novel LCRMNN and LBIME
+S2477,incerto pelo resumo,validacao,elegível provável,,Machine Learning Based Phishing Website Detection System - Natural Language Processing Approach
+S2495,elegível,validacao,elegível provável,,Malicious URL Analysis and Detection Bot on Discord Platform using Temporal Convolutional Networks
+S2518,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,Multimodal and Temporal Graph Fusion Framework for Advanced Phishing Website Detection
+S2541,elegível,validacao,elegível provável,,PHISHING AND SPAM DETECTION: BASED ON URL HEURISTICS AND EMAIL TEXT ANALYSIS
+S2578,elegível,validacao,elegível provável,,PhishHybridNet: A Multi-Modal Deep Learning and Ensemble Approach for Robust Phishing URL Detection
+S2588,elegível,validacao,elegível provável,,PhishX-CL: Zero-Day Phishing URL Detection via Contrastive Self-Supervision and Continual Test-Time Adaptation
+S2714,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,RESEARCH OF MACHINE LEARNING METHODS FOR DETECTING FRAUDULENT WEBSITES
+S2782,incerto pelo resumo,validacao,elegível provável,,Somethingphishy: A Phishing Detection Browser Extension Using Logistic Regression
+S2815,incerto pelo resumo,validacao,elegível provável,,TriStack: A Hybrid Machine Learning Model for Phishing Detection
+S2915,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,A Lightweight Approach to Phishing Website Detection Using Fine-Tuned BERT
+S3047,elegível,validacao,elegível provável,,AI-Powered URL Security and Phishing Detection System
+S3112,não elegível,validacao,excluir,"alvo é e-mail/mensagem, não a URL (título)",An Explainable Hybrid CNN-BiLSTM with Attention for Phishing Email Detection
+S3117,não elegível,validacao,elegível provável,,An Explainable Multimodal Cyber Risk Scoring and Continuous Audit Intelligence Framework Based on AI-Driven Threat Detection
+S3198,elegível,validacao,elegível provável,,Comparative Analysis of Different Machine Learning Models to Recognise Spam and Benign Mail Using URL
+S3202,incerto pelo resumo,validacao,incerto,cita site mas não a URL explicitamente,Comparative Analysis of Machine Learning Algorithms for Phishing Website Detection Using Random Forest
+S3230,incerto pelo resumo,validacao,elegível provável,,CyberSentinel: An AI-Powered Secure Browser with Parental Dashboard and Automated Website Blocking for Child Safety
+S3273,elegível,validacao,elegível provável,,Design and Implementation of a Machine Learning-Based Malicious URL Detection System
+S3313,elegível,validacao,elegível provável,,ERGA-Phish: Optimized Ensemble Learning Framework with Ridge Regression and Genetic Algorithm for Improved Phishing URL Detection
+S3316,elegível,validacao,elegível provável,,EXPLAINABLE MACHINE LEARNING FOR PHISHING URL DETECTION USING SHAP INTERPRETATION
+S3415,não elegível,validacao,excluir,revisão ou survey (lista separada),Harnessing LLMs for Cyber-Resilience: A Systematic Survey in Threat Mitigation and Future Trajectories
+S3487,elegível,validacao,elegível provável,,Intelligent Phishing Website Detection System Using Hybrid Machine Learning and Deep Learning Approaches
+S3527,elegível,validacao,elegível provável,,Machine Learning Approach for Malicious URL Detection with Particle Swarm Optimization-Based Feature Selection
+S3556,elegível,validacao,elegível provável,,Malicious URL Detection Using Multi-Layer Hybrid Machine Learning
+S3655,não elegível,validacao,excluir,"alvo é e-mail/mensagem, não a URL (título)",PhishRL: An End-to-End Reinforcement Learning Pipeline for Automated Email Threat Triage
+S3710,incerto pelo resumo,validacao,elegível provável,,"Phishing Website Detection Using Hybrid Models: BERT, GNN, and LightGBM"
+S3739,não elegível,validacao,excluir,"alvo é e-mail/mensagem, não a URL (título)",Phishing/Spam Email Detection with Natural Language Processing and Machine Learning
+S3743,elegível,validacao,elegível provável,,Phishvision: A Dual-Layer Phishing Detection System using Machine Learning and Computer Vision
+S3770,incerto pelo resumo,validacao,incerto,resumo não descreve avaliação experimental,Real Time Automatic Phishing Detector_468
+S3860,não elegível,validacao,excluir,revisão ou survey (lista separada),Survey paper on Phishing Website Detection using Supervised Machine Learning Technique
+S3916,elegível,validacao,elegível provável,,Сравнительный анализ эффективности методов обнаружения фишинговых ресурсов на основе анализа URL и контента веб-страниц

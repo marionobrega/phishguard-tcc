@@ -1,0 +1,29 @@
+{
+  "inicio_utc": "2026-10-16T00:18:09.721444+00:00",
+  "natureza": "comparação posterior ao congelamento; hiperparâmetros fixados no código",
+  "codigo_sha256": "600a2bd43b4834d84b2fb57ec45743b157d67bb8cde5a5f0d0d6690e8f8bbe96",
+  "sementes": [
+    42,
+    43,
+    44
+  ],
+  "limiar": 0.5,
+  "cnn": {
+    "comprimento_maximo": 200,
+    "dimensao_embedding": 32,
+    "filtros_por_janela": 128,
+    "janelas": [
+      3,
+      5,
+      7
+    ],
+    "dropout": 0.5,
+    "epocas": 15,
+    "lote": 32,
+    "taxa_aprendizado": 0.001
+  },
+  "boosting": "HistGradientBoostingClassifier(random_state=42), parâmetros padrão",
+  "python": "3.13.16",
+  "sklearn": "1.8.0",
+  "torch": "2.14.1+cu130"
+}

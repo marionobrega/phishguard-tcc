@@ -1,0 +1,71 @@
+modelo,campo,grupo,n,positivos,erros,recall,fpr
+LR lexical,fonte,Negativo por proveniência,361,0,33,,0.09141274238227147
+LR lexical,fonte,OpenPhish,176,176,26,0.8522727272727273,
+LR lexical,fonte,OpenPhish+PhishTank,4,4,0,1.0,
+LR lexical,fonte,PhishTank,181,181,22,0.8784530386740331,
+LR lexical,faixa,1-1000,27,0,1,,0.037037037037037035
+LR lexical,faixa,100001-1000000,123,0,13,,0.10569105691056911
+LR lexical,faixa,1001-100000,89,0,9,,0.10112359550561797
+LR lexical,faixa,brasileiros,121,0,10,,0.08264462809917356
+LR lexical,faixa,institucional_br,1,0,0,,0.0
+LR lexical,faixa,positivo,361,361,48,0.8670360110803325,
+LR lexical,brasileiro,False,598,359,71,0.8662952646239555,0.09623430962343096
+LR lexical,brasileiro,True,124,2,10,1.0,0.08196721311475409
+LR lexical,tem_caminho,False,198,198,11,0.9444444444444444,
+LR lexical,tem_caminho,True,524,163,70,0.7730061349693251,0.09141274238227147
+Random Forest,fonte,Negativo por proveniência,361,0,14,,0.038781163434903045
+Random Forest,fonte,OpenPhish,176,176,20,0.8863636363636364,
+Random Forest,fonte,OpenPhish+PhishTank,4,4,0,1.0,
+Random Forest,fonte,PhishTank,181,181,18,0.9005524861878453,
+Random Forest,faixa,1-1000,27,0,0,,0.0
+Random Forest,faixa,100001-1000000,123,0,6,,0.04878048780487805
+Random Forest,faixa,1001-100000,89,0,5,,0.056179775280898875
+Random Forest,faixa,brasileiros,121,0,3,,0.024793388429752067
+Random Forest,faixa,institucional_br,1,0,0,,0.0
+Random Forest,faixa,positivo,361,361,38,0.8947368421052632,
+Random Forest,brasileiro,False,598,359,48,0.8969359331476323,0.04602510460251046
+Random Forest,brasileiro,True,124,2,4,0.5,0.02459016393442623
+Random Forest,tem_caminho,False,198,198,0,1.0,
+Random Forest,tem_caminho,True,524,163,52,0.7668711656441718,0.038781163434903045
+SVM RBF,fonte,Negativo por proveniência,361,0,29,,0.08033240997229917
+SVM RBF,fonte,OpenPhish,176,176,18,0.8977272727272727,
+SVM RBF,fonte,OpenPhish+PhishTank,4,4,0,1.0,
+SVM RBF,fonte,PhishTank,181,181,17,0.9060773480662984,
+SVM RBF,faixa,1-1000,27,0,1,,0.037037037037037035
+SVM RBF,faixa,100001-1000000,123,0,15,,0.12195121951219512
+SVM RBF,faixa,1001-100000,89,0,6,,0.06741573033707865
+SVM RBF,faixa,brasileiros,121,0,7,,0.05785123966942149
+SVM RBF,faixa,institucional_br,1,0,0,,0.0
+SVM RBF,faixa,positivo,361,361,35,0.9030470914127424,
+SVM RBF,brasileiro,False,598,359,57,0.9025069637883009,0.09205020920502092
+SVM RBF,brasileiro,True,124,2,7,1.0,0.05737704918032787
+SVM RBF,tem_caminho,False,198,198,4,0.9797979797979798,
+SVM RBF,tem_caminho,True,524,163,60,0.8098159509202454,0.08033240997229917
+LR n-gramas,fonte,Negativo por proveniência,361,0,43,,0.11911357340720222
+LR n-gramas,fonte,OpenPhish,176,176,11,0.9375,
+LR n-gramas,fonte,OpenPhish+PhishTank,4,4,0,1.0,
+LR n-gramas,fonte,PhishTank,181,181,16,0.9116022099447514,
+LR n-gramas,faixa,1-1000,27,0,7,,0.25925925925925924
+LR n-gramas,faixa,100001-1000000,123,0,24,,0.1951219512195122
+LR n-gramas,faixa,1001-100000,89,0,12,,0.1348314606741573
+LR n-gramas,faixa,brasileiros,121,0,0,,0.0
+LR n-gramas,faixa,institucional_br,1,0,0,,0.0
+LR n-gramas,faixa,positivo,361,361,27,0.925207756232687,
+LR n-gramas,brasileiro,False,598,359,68,0.9303621169916435,0.1799163179916318
+LR n-gramas,brasileiro,True,124,2,2,0.0,0.0
+LR n-gramas,tem_caminho,False,198,198,9,0.9545454545454546,
+LR n-gramas,tem_caminho,True,524,163,61,0.8895705521472392,0.11911357340720222
+LR só host,fonte,Negativo por proveniência,361,0,22,,0.060941828254847646
+LR só host,fonte,OpenPhish,176,176,25,0.8579545454545454,
+LR só host,fonte,OpenPhish+PhishTank,4,4,0,1.0,
+LR só host,fonte,PhishTank,181,181,31,0.8287292817679558,
+LR só host,faixa,1-1000,27,0,4,,0.14814814814814814
+LR só host,faixa,100001-1000000,123,0,9,,0.07317073170731707
+LR só host,faixa,1001-100000,89,0,6,,0.06741573033707865
+LR só host,faixa,brasileiros,121,0,3,,0.024793388429752067
+LR só host,faixa,institucional_br,1,0,0,,0.0
+LR só host,faixa,positivo,361,361,56,0.8448753462603878,
+LR só host,brasileiro,False,598,359,74,0.8467966573816156,0.0794979079497908
+LR só host,brasileiro,True,124,2,4,0.5,0.02459016393442623
+LR só host,tem_caminho,False,198,198,14,0.9292929292929293,
+LR só host,tem_caminho,True,524,163,64,0.7423312883435583,0.060941828254847646
