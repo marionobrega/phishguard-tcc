@@ -2,6 +2,8 @@
 
 Este repositório acompanha o Trabalho de Conclusão de Curso **"Detecção de Phishing por URL: Análise da Literatura e Solução de Classificador Lexical"**, de Mário César da Nóbrega de Moraes (Bacharelado em Ciência da Computação, IDP, 2026).
 
+Orientadora: Profa. Ma. Lorena de Souza Bezerra Borges. Defesa: 01/12/2026.
+
 O repositório reúne o código, as configurações, os resultados e os conjuntos de dados usados no experimento e na revisão da literatura. Com ele é possível conferir cada número do texto e repetir as análises.
 
 ## Estrutura
